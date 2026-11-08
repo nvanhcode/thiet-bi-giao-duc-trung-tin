@@ -31,6 +31,8 @@ interface HeaderProps {
   categories?: Category[];
 }
 
+const categoryHref = (c: Category) => c.href || `/danh-muc/${c.slug}`;
+
 export default function Header({ siteInfo = defaultSiteInfo, categories = [] }: HeaderProps) {
   const pathname = usePathname();
   const router = useRouter();
@@ -416,7 +418,7 @@ export default function Header({ siteInfo = defaultSiteInfo, categories = [] }: 
                     return (
                       <Link
                         key={parent.id}
-                        href={`/danh-muc/${parent.slug}`}
+                        href={categoryHref(parent)}
                         onMouseEnter={() => setActiveParentId(parent.id)}
                         className={`flex items-center justify-between p-3 text-xs font-bold transition-all ${isActive
                           ? "bg-[#c8102e] text-white"
@@ -437,7 +439,7 @@ export default function Header({ siteInfo = defaultSiteInfo, categories = [] }: 
                       subCategories.map((sub) => (
                         <Link
                           key={sub.id}
-                          href={`/danh-muc/${sub.slug}`}
+                          href={categoryHref(sub)}
                           className="flex items-center gap-1.5 text-xs font-semibold text-gray-700 hover:text-[#c8102e] py-1 border-b border-gray-100 transition-colors group"
                         >
                           <ChevronRight className="w-3.5 h-3.5 text-gray-400 group-hover:text-[#c8102e] shrink-0" />
@@ -447,7 +449,7 @@ export default function Header({ siteInfo = defaultSiteInfo, categories = [] }: 
                     ) : (
                       <div className="col-span-2 py-4">
                         <Link
-                          href={`/danh-muc/${activeParent?.slug}`}
+                          href={activeParent ? categoryHref(activeParent) : "/san-pham"}
                           className="text-xs font-bold text-[#c8102e] hover:underline"
                         >
                           Xem tất cả sản phẩm trong {activeParent?.name}
@@ -595,7 +597,7 @@ export default function Header({ siteInfo = defaultSiteInfo, categories = [] }: 
                         <div key={parent.id} className="pt-1.5">
                           <div className="flex items-center justify-between p-2 rounded-lg hover:bg-gray-50">
                             <Link
-                              href={`/danh-muc/${parent.slug}`}
+                              href={categoryHref(parent)}
                               onClick={() => setIsMobileMenuOpen(false)}
                               className="font-bold text-gray-800 hover:text-[#c8102e] flex-1 truncate"
                             >
@@ -619,7 +621,7 @@ export default function Header({ siteInfo = defaultSiteInfo, categories = [] }: 
                               {childList.map((sub) => (
                                 <Link
                                   key={sub.id}
-                                  href={`/danh-muc/${sub.slug}`}
+                                  href={categoryHref(sub)}
                                   onClick={() => setIsMobileMenuOpen(false)}
                                   className="block p-1.5 text-[11px] font-medium text-gray-600 hover:text-[#c8102e] hover:font-bold transition-colors"
                                 >

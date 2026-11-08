@@ -8,5 +8,6 @@ export interface Category {
   color?: string;
   image?: string;
   displayOrder?: number;
+  href?: string; // custom landing page instead of /danh-muc/{slug}
 }
 

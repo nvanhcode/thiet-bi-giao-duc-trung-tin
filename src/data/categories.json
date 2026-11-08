@@ -64,5 +64,15 @@
     "color": "bg-orange-50 text-orange-600",
     "image": "/products/catalog/tt-471.jpg",
     "displayOrder": 6
+  },
+  {
+    "id": "cat-co-nhan-tao",
+    "name": "Cỏ nhân tạo",
+    "slug": "co-nhan-tao",
+    "description": "Thảm cỏ nhân tạo 2cm, 3cm, 4.5cm – bán lẻ giá buôn, giao hàng toàn quốc.",
+    "parentId": null,
+    "image": "/co-nhan-tao/co-nhan-tao-4.jpg",
+    "displayOrder": 7,
+    "href": "/co-nhan-tao"
   }
 ]

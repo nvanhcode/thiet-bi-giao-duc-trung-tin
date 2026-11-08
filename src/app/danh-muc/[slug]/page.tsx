@@ -1,6 +1,6 @@
 import React from "react";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { getSiteInfo } from "@/lib/getSiteInfo";
 import { getCategories } from "@/lib/getCategories";
 import { getProducts } from "@/lib/getProducts";
@@ -31,6 +31,11 @@ export default async function CategoryPage({ params }: PageProps) {
 
   if (!currentCategory) {
     notFound();
+  }
+
+  // Categories with their own landing page (e.g. Cỏ nhân tạo)
+  if (currentCategory.href) {
+    redirect(currentCategory.href);
   }
 
   // Find parent category if any
