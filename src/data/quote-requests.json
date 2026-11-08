@@ -10,10 +10,10 @@
     "note": "",
     "items": [
       {
-        "id": "prod-bo-tau-hoa-5-khoi-tt-8",
+        "id": "prod-bo-tau-hoa-5-khoi-tt-008",
         "name": "Bộ tàu hỏa 5 khối",
-        "code": "TT-8",
-        "slug": "bo-tau-hoa-5-khoi-tt-8",
+        "code": "TT-008",
+        "slug": "bo-tau-hoa-5-khoi-tt-008",
         "image": "/products/catalog/cat_xlsx_img_49_9.jpg",
         "price": "Liên hệ",
         "oldPrice": 2300000,
@@ -45,16 +45,16 @@
         "origin": "Phân phối chính hãng Phúc An Minh"
       },
       {
-        "id": "prod-gia-do-choi-5-khoi-ngoi-nha-ta326",
+        "id": "prod-gia-do-choi-5-khoi-ngoi-nha-tt-010",
         "name": "Giá đồ chơi 5 khối ngôi nhà",
-        "code": "TA326",
-        "slug": "gia-do-choi-5-khoi-ngoi-nha-ta326",
+        "code": "TT-010",
+        "slug": "gia-do-choi-5-khoi-ngoi-nha-tt-010",
         "image": "/products/catalog/cat_xlsx_img_51_11.jpg",
         "price": "Liên hệ",
         "oldPrice": 1500000,
         "quantity": 1,
-        "summary": "Giá đồ chơi 5 khối ngôi nhà (Mã TA326) sản xuất và phân phối chính hãng bởi Công ty Phúc An Minh, đạt tiêu chuẩn an toàn mầm non.",
-        "description": "<p><strong>Giá đồ chơi 5 khối ngôi nhà</strong> (Mã sản phẩm: <strong>TA326</strong>) là sản phẩm thiết bị mầm non chất lượng cao được thiết kế và sản xuất theo quy chuẩn kỹ thuật trường mầm non.</p><h3>Thông số & Đặc điểm kỹ thuật:</h3><p>Kích thước: D390 x S30 x C120cm - Vật liệu: Bằng gỗ cao su / thông đã qua xử lý chống ẩm mốc, mối mọt, không cong vênh, hậu bằng alu loại vật liệu chống ăn mòn. Sản phẩm mang tính thẩm mỹ và giáo dục cao trong các tiết học của trẻ.</p><h3>Đặc điểm nổi bật:</h3><ul><li><strong>Chất liệu an toàn:</strong> Sử dụng vật liệu đã qua xử lý chống mối mọt, nhựa nguyên sinh LDPE không độc hại, sơn tĩnh điện độ bền cao.</li><li><strong>Kiểu dáng chuẩn mầm non:</strong> Đáp ứng đầy đủ quy định an toàn và phát triển thể chất, trí tuệ cho trẻ em.</li><li><strong>Ứng dụng đa dạng:</strong> Thích hợp trang bị cho trường mầm non, nhóm trẻ độc lập, khu vui chơi và gia đình.</li></ul>",
+        "summary": "Giá đồ chơi 5 khối ngôi nhà (Mã TT-010) sản xuất và phân phối chính hãng bởi Công ty Phúc An Minh, đạt tiêu chuẩn an toàn mầm non.",
+        "description": "<p><strong>Giá đồ chơi 5 khối ngôi nhà</strong> (Mã sản phẩm: <strong>TT-010</strong>) là sản phẩm thiết bị mầm non chất lượng cao được thiết kế và sản xuất theo quy chuẩn kỹ thuật trường mầm non.</p><h3>Thông số & Đặc điểm kỹ thuật:</h3><p>Kích thước: D390 x S30 x C120cm - Vật liệu: Bằng gỗ cao su / thông đã qua xử lý chống ẩm mốc, mối mọt, không cong vênh, hậu bằng alu loại vật liệu chống ăn mòn. Sản phẩm mang tính thẩm mỹ và giáo dục cao trong các tiết học của trẻ.</p><h3>Đặc điểm nổi bật:</h3><ul><li><strong>Chất liệu an toàn:</strong> Sử dụng vật liệu đã qua xử lý chống mối mọt, nhựa nguyên sinh LDPE không độc hại, sơn tĩnh điện độ bền cao.</li><li><strong>Kiểu dáng chuẩn mầm non:</strong> Đáp ứng đầy đủ quy định an toàn và phát triển thể chất, trí tuệ cho trẻ em.</li><li><strong>Ứng dụng đa dạng:</strong> Thích hợp trang bị cho trường mầm non, nhóm trẻ độc lập, khu vui chơi và gia đình.</li></ul>",
         "specifications": [
           {
             "key": "Kích thước",
@@ -62,7 +62,7 @@
           },
           {
             "key": "Mã sản phẩm",
-            "value": "TA326"
+            "value": "TT-010"
           },
           {
             "key": "Chất liệu",
@@ -80,16 +80,16 @@
         "origin": "Phân phối chính hãng Phúc An Minh"
       },
       {
-        "id": "prod-gia-do-choi-4-khoi-hinh-co-vom-ta328",
+        "id": "prod-gia-do-choi-4-khoi-hinh-co-vom-tt-012",
         "name": "Gía đồ chơi 4 khối hình có vòm",
-        "code": "TA328",
-        "slug": "gia-do-choi-4-khoi-hinh-co-vom-ta328",
+        "code": "TT-012",
+        "slug": "gia-do-choi-4-khoi-hinh-co-vom-tt-012",
         "image": "/products/catalog/cat_xlsx_img_53_13.jpg",
         "price": "Liên hệ",
         "oldPrice": 1700000,
         "quantity": 1,
-        "summary": "Gía đồ chơi 4 khối hình có vòm (Mã TA328) sản xuất và phân phối chính hãng bởi Công ty Phúc An Minh, đạt tiêu chuẩn an toàn mầm non.",
-        "description": "<p><strong>Gía đồ chơi 4 khối hình có vòm</strong> (Mã sản phẩm: <strong>TA328</strong>) là sản phẩm thiết bị mầm non chất lượng cao được thiết kế và sản xuất theo quy chuẩn kỹ thuật trường mầm non.</p><h3>Thông số & Đặc điểm kỹ thuật:</h3><p>Kích thước: D360 x S30 x C110cm - Vật liệu: Bằng gỗ cao su / thông đã qua xử lý chống ẩm mốc, mối mọt, không cong vênh, đảm bảo tính thẩm mỹ bền đẹp của sản phẩm. Sản phẩm mang tính thẩm mỹ và giáo dục cao trong các tiết học của trẻ.</p><h3>Đặc điểm nổi bật:</h3><ul><li><strong>Chất liệu an toàn:</strong> Sử dụng vật liệu đã qua xử lý chống mối mọt, nhựa nguyên sinh LDPE không độc hại, sơn tĩnh điện độ bền cao.</li><li><strong>Kiểu dáng chuẩn mầm non:</strong> Đáp ứng đầy đủ quy định an toàn và phát triển thể chất, trí tuệ cho trẻ em.</li><li><strong>Ứng dụng đa dạng:</strong> Thích hợp trang bị cho trường mầm non, nhóm trẻ độc lập, khu vui chơi và gia đình.</li></ul>",
+        "summary": "Gía đồ chơi 4 khối hình có vòm (Mã TT-012) sản xuất và phân phối chính hãng bởi Công ty Phúc An Minh, đạt tiêu chuẩn an toàn mầm non.",
+        "description": "<p><strong>Gía đồ chơi 4 khối hình có vòm</strong> (Mã sản phẩm: <strong>TT-012</strong>) là sản phẩm thiết bị mầm non chất lượng cao được thiết kế và sản xuất theo quy chuẩn kỹ thuật trường mầm non.</p><h3>Thông số & Đặc điểm kỹ thuật:</h3><p>Kích thước: D360 x S30 x C110cm - Vật liệu: Bằng gỗ cao su / thông đã qua xử lý chống ẩm mốc, mối mọt, không cong vênh, đảm bảo tính thẩm mỹ bền đẹp của sản phẩm. Sản phẩm mang tính thẩm mỹ và giáo dục cao trong các tiết học của trẻ.</p><h3>Đặc điểm nổi bật:</h3><ul><li><strong>Chất liệu an toàn:</strong> Sử dụng vật liệu đã qua xử lý chống mối mọt, nhựa nguyên sinh LDPE không độc hại, sơn tĩnh điện độ bền cao.</li><li><strong>Kiểu dáng chuẩn mầm non:</strong> Đáp ứng đầy đủ quy định an toàn và phát triển thể chất, trí tuệ cho trẻ em.</li><li><strong>Ứng dụng đa dạng:</strong> Thích hợp trang bị cho trường mầm non, nhóm trẻ độc lập, khu vui chơi và gia đình.</li></ul>",
         "specifications": [
           {
             "key": "Kích thước",
@@ -97,7 +97,7 @@
           },
           {
             "key": "Mã sản phẩm",
-            "value": "TA328"
+            "value": "TT-012"
           },
           {
             "key": "Chất liệu",

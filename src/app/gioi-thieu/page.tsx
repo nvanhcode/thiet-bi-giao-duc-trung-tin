@@ -51,13 +51,11 @@ export default async function AboutPage() {
     heroTitle: "VỀ CÔNG TY TNHH THƯƠNG MẠI CÔNG NGHỆ PHÚC AN MINH",
     heroSubtitle:
       "Đơn vị uy tín hàng đầu cung cấp & phân phối đồ chơi mầm non, thiết bị trường học, thi công khu vui chơi trọn gói toàn quốc.",
-    heroImage:
-      "https://images.unsplash.com/photo-1596464716127-f2a82984de30?q=80&w=1200&auto=format&fit=crop",
+    heroImage: "/about/hero.jpg",
     storyTitle: "Câu Chuyện & Năng Lực Cung Cấp",
     storyContent:
       "Công ty TNHH Thương Mại Công Nghệ Phúc An Minh là đơn vị chuyên nghiệp hàng đầu trong lĩnh vực cung cấp và phân phối thiết bị mầm non, đồ chơi vận động ngoài trời, bàn ghế phòng học và thiết bị nuôi dưỡng đạt chuẩn quy định của Bộ Giáo dục & Đào tạo.\n\nVới đội ngũ tư vấn chuyên sâu và mạng lưới đối tác cung ứng uy tín, Phúc An Minh đáp ứng mọi tiêu chuẩn khắt khe về độ an toàn, thẩm mỹ và độ bền cho các trường mầm non công lập, tư thục, khu vui chơi giải trí và các dự án quy mô toàn quốc.\n\nChúng tôi không ngừng cập nhật các mẫu mã mới nhất, tối ưu chi phí cung ứng để mang lại mức giá tốt nhất, tư vấn thiết kế 3D phối cảnh miễn phí và đồng hành bảo hành dài hạn cùng nhà trường.",
-    storyImage:
-      "https://images.unsplash.com/photo-1566492031773-4f4e44671857?q=80&w=1200&auto=format&fit=crop",
+    storyImage: "/about/story.jpg",
     visionTitle: "Tầm Nhìn Chiến Lược",
     visionContent:
       "Trở thành thương hiệu hàng đầu Việt Nam trong phân phối thiết bị giáo dục mầm non và thi công khu vui chơi trẻ em, mang lại không gian học tập và vui chơi chuẩn mực, an toàn cho thế hệ tương lai.",
@@ -112,10 +110,10 @@ export default async function AboutPage() {
     ],
     galleryTitle: "Hình Ảnh Dự Án & Công Trình Đã Thi Công",
     galleryImages: [
-      "https://images.unsplash.com/photo-1596464716127-f2a82984de30?q=80&w=1200&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1566492031773-4f4e44671857?q=80&w=1200&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1545558014-8692077e9b5c?q=80&w=1200&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1587654780291-39c9404d746b?q=80&w=1200&auto=format&fit=crop",
+      "/about/gallery-1.jpg",
+      "/about/gallery-2.jpg",
+      "/about/gallery-3.jpg",
+      "/about/gallery-4.jpg",
     ],
     ...(siteInfo.aboutSection || {}),
   };
@@ -263,8 +261,7 @@ export default async function AboutPage() {
               <div className="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
                 <img
                   src={
-                    about.storyImage ||
-                    "https://images.unsplash.com/photo-1566492031773-4f4e44671857?q=80&w=1200&auto=format&fit=crop"
+                    about.storyImage || "/about/story.jpg"
                   }
                   alt={about.storyTitle || "Công ty Phúc An Minh"}
                   className="w-full h-[400px] object-cover"
@@ -408,7 +405,7 @@ export default async function AboutPage() {
                   </div>
                   <h2 className="text-2xl md:text-3xl font-black text-gray-900">
                     {about.commitmentsTitle ||
-                      "Cam Kết Chất Lượng Từ Trung Tín"}
+                      "Cam Kết Chất Lượng Từ Phúc An Minh"}
                   </h2>
                 </div>
                 <Link
@@ -470,7 +467,7 @@ export default async function AboutPage() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
                     <span className="text-white text-xs font-bold truncate">
-                      Công trình & Xưởng Trung Tín #{idx + 1}
+                      Công trình Phúc An Minh #{idx + 1}
                     </span>
                   </div>
                 </div>

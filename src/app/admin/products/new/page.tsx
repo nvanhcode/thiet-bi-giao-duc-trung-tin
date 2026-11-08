@@ -32,7 +32,7 @@ export default function NewProductPage() {
     id: `prod-${Date.now()}`,
     name: "",
     slug: "",
-    code: `TP-${Math.floor(100 + Math.random() * 900)}`,
+    code: "",
     categoryIds: [],
     price: null,
     oldPrice: null,
@@ -62,12 +62,23 @@ export default function NewProductPage() {
 
   const fetchInitialData = async () => {
     try {
-      const [catRes, filterRes] = await Promise.all([
+      const [catRes, filterRes, prodRes] = await Promise.all([
         fetch("/api/admin/categories"),
         fetch("/api/admin/filters"),
+        fetch("/api/admin/products"),
       ]);
       if (catRes.ok) setCategories(await catRes.json());
       if (filterRes.ok) setFilterOptions(await filterRes.json());
+      if (prodRes.ok) {
+        // Mã sản phẩm thống nhất dạng TT-001: gợi ý mã kế tiếp
+        const products: Product[] = await prodRes.json();
+        const maxCode = products.reduce((max, p) => {
+          const m = /^TT-(\d+)$/.exec(p.code || "");
+          return m ? Math.max(max, Number(m[1])) : max;
+        }, 0);
+        const nextCode = `TT-${String(maxCode + 1).padStart(3, "0")}`;
+        setFormData((prev) => (prev.code ? prev : { ...prev, code: nextCode }));
+      }
     } catch (err) {
       showToast("Lỗi tải dữ liệu ban đầu", "error");
     }
