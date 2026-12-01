@@ -144,16 +144,18 @@ Script: `scripts/migrate-catalog.py`. Script đọc `products.json` gốc từ c
 
 **Việc còn lại cho người duyệt:**
 - 87 cặp ghép mức "khả năng cao": kiểm tra trên trang sản phẩm, ảnh web phải đúng mẫu catalog.
-- Bổ sung ảnh đẹp cho 439 mã đang dùng ảnh cắt từ catalog (xem mục 5.1).
+- Bổ sung ảnh đẹp cho 405 mã đang dùng ảnh cắt từ catalog (xem mục 5.1).
 
-### 5.1 Ảnh Excel cho mã catalog đang dùng ảnh cắt (01/12/2026)
+### 5.1 Ảnh thay thế cho mã catalog đang dùng ảnh cắt (01/12/2026)
 - PDF catalog chỉ chứa mỗi trang một ảnh 1280×905 px (khoảng 150 px mỗi sản phẩm), nên ảnh cắt từ catalog luôn mờ.
 - Đã soát toàn bộ 390 ảnh trong 3 file Excel ("SẢN PHẨM LÀM CATALOG.xlsx", bảng giá ĐCNT, bảng giá VDTC) với 450 mã đang dùng ảnh cắt. Tiêu chí: ảnh đúng sản phẩm theo tên và mã (đúng loại, số tầng/ô, hình dáng, số chỗ), không cần cùng tấm ảnh với catalog.
-- **11 mã được thay ảnh Excel:** TT 08, 88, 189, 255, 261, 273, 282, 285, 289, 325, 337. Danh sách và lý do nằm trong `data/anh-excel-thay-the.tsv`. Ảnh catalog được giữ làm ảnh phụ.
+- **11 mã được thay ảnh Excel:** TT 08, 88, 189, 255, 261, 273, 282, 285, 289, 325, 337. Danh sách và lý do nằm trong `data/anh-thay-the.tsv`. Ảnh catalog được giữ làm ảnh phụ.
 - **Loại 7 cặp:**
   - TT 126 và TT 142: ảnh là gỗ mộc, còn catalog là MDF sơn màu.
   - TT 05, 50, 51, 264, 272: ảnh đã thuộc mã catalog khác khớp hơn (TT 41, 10, 11, 265, 278).
-- Ảnh Excel còn lại là mẫu khác hoặc đã được dùng. Nhóm bếp, văn phòng, giao thông – vườn cổ tích, dạy học – học liệu (176 mã) không có ảnh nào trong Excel. Muốn có ảnh nét cho 439 mã còn lại cần ảnh gốc từ Trung Tín.
+- Ảnh Excel còn lại là mẫu khác hoặc đã được dùng. Nhóm bếp, văn phòng, giao thông – vườn cổ tích, dạy học – học liệu (176 mã) không có ảnh nào trong Excel. Muốn có ảnh nét cho các mã còn lại cần ảnh gốc từ Trung Tín.
+- **34 mã lấy ảnh từ dochoitruongtin.com** (183 sản phẩm, 200 ảnh, cùng tiêu chí và đã duyệt bằng mắt từng cặp): TT 05, 76, 80, 86, 170, 311, 328, 365, 366, 369, 370, 371, 376, 384, 386, 387, 388, 397, 402, 404, 406, 407, 444, 471, 472, 478, 484, 501, 502, 506, 509, 510, 518, 530. Ảnh lưu ở `public/products/truongtin/`. Nguồn và đường dẫn trang gốc ghi trong `data/anh-thay-the.tsv`.
+- **Tổng cộng 45 mã đã có ảnh nét thay thế. Còn 405 mã dùng ảnh cắt từ catalog.**
 - Bổ sung ảnh cho 10 hàng riêng nội thất chưa có ảnh.
 - Mô tả chi tiết và chất liệu cho từng mã catalog. Hiện mô tả chỉ gồm mã, kích thước và nhóm.
 

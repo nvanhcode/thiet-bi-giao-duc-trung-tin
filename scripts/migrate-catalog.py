@@ -311,9 +311,9 @@ def base_for_ncc(r):
     return {}
 
 
-# Ảnh từ file Excel đã duyệt bằng mắt cho các mã catalog chưa có ảnh nét (docs/doi-chieu-catalog/data/anh-excel-thay-the.tsv)
+# Ảnh từ file Excel đã duyệt bằng mắt cho các mã catalog chưa có ảnh nét (docs/doi-chieu-catalog/data/anh-thay-the.tsv)
 EXCEL_IMAGE = {}
-with open(f"{DATA}/anh-excel-thay-the.tsv", encoding="utf-8") as f:
+with open(f"{DATA}/anh-thay-the.tsv", encoding="utf-8") as f:
     for line in f.read().splitlines()[1:]:
         code, img = line.split("\t")[:2]
         EXCEL_IMAGE[code] = img
@@ -440,7 +440,8 @@ src_count = defaultdict(int)
 for v in holder.values():
     src_count[v[0]] += 1
 print(f"Tổng sản phẩm: {len(products)}  (catalog 539: ảnh web nội thất {src_count['web']}, "
-      f"ảnh nhà cung cấp {src_count['ncc']}, ảnh cắt từ catalog {539 - len(holder)}; hàng riêng PAM: {pam_i})")
+      f"ảnh nhà cung cấp {src_count['ncc']}, ảnh thay thế đã duyệt {len(EXCEL_IMAGE)}, "
+      f"ảnh cắt từ catalog {539 - len(holder) - len(EXCEL_IMAGE)}; hàng riêng PAM: {pam_i})")
 print(f"Bỏ: {len(DROP)}  Redirect: {len(redirects)}")
 print("Không ảnh:", [p["name"] for p in products if not p["thumbnail"]])
 print("Ảnh dùng chung:", {k: v for k, v in img_use.items() if len(v) > 1})
