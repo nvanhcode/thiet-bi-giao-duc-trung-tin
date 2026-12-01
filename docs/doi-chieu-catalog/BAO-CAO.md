@@ -144,7 +144,7 @@ Script: `scripts/migrate-catalog.py`. Script đọc `products.json` gốc từ c
 
 **Việc còn lại cho người duyệt:**
 - 87 cặp ghép mức "khả năng cao": kiểm tra trên trang sản phẩm, ảnh web phải đúng mẫu catalog.
-- Bổ sung ảnh đẹp cho 332 mã đang dùng ảnh cắt từ catalog (xem mục 5.1).
+- Bổ sung ảnh đẹp cho 298 mã đang dùng ảnh cắt từ catalog (xem mục 5.1).
 
 ### 5.1 Ảnh thay thế cho mã catalog đang dùng ảnh cắt (01/12/2026)
 - PDF catalog chỉ chứa mỗi trang một ảnh 1280×905 px (khoảng 150 px mỗi sản phẩm), nên ảnh cắt từ catalog luôn mờ.
@@ -156,8 +156,9 @@ Script: `scripts/migrate-catalog.py`. Script đọc `products.json` gốc từ c
 - Ảnh Excel còn lại là mẫu khác hoặc đã được dùng. Nhóm bếp, văn phòng, giao thông – vườn cổ tích, dạy học – học liệu (176 mã) không có ảnh nào trong Excel. Muốn có ảnh nét cho các mã còn lại cần ảnh gốc từ Trung Tín.
 - **34 mã lấy ảnh từ dochoitruongtin.com** (183 sản phẩm, 200 ảnh, cùng tiêu chí và đã duyệt bằng mắt từng cặp): TT 05, 76, 80, 86, 170, 311, 328, 365, 366, 369, 370, 371, 376, 384, 386, 387, 388, 397, 402, 404, 406, 407, 444, 471, 472, 478, 484, 501, 502, 506, 509, 510, 518, 530. Ảnh lưu ở `public/products/truongtin/`. Nguồn và đường dẫn trang gốc ghi trong `data/anh-thay-the.tsv`.
 - **73 mã lấy ảnh từ các trang đại lý** (Tâm Phúc, Hà Huy, Phú Long, Sao Việt, Vạn Phúc; 4.780 sản phẩm). Nhiều ảnh trùng y hệt ảnh in trong catalog, chỉ là bản gốc lớn hơn. Chỉ dùng ảnh **không có logo hoặc chữ của trang khác**; mỗi ảnh đã được xem ở cỡ lớn. Ảnh lưu ở `public/products/daily/`; nguồn ghi trong `data/anh-thay-the.tsv`.
-- **Không xóa logo trên ảnh của trang khác.** Có 69 mã tìm được ảnh đúng sản phẩm nhưng chỉ có bản gắn logo hoặc chữ của đại lý. Các mã này vẫn dùng ảnh catalog; danh sách kèm link nằm trong `data/anh-chi-co-ban-logo.tsv`, dùng được nếu xin phép đại lý hoặc có ảnh gốc từ Trung Tín.
-- **Tổng cộng 118 mã đã có ảnh nét thay thế. Còn 332 mã dùng ảnh cắt từ catalog.**
+- **Không xóa logo trên ảnh của trang khác.** Có 52 mã tìm được ảnh đúng sản phẩm nhưng chỉ có bản gắn logo hoặc chữ của đại lý. Các mã này vẫn dùng ảnh catalog; danh sách kèm link nằm trong `data/anh-chi-co-ban-logo.tsv`, dùng được nếu xin phép đại lý hoặc có ảnh gốc từ Trung Tín.
+- **34 mã lấy ảnh từ 9 trang đại lý khác** (Phúc Hưng, Xuất Khẩu, Ngọc Diệp, Đoàn Khang, Hoàng Hà, Hà Nội Edu, Siêu thị đồ chơi mầm non, Đồ chơi mầm non; 7.809 sản phẩm), cùng tiêu chí: đúng sản phẩm và không có logo hoặc chữ. Trang Nhật Minh (dochoinhatminh.com) chặn kết nối nên chưa lấy được; có khoảng 28 ứng viên ở trang này để thử lại sau.
+- **Tổng cộng 152 mã đã có ảnh nét thay thế. Còn 298 mã dùng ảnh cắt từ catalog.**
 - Bổ sung ảnh cho 10 hàng riêng nội thất chưa có ảnh.
 - Mô tả chi tiết và chất liệu cho từng mã catalog. Hiện mô tả chỉ gồm mã, kích thước và nhóm.
 
