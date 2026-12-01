@@ -311,6 +311,13 @@ def base_for_ncc(r):
     return {}
 
 
+# Ảnh từ file Excel đã duyệt bằng mắt cho các mã catalog chưa có ảnh nét (docs/doi-chieu-catalog/data/anh-excel-thay-the.tsv)
+EXCEL_IMAGE = {}
+with open(f"{DATA}/anh-excel-thay-the.tsv", encoding="utf-8") as f:
+    for line in f.read().splitlines()[1:]:
+        code, img = line.split("\t")[:2]
+        EXCEL_IMAGE[code] = img
+
 # ---------------------------------------------------------------- 2) build
 products, cat_slug, web_slug, ncc_slug = [], {}, {}, {}
 for n in sorted(CAT):
@@ -323,6 +330,9 @@ for n in sorted(CAT):
         r = NCC_BY[src[1]]
         p = catalog_product(CAT[n], list(r["images"]), base_for_ncc(r))
         ncc_slug[src[1]] = p["slug"]
+    elif CAT[n]["code"] in EXCEL_IMAGE:
+        # Ảnh Excel nét hơn, đúng sản phẩm theo tên/mã; giữ ảnh catalog làm ảnh phụ
+        p = catalog_product(CAT[n], [EXCEL_IMAGE[CAT[n]["code"]], f"/products/trung-tin/tt-{n:03d}.jpg"])
     else:
         p = catalog_product(CAT[n])
     products.append(p)
