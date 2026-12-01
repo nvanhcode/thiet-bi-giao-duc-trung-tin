@@ -122,28 +122,30 @@ Với khoảng 88 sản phẩm khớp:
 
 Script: `scripts/migrate-catalog.py`. Script đọc `products.json` gốc từ commit `cdad88d` nên chạy lại được nhiều lần. Mọi quyết định ghép mẫu, bỏ và đặt tên đều ghi trong script. Chi tiết từng sản phẩm cũ có trong `3-ket-qua-chuyen-doi.csv`.
 
-**Kết quả: 730 sản phẩm**
+**Cập nhật 01/12/2026:** nhóm đồ chơi ngoài trời đã được nhập lại từ hai bảng giá nhà cung cấp "Bảng giá các bộ ĐCNT / VDTC 01-04-2026". Hai file này có đủ ảnh và ảnh khớp đúng tên. Dữ liệu đã trích nằm ở `data/ncc.json`, ảnh ở `public/products/ncc/`. Các cặp đã ghép catalog theo ảnh trước đó được chuyển sang ảnh mới (57 cặp). Ngoài ra ghép thêm DC088 → TT 207.
+
+**Kết quả: 805 sản phẩm**
 - **539 mã catalog `TT 01`…`TT 539`**, mã, tên và kích thước đúng theo catalog.
-  - 88 mã dùng ảnh web, vì ảnh nét hơn.
-  - 451 mã dùng ảnh cắt sạch từ PDF catalog, nằm trong `public/products/trung-tin/tt-xxx.jpg`.
-- **191 hàng riêng mã `PAM-001`…`PAM-191`**, là các sản phẩm web ngoài catalog.
-  - Tên đã sửa chính tả.
-  - Sản phẩm có ảnh lệch tên được đặt lại tên theo đúng ảnh, ví dụ ảnh con sâu có bánh xe giờ mang tên "Tàu hỏa bánh xe".
-- **86 sản phẩm web cũ bị bỏ**, gồm:
-  - sản phẩm trùng ảnh hoặc trùng mẫu,
-  - sản phẩm "HỆ THỐNG VUI CHƠI SỐ xx" không có ảnh,
-  - sản phẩm không ảnh mà catalog đã có mẫu tương ứng.
+  - 31 mã dùng ảnh web nội thất.
+  - 58 mã dùng ảnh nhà cung cấp.
+  - 450 mã dùng ảnh cắt từ PDF catalog (`public/products/trung-tin/tt-xxx.jpg`).
+- **266 hàng riêng mã `PAM-001`…`PAM-266`**:
+  - 111 sản phẩm nội thất, lấy từ web cũ;
+  - 155 sản phẩm đồ chơi ngoài trời, lấy từ hai bảng giá, có mô tả kỹ thuật bản mầm non và bản tiểu học.
+  - Tên hàng riêng trùng tên catalog mà khác mẫu được thêm "(mẫu 2)".
+- **8 sản phẩm nội thất web cũ bị bỏ**, do trùng hoặc không ảnh mà catalog đã có mẫu. Các sản phẩm "Hệ thống vui chơi số xx" trước đây bị bỏ vì không có ảnh, nay đã được khôi phục kèm ảnh.
+- **Không đưa giá nhập** trong bảng giá nhà cung cấp lên web.
 - **Chuyển hướng:** cả 365 đường dẫn cũ đều chuyển hướng vĩnh viễn (308) sang trang mới, hoặc sang danh mục nếu sản phẩm bị bỏ. Danh sách nằm ở `src/data/product-redirects.json`.
 - **Danh mục:** thêm 12 danh mục con theo mục lục catalog, ảnh đại diện danh mục lấy theo catalog. Các nhóm Văn phòng, Giao thông – vườn cổ tích, Dạy học – học liệu, Bếp nay đã có sản phẩm.
 - **Sửa lỗi in trong tên catalog khi đưa lên web:** TT 94 (in nhầm thành 194), "đèn" (TT 443, 444), "thể chất" (TT 320), "bóng rổ" (TT 358), "Xà đu" (TT 342), "giày dép" (TT 177), "gióng múa" (TT 193).
-- **Gỡ ảnh không đúng sản phẩm** ở 7 sản phẩm (TT-055, 056, 070, 084, 120, 122, 149 cũ). Hiện còn **16 hàng riêng chưa có ảnh**.
+- **Gỡ ảnh không đúng sản phẩm** ở 7 sản phẩm (TT-055, 056, 070, 084, 120, 122, 149 cũ). Hiện còn **10 hàng riêng nội thất chưa có ảnh**.
 - **Admin:** trang thêm sản phẩm mới gợi ý mã `PAM-xxx` kế tiếp. Mã `TT xx` chỉ dùng cho hàng trong catalog.
 - **Nội dung:** số liệu "260+ sản phẩm" trong nội dung trang được đổi thành "530+".
 
 **Việc còn lại cho người duyệt:**
 - 87 cặp ghép mức "khả năng cao": kiểm tra trên trang sản phẩm, ảnh web phải đúng mẫu catalog.
 - Bổ sung ảnh đẹp cho 451 mã đang dùng ảnh cắt từ catalog.
-- Bổ sung ảnh cho 16 hàng riêng chưa có ảnh.
+- Bổ sung ảnh cho 10 hàng riêng nội thất chưa có ảnh.
 - Mô tả chi tiết và chất liệu cho từng mã catalog. Hiện mô tả chỉ gồm mã, kích thước và nhóm.
 
 ## 6. Phương pháp và giới hạn

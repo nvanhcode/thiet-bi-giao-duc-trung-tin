@@ -153,7 +153,7 @@
     "slug": "bap-benh-thu-nhun",
     "description": "Bập bênh, thú nhún – theo catalog thiết bị mầm non.",
     "parentId": "cat-do-choi-ngoai-troi",
-    "image": "/products/catalog/vdtc_img_13.jpg",
+    "image": "/products/ncc/tc031.jpg",
     "displayOrder": 4
   },
   {
@@ -180,7 +180,7 @@
     "slug": "bo-the-chat-gym",
     "description": "Bộ thể chất - Gym – theo catalog thiết bị mầm non.",
     "parentId": "cat-do-choi-ngoai-troi",
-    "image": "/products/catalog/vdtc_img_88.jpg",
+    "image": "/products/ncc/tc051.jpg",
     "displayOrder": 7
   }
 ]

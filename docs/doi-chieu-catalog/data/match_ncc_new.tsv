@@ -1,0 +1,66 @@
+code	catalog_code	confidence	note
+HH 301		none	1 tháp mái lá + cột cọ, xoắn + trượt đôi + trượt con công; không có mẫu catalog tương ứng
+HH 302		similar	gần TT 206 (1 tháp, trượt đôi + xoắn) nhưng thêm thang leo cong, mái lá; không cùng thiết kế
+HH 303		similar	gần TT 237 (1 tháp, cầu thang, 1 trượt, xích đu chữ A 2 ghế); mái bạch tuộc, khác chi tiết
+HH 307		similar	gần TT 203 (1 tháp, 2 máng trượt hai bên); render có cầu thang thay thang leo
+HH 308		similar	gần TT 224 (đã dùng): 2 tháp nối ống chui, cầu thang, trượt + xoắn
+HH 309		similar	gần TT 225 (đã dùng): 2 tháp, trượt thẳng + trượt ống + trượt sóng
+HH 310		similar	gần TT 225 (đã dùng): 2 tháp, trượt + ống + xoắn; khác bố cục
+HH 311		similar	gần TT 216 (trượt đôi + xoắn, cầu nối); 2 mái khác hẳn
+HH 312		similar	gần TT 210 (2 tháp, xoắn + trượt, cầu nối); render có 3 máng + xoắn
+HH 314		none	5 khối 4 cầu trượt, dãy dài; không có mẫu catalog tương ứng (xa nhất là TT 217)
+HH 315		none	6 khối nhiều máng; không có mẫu catalog tương ứng
+HH 317		similar	gần TT 206 (1 tháp, xoắn + trượt đôi); thiết kế mới
+HH 318		similar	gần TT 237 (1 tháp, trượt có vòm, cầu thang, xích đu chữ A 2 ghế); mái lá, trượt đôi
+HH 319		none	1 tháp, xoắn + leo con công + trượt ống; không có mẫu tương ứng
+HH 320		similar	gần TT 231 (đã dùng): tháp, xoắn + trượt + xích đu 2 ghế; render có trượt ống
+HH 321		none	3 tháp mái lá/bạch tuộc dãy dài; không có mẫu tương ứng
+DC064		none	1 tháp mái vòm cung, 3 máng; xa TT 194 (2 tháp + xoắn)
+DC065		none	2 tháp (mái nhọn + vòm lưới), trượt, xoắn, trượt đôi; không có mẫu tương ứng
+DC066		similar	gần TT 210 (2 khối nối cầu, xoắn + trượt); mái bạch tuộc, cầu nhún
+DC069		similar	gần TT 203 (1 tháp 2 máng); render có thêm trượt sóng xanh
+DC070		none	1 tháp, trượt đôi, thang leo, khối thấp panel số; không có mẫu tương ứng
+DC072		similar	gần TT 201 (đã dùng): 1 tháp không mái, cầu thang + 1 trượt
+DC073		similar	gần TT 240 (đã dùng) / TT 230: tháp, trượt + trượt ống + xích đu 2 ghế
+DC074		similar	gần TT 201 (đã dùng): 1 tháp mái nhọn, cầu thang + 1 trượt
+DC075		similar	gần TT 202 (1 tháp, xoắn + cầu thang); thêm trượt thẳng
+DC076		similar	gần TT 230: 1 tháp, trượt thẳng + trượt ống + xích đu chữ A 2 ghế; cấu hình phổ biến, chi tiết khác
+DC077		similar	gần TT 231 (đã dùng): xoắn + trượt + xích đu 2 ghế, thêm leo sóng
+DC078		similar	gần TT 230: tháp, trượt ống + trượt thẳng + cầu thang + xích đu 2 ghế
+DC079		similar	gần TT 202 (1 tháp, xoắn); thêm trượt thẳng
+DC080		similar	gần TT 215 (1 tháp, trượt ống + trượt thẳng); render có 3 máng, mái bạch tuộc
+DC081		similar	gần TT 206 (1 tháp mái nhọn, xoắn + trượt)
+DC082		similar	gần TT 203 (1 tháp, 2 máng); render có cầu thang
+DC083		similar	gần TT 200 (đã dùng): tháp vòm cung + tháp nhọn + xà leo; render có xoắn, xích đu treo
+DC084		similar	gần TT 206 (xoắn + trượt sóng); 2 mái, 2 cầu thang
+DC085		none	dãy 2 tháp: xoắn, trượt ống, trượt dài; không có mẫu tương ứng
+DC087		similar	gần TT 226 (ống + trượt + xoắn, mái nhọn); khác bố cục
+DC088	TT 207	likely	cùng cấu hình TT 207: xích đu 2 ghế gắn bên trái, sàn có trượt ống, ống chui nối 2 sàn, trượt thẳng bên phải, 2 hoa + 1 cây cọ
+DC089		similar	gần TT 202 (1 tháp, xoắn + cầu thang)
+DC090		similar	gần TT 234: xà treo vòng + tháp + trượt + xích đu; render có thêm vách leo cong (TT 234 đã gán cho DC092)
+DC091		similar	gần TT 237: 1 tháp, trượt có vòm (render trượt đôi), cầu thang, xích đu chữ A 2 ghế
+DC092		similar	cùng bố cục TT 234 (lật): xích đu 2 ghế + tháp 1 trượt có vòm che + xà treo vòng tay kết thúc bằng thang (hạ xuống similar: ảnh catalog cũ, chưa chắc)
+DC093		similar	gần TT 226 (xoắn + ống + trượt sóng, mái nhọn)
+DC095		similar	gần TT 210 (2 tháp nối cầu, xoắn + trượt đôi)
+DC097		none	cụm 5 mái chóp nhiều máng (nhìn từ trên); không có mẫu tương ứng
+DC099		none	tháp, xích đu, leo con ốc, trượt + xoắn; không có mẫu tương ứng
+DC100		none	tháp, xoắn + leo con ốc + trượt ống; không có mẫu tương ứng
+DC101		none	2 tháp, nhiều máng + xoắn; không có mẫu tương ứng
+DC102		none	tháp nhọn + leo con cua, xoắn + trượt; không có mẫu tương ứng
+DC103		none	2 tháp, xoắn + trượt + trượt đôi + ống; không có mẫu tương ứng
+DC104		none	3 khối, xoắn + ống + trượt + xà; không có mẫu tương ứng
+DC105		none	3 tháp dãy dài; không có mẫu tương ứng
+DC106		none	xà vòng + tháp + leo con ốc + trượt; gần TT 234 một phần nhưng khác nhiều
+DC107		none	2 tháp + ống chui, nhiều máng; không có mẫu tương ứng
+DC109		none	xích đu + 2 tháp + ống + xoắn; không có mẫu tương ứng
+DC111		none	3 tháp mái con bọ; không có mẫu tương ứng
+DC112		none	2 tháp + ống chui + xích đu + xoắn (nhìn từ trên); không có mẫu tương ứng
+DC113		none	4 mái, 2 trượt + leo; không có mẫu tương ứng
+DC114		none	tháp, xoắn + trượt đôi + con ốc + xích đu; không có mẫu tương ứng
+DC116		similar	gần TT 246 (đã dùng): 2 tháp nối ống chui, trượt mỗi đầu; render có xoắn + trượt đôi
+DC117		none	2 tháp + ống chui + xoắn + xích đu; không có mẫu tương ứng
+DC118		none	2 tháp + ống chui, xoắn, trượt đôi (nhìn từ trên); không có mẫu tương ứng
+DC119		similar	gần TT 210 (2 tháp nối cầu, trượt + xoắn)
+DC120		none	tháp nhọn + cầu + khu leo cột (nhìn từ trên); không có mẫu tương ứng
+DC121		none	2 tháp, cầu, 2 trượt + thang cong; không có mẫu tương ứng
+DC123		similar	gần TT 201 (đã dùng): 1 tháp, cầu thang + 1 trượt + panel

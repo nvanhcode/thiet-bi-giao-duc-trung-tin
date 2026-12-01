@@ -3,13 +3,17 @@
 Chuyển dữ liệu sản phẩm sang chuẩn Catalog Trung Tín (phương án B).
 
 - 539 mã catalog (TT 01 … TT 539): mã + tên + kích thước theo catalog.
-  Ảnh: dùng ảnh web (nét hơn) nếu đã ghép được mẫu, nếu không thì dùng ảnh
-  cắt từ PDF catalog (public/products/trung-tin/tt-xxx.jpg).
+  Ảnh: ảnh web / ảnh nhà cung cấp (nét hơn) nếu đã ghép được mẫu,
+  nếu không thì ảnh cắt từ PDF catalog (public/products/trung-tin/tt-xxx.jpg).
 - Hàng ngoài catalog: giữ lại với mã riêng PAM-xxx.
-- Sản phẩm web trùng lặp / không còn ý nghĩa: bỏ và redirect slug cũ.
 
-Đầu vào: src/data/products.json (bản gốc lấy từ git, xem ORIGINAL_REF),
-docs/doi-chieu-catalog/data/{catalog.json, match_*.tsv}.
+Nguồn:
+- Nội thất (web cũ TT-001…156): products.json gốc ở commit ORIGINAL_REF
+  (lấy từ file "SẢN PHẨM LÀM CATALOG.xlsx"), ghép catalog trong data/match_A*.tsv.
+- Đồ chơi ngoài trời: 2 bảng giá nhà cung cấp "Bảng giá các bộ ĐCNT / VDTC 01-04-2026"
+  đã trích vào data/ncc.json (tên, mô tả, ảnh public/products/ncc/*). Ghép catalog:
+  trường "catalog" (chuyển từ lần ghép trước theo ảnh) + data/match_ncc_new.tsv.
+
 Đầu ra: src/data/products.json, src/data/categories.json,
 src/data/product-redirects.json, docs/doi-chieu-catalog/3-ket-qua-chuyen-doi.csv
 
@@ -17,6 +21,7 @@ Chạy:  python3 scripts/migrate-catalog.py
 """
 import csv
 import json
+import os
 import re
 import subprocess
 import unicodedata
@@ -32,8 +37,7 @@ def slugify(s):
     s = s.replace("đ", "d").replace("Đ", "D")
     s = unicodedata.normalize("NFKD", s)
     s = "".join(c for c in s if not unicodedata.combining(c))
-    s = re.sub(r"[^a-zA-Z0-9]+", "-", s).strip("-").lower()
-    return s
+    return re.sub(r"[^a-zA-Z0-9]+", "-", s).strip("-").lower()
 
 
 def cat_num(code):
@@ -45,16 +49,19 @@ def tt(n):
 
 
 def sentence_case(s):
-    s = s.strip()
-    if s.isupper():
+    s = re.sub(r"\s+", " ", s.strip())
+    letters = [c for c in s if c.isalpha()]
+    if letters and sum(c.isupper() for c in letters) / len(letters) > 0.8:
         s = s.lower()
     return s[:1].upper() + s[1:]
 
 
 def clean_name(s):
+    s = s.replace("Sè", "SỐ")
     s = sentence_case(s)
     s = re.sub(r"\bGía\b", "Giá", s)
     s = s.replace("Tủ ý tế", "Tủ y tế").replace("( ", "(").replace(" )", ")")
+    s = s.replace("ỗng", "ống").replace("Ỗng", "Ống").replace("(ko sàn)", "(không sàn)")
     return re.sub(r"\s+", " ", s)
 
 
@@ -83,9 +90,10 @@ CATALOG_NAME_FIXES = {
 }
 for n, (a, b) in CATALOG_NAME_FIXES.items():
     CAT[n]["name"] = CAT[n]["name"].replace(a, b)
+CATNAMES = {x["name"].strip().lower() for x in catalog}
 
 MATCH = {}
-for f in ["A1", "A2", "B", "C"]:
+for f in ["A1", "A2"]:
     for r in csv.reader(open(f"{DATA}/match_{f}.tsv"), delimiter="\t"):
         if r and r[0].startswith("#"):
             break
@@ -94,106 +102,34 @@ for f in ["A1", "A2", "B", "C"]:
             MATCH[r[0]] = {"cat": cat_num(r[2]) if r[2] and r[4] in ("exact", "likely") else None,
                            "conf": r[4], "note": r[5]}
 
-# ---------------------------------------------------------------- decisions
-# Ghép web -> catalog (theo ảnh). Ghi đè / bổ sung so với kết quả đối chiếu:
-MATCH_OVERRIDE = {
-    # Thú nhún đế ống thép: cùng khuôn thân với catalog nhưng khác đế -> hàng riêng
-    "TT-354": None, "TT-355": None, "TT-356": None, "TT-357": None,
-    # Khung leo khác ảnh với TT-347 (đã giữ TT 339) -> hàng riêng
-    "TT-363": None,
-    # Hai sản phẩm phản / giá vẽ: chọn bản giống ảnh catalog nhất, bản kia thành hàng riêng
-    "TT-063": None, "TT-100": None,
-}
+NCC = json.load(open(f"{DATA}/ncc.json"))
+NEW_NCC_MATCH = {}
+if os.path.exists(f"{DATA}/match_ncc_new.tsv"):
+    for r in csv.DictReader(open(f"{DATA}/match_ncc_new.tsv"), delimiter="\t"):
+        if r["confidence"] in ("exact", "likely") and r["catalog_code"].strip():
+            NEW_NCC_MATCH[r["code"].strip()] = (cat_num(r["catalog_code"]), r["confidence"])
 
-# Sản phẩm web bỏ đi -> redirect tới (mã web còn giữ | mã catalog | danh mục)
+# ---------------------------------------------------------------- decisions: nội thất (web cũ TT-001…156)
+MATCH_OVERRIDE = {"TT-063": None, "TT-100": None}  # chọn bản giống ảnh catalog nhất, bản kia thành hàng riêng
+
 DROP = {
     # trùng ảnh / trùng mẫu
-    "TT-106": ("cat", 11), "TT-146": ("cat", 78), "TT-361": ("cat", 258),
-    "TT-214": ("web", "TT-161"), "TT-210": ("web", "TT-162"), "TT-248": ("web", "TT-171"),
-    "TT-252": ("web", "TT-175"), "TT-211": ("web", "TT-180"), "TT-199": ("web", "TT-183"),
-    "TT-265": ("cat", 291), "TT-269": ("cat", 317), "TT-271": ("cat", 270),
-    "TT-290": ("cat", 334), "TT-296": ("cat", 252),
-    "TT-301": ("cat", 308), "TT-302": ("cat", 308), "TT-303": ("cat", 308),
-    "TT-306": ("web", "TT-261"), "TT-309": ("cat", 268), "TT-312": ("web", "TT-325"),
-    "TT-313": ("web", "TT-324"),
+    "TT-106": ("cat", 11), "TT-146": ("cat", 78),
     # không ảnh, đã có mẫu tương ứng trong catalog / trùng tên
     "TT-075": ("cat", 191), "TT-104": ("cat", 11), "TT-117": ("cat", 38),
     "TT-155": ("cat", 77), "TT-156": ("web", "TT-154"), "TT-093": ("danh-muc", "cat-noi-that-phong-hoc"),
-    "TT-268": ("danh-muc", "cat-do-choi-ngoai-troi"), "TT-295": ("cat", 273), "TT-340": ("cat", 358),
-    # ảnh không phải sản phẩm, tên không xác định được
-    "TT-358": ("danh-muc", "cat-do-choi-ngoai-troi"),
 }
-# "HỆ THỐNG VUI CHƠI SỐ xx" không ảnh, không khớp catalog -> bỏ
-for code, p in WEB.items():
-    if p["name"].upper().startswith("HỆ THỐNG VUI CHƠI") and not p["thumbnail"] and code not in DROP:
-        DROP[code] = ("danh-muc", "cat-do-choi-ngoai-troi")
-
-# Hàng riêng: tên mới (ảnh và tên trên web bị lệch -> đặt tên theo đúng ảnh)
 PAM_NAMES = {
-    # nội thất
     "TT-063": "Phản bệt", "TT-100": "Giá vẽ 2 mặt bảng xanh",
-    # tên trùng nhau trên web -> đánh số mẫu
     "TT-041": "Bàn hình bông hoa (mẫu 2)", "TT-044": "Bộ bàn lục lăng (mẫu 2)",
     "TT-132": "Quầy bán hàng (mẫu 2)",
-    # nhà chơi liên hoàn
-    "TT-160": "Nhà chơi 2 tháp mái chóp, cầu trượt xoắn và cầu sóng",
-    "TT-161": "Nhà chơi 2 tháp mái nấm, ống chui và xích đu 2 ghế",
-    "TT-162": "Nhà chơi 1 tháp mái nấm, cầu trượt kép",
-    "TT-171": "Nhà chơi tháp hoa bướm, cầu trượt và 2 xích đu",
-    "TT-175": "Nhà chơi 1 tháp, cầu trượt và thang xoắn",
-    "TT-180": "Nhà chơi mái vương miện, ống cầu vồng và cầu trượt xoắn",
-    "TT-183": "Nhà chơi 2 tháp mái lá và mái bọ rùa, 3 cầu trượt",
-    "TT-213": "Nhà chơi liên hoàn vách cua, ốc sên và nhiều cầu trượt",
-    "TT-225": "Nhà chơi liên hoàn 3 tháp mái màu, xích đu và cầu ống",
-    "TT-228": "Nhà chơi tháp mái nấm, ống chui, cầu xoắn và vách leo",
-    "TT-230": "Nhà chơi 2 tháp mái nấm và mái nhà, cầu xoắn, cầu ống",
-    "TT-234": "Nhà chơi liên hoàn 3 tháp mái lá và mái hoa",
-    "TT-236": "Bộ vận động trụ hoa, cầu trượt, bảng số và xà đơn",
-    "TT-237": "Nhà chơi mái bạch tuộc, 3 cầu trượt",
-    "TT-239": "Nhà chơi mái ô bạch tuộc, ống chui, cầu kép và cầu xoắn",
-    # vận động, thú nhún, bập bênh
-    "TT-260": "Bộ vận động ngoài trời số 1", "TT-261": "Bộ vận động ngoài trời số 2",
-    "TT-262": "Bộ vận động ngoài trời số 3", "TT-263": "Bộ vận động ngoài trời số 4",
-    "TT-264": "Bộ vận động ngoài trời số 5", "TT-266": "Bộ vận động ngoài trời số 7",
-    "TT-267": "Bộ vận động ngoài trời số 8", "TT-270": "Bộ vận động ngoài trời số 9",
-    "TT-273": "Bộ vận động ngoài trời số 12", "TT-274": "Bộ vận động ngoài trời số 13",
-    "TT-275": "Bộ vận động ngoài trời số 14",
-    "TT-277": "Đu quay 4 ghế có vô lăng",
-    "TT-285": "Bập bênh trục giữa 2 cá ngựa",
-    "TT-316": "Mâm quay 6 con giống (không sàn)",
-    "TT-318": "Cầu trượt đôi có thang leo",
-    "TT-321": "Bập bênh 2 ghế đơn", "TT-322": "Bập bênh 4 ghế đơn",
-    "TT-324": "Bộ vận động liên hoàn", "TT-325": "Cầu thăng bằng treo",
-    "TT-326": "Nhà chòi mái ngói màu", "TT-327": "Mâm quay đĩa 3 con giống",
-    "TT-328": "Bập bênh khung cong 2 ghế đơn",
-    "TT-331": "Vòm leo nhựa", "TT-332": "Trụ ống trượt",
-    "TT-333": "Vòng thăng bằng cong có cột", "TT-334": "Khung leo lưới hình vòm",
-    "TT-335": "Khung leo lục giác", "TT-336": "Bộ 2 khung xích đu và cầu trượt",
-    "TT-337": "Khung leo hình học", "TT-338": "Bập bênh chữ thập 4 ghế",
-    "TT-339": "Nhà chơi liên hoàn cầu trượt và vòm thang",
-    "TT-341": "Khung bạt nhún kết hợp vách leo", "TT-342": "Ống chui ngắn",
-    "TT-343": "Nhà chơi liên hoàn cây dừa và cầu trượt",
-    "TT-344": "Thú nhún ngựa khớp nối",
-    "TT-345": "Liên hoàn ống chui - leo núi - dao động",
-    "TT-346": "Bập bênh cá heo 1 chỗ",
-    "TT-348": "Thú nhún cá heo đế ống", "TT-349": "Thú nhún chó con đế ống",
-    "TT-350": "Thú nhún con bò đế ống", "TT-351": "Thú nhún con sóc đế ống",
-    "TT-352": "Thú nhún máy bay 1 chỗ đế ống", "TT-353": "Thú nhún cá ngựa đế ống",
-    "TT-354": "Thú nhún con mèo đế ống", "TT-355": "Thú nhún con chó đế ống",
-    "TT-356": "Thú nhún con chim đế ống", "TT-357": "Thú nhún con cá đế ống",
-    "TT-359": "Thú nhún con sâu", "TT-360": "Bộ khung vận động có ống chui",
-    "TT-362": "Vòm leo núi có cột", "TT-363": "Khung leo thang kết hợp vách leo núi",
-    "TT-364": "Bập bênh trục giữa 2 con ngựa", "TT-365": "Vòm leo núi kết hợp lưới leo",
-    "TT-366": "Bập bênh trục giữa 2 con tê giác", "TT-367": "Vách leo núi ghép mảnh",
-    "TT-368": "Thú nhún hươu cao cổ", "TT-369": "Thú nhún con tê giác",
-    "TT-370": "Thú nhún con trâu", "TT-371": "Tàu hỏa bánh xe",
 }
-# Hàng riêng mà tên bị đổi hẳn -> mô tả cũ (lấy từ Excel) không còn đúng, viết lại
-RENAMED_DESCRIPTION = set(PAM_NAMES) - {"TT-063", "TT-321", "TT-322", "TT-324", "TT-325", "TT-345", "TT-316",
-                                        "TT-041", "TT-044", "TT-132", "TT-100"}
-
 # Ảnh web không phải sản phẩm / không khớp sản phẩm -> gỡ ảnh, giữ sản phẩm
 REMOVE_IMAGE = {"TT-055", "TT-056", "TT-070", "TT-084", "TT-120", "TT-122", "TT-149"}
+
+# Web cũ TT-157…371 (đồ chơi ngoài trời) được thay bằng dữ liệu nhà cung cấp.
+# Hai dòng trùng "Bộ thể chất số 9/10" (không ảnh) -> trỏ về dòng có ảnh.
+OLD_DUP_TO_NCC = {"TT-268": "TC009", "TT-269": "TC010"}
 
 # ---------------------------------------------------------------- categories
 
@@ -205,9 +141,7 @@ SECTION_CAT = {
     "THIẾT BỊ GIAO THÔNG - VƯỜN CỔ TÍCH - MÔI TRƯỜNG": "cat-giao-thong-vuon-co-tich",
     "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU": "cat-day-hoc-hoc-lieu",
 }
-# Danh mục con theo mục lục catalog
 SUBCATS = [
-    # (id, tên, parent, [subsection trong catalog])
     ("cat-gia-ke-go-thong", "Giá kệ gỗ thông", "cat-noi-that-phong-hoc", ["Giá kệ gỗ thông"], 1),
     ("cat-ban-ghe", "Bàn ghế", "cat-noi-that-phong-hoc", ["Bàn ghế"], 2),
     ("cat-go-mdf", "Gỗ MDF", "cat-noi-that-phong-hoc", ["Gỗ MDF"], 3),
@@ -231,31 +165,34 @@ def catalog_categories(x):
     return ids
 
 
-def pam_categories(code):
-    n = int(code[3:])
-    if n <= 156:
-        return ["cat-noi-that-phong-hoc"]
-    if n <= 259:
+def ncc_categories(row):
+    if row["group"] == "DCNT":
         return ["cat-do-choi-ngoai-troi", "cat-lien-hoan-cau-truot"]
-    return ["cat-do-choi-ngoai-troi"]
+    n = row["name"].upper()
+    if any(k in n for k in ("XÍCH ĐU", "ĐU QUAY", "MÂM QUAY")):
+        sub = "cat-xich-du-du-quay-mam-quay"
+    elif any(k in n for k in ("THÚ NHÚN", "NHÚN", "BẬP BÊNH")):
+        sub = "cat-bap-benh-thu-nhun"
+    elif any(k in n for k in ("BỂ", "NHÀ BÓNG", "ỐNG CHUI", "ỖNG CHUI")):
+        sub = "cat-be-bong-ham-chui"
+    else:
+        sub = "cat-bo-the-chat"
+    return ["cat-do-choi-ngoai-troi", sub]
 
 
-# ---------------------------------------------------------------- build
+# ---------------------------------------------------------------- builders
 
 WARRANTY = {"key": "Bảo hành", "value": "12 - 24 tháng chính hãng"}
 ORIGIN = {"key": "Xuất xứ", "value": "Phân phối chính hãng bởi Phúc An Minh"}
 
 
-def catalog_product(x, web=None):
+def catalog_product(x, images=None, base=None):
     code = tt(x["n"])
     name = x["name"]
     slug = f"{slugify(name)}-{slugify(code)}"
     group = x["subsection"] or sentence_case(x["section"])
     dims = x["dims"].strip()
-    if web:
-        images = list(web["images"]) or [web["thumbnail"]]
-    else:
-        images = [f"/products/trung-tin/tt-{x['n']:03d}.jpg"]
+    images = images or [f"/products/trung-tin/tt-{x['n']:03d}.jpg"]
     specs = [{"key": "Mã sản phẩm", "value": code}]
     if dims:
         specs.append({"key": "Kích thước", "value": dims})
@@ -267,128 +204,182 @@ def catalog_product(x, web=None):
             + (f"<li>Kích thước: {dims}</li>" if dims else "")
             + f"<li>Nhóm sản phẩm: {group}</li></ul>"
             "<p>Liên hệ Phúc An Minh để được tư vấn chất liệu, màu sắc, kích thước theo yêu cầu và báo giá chi tiết.</p>")
+    base = base or {}
     return OrderedDict(
         id=f"prod-{slug}", name=name, slug=slug, code=code,
         categoryIds=catalog_categories(x),
-        price=web.get("price", "Liên hệ") if web else "Liên hệ",
-        oldPrice=web.get("oldPrice", 0) if web else 0,
-        discount=web.get("discount") if web else None,
+        price=base.get("price", "Liên hệ"), oldPrice=base.get("oldPrice", 0), discount=base.get("discount"),
         thumbnail=images[0], images=images,
         summary=f"{name} (Mã {code}).{dims_txt} Phân phối chính hãng bởi Phúc An Minh.",
         description=desc, specifications=specs,
-        inStock=True, isHot=bool(web.get("isHot")) if web else False,
+        inStock=True, isHot=bool(base.get("isHot")),
         origin="Phân phối chính hãng Phúc An Minh",
     )
 
 
-def pam_product(web, code):
+def pam_from_web(web, code):
     old_code = web["code"]
-    renamed = old_code in PAM_NAMES
     name = PAM_NAMES.get(old_code) or clean_name(web["name"])
     slug = f"{slugify(name)}-{slugify(code)}"
     images = [] if old_code in REMOVE_IMAGE else (list(web["images"]) or ([web["thumbnail"]] if web["thumbnail"] else []))
-    p = OrderedDict(
-        id=f"prod-{slug}", name=name, slug=slug, code=code,
-        categoryIds=pam_categories(old_code),
+
+    def fix(s):
+        s = s.replace(f"Mã {old_code}", f"Mã {code}").replace(old_code, code)
+        old_num = old_code[3:].lstrip("0")
+        s = s.replace(f"Mã TT-{old_num})", f"Mã {code})")
+        return s.replace(web["name"], name)
+
+    specs = []
+    for s in web.get("specifications", []):
+        if s["key"] == "Mã sản phẩm":
+            s = {"key": "Mã sản phẩm", "value": code}
+        elif s["key"] == "Chất liệu" and s["value"].startswith("Gỗ tự nhiên / Thép"):
+            continue  # văn mẫu dùng chung, không đúng cho từng sản phẩm
+        specs.append(s)
+    return OrderedDict(
+        id=f"prod-{slug}", name=name, slug=slug, code=code, categoryIds=["cat-noi-that-phong-hoc"],
         price=web.get("price", "Liên hệ"), oldPrice=web.get("oldPrice", 0), discount=web.get("discount"),
         thumbnail=images[0] if images else "", images=images,
+        summary=fix(web.get("summary", "")), description=fix(web.get("description", "")), specifications=specs,
+        inStock=True, isHot=bool(web.get("isHot")), origin=web.get("origin", "Phân phối chính hãng Phúc An Minh"),
     )
-    if old_code in RENAMED_DESCRIPTION:
-        p["summary"] = f"{name} (Mã {code}). Phân phối chính hãng bởi Phúc An Minh."
-        p["description"] = (f"<p><strong>{name}</strong> (Mã sản phẩm: <strong>{code}</strong>) là thiết bị vui chơi, "
-                            "vận động ngoài trời cho trường mầm non do Phúc An Minh phân phối.</p>"
-                            "<p>Liên hệ Phúc An Minh để được tư vấn kích thước, màu sắc và báo giá chi tiết.</p>")
-        p["specifications"] = [{"key": "Mã sản phẩm", "value": code}, ORIGIN, WARRANTY]
-    else:
-        def fix(s):
-            s = s.replace(f"Mã {old_code}", f"Mã {code}").replace(old_code, code)
-            old_num = old_code[3:].lstrip("0")
-            s = s.replace(f"Mã TT-{old_num})", f"Mã {code})")
-            return s.replace(web["name"], name)
-        p["summary"] = fix(web.get("summary", ""))
-        p["description"] = fix(web.get("description", ""))
-        specs = []
-        for s in web.get("specifications", []):
-            if s["key"] == "Mã sản phẩm":
-                s = {"key": "Mã sản phẩm", "value": code}
-            elif s["key"] == "Chất liệu" and s["value"].startswith("Gỗ tự nhiên / Thép"):
-                continue  # văn mẫu dùng chung, không đúng cho từng sản phẩm
-            specs.append(s)
-        p["specifications"] = specs
-    p.update(inStock=True, isHot=bool(web.get("isHot")), origin=web.get("origin", "Phân phối chính hãng Phúc An Minh"))
-    return p
 
 
-# 1) web -> catalog
-holder = {}  # catalog n -> web code (bản được giữ)
+def ncc_dims(desc):
+    m = re.match(r"\s*(?:KT:\s*)?((?:Dài|Đường kính|Rộng|Cao).{0,80}?Cao\s*[\d.,]+\s*m)\b", desc)
+    return m.group(1).strip() if m else ""
+
+
+def pam_from_ncc(row, code, base):
+    name = clean_name(row["name"])
+    if name.lower() in CATNAMES:  # tránh trùng tên với một mã catalog khác mẫu
+        name += " (mẫu 2)"
+    slug = f"{slugify(name)}-{slugify(code)}"
+    dims = ncc_dims(row["desc_mn"])
+    specs = [{"key": "Mã sản phẩm", "value": code}]
+    if dims:
+        specs.append({"key": "Kích thước", "value": dims})
+    specs += [ORIGIN, WARRANTY]
+    desc = f"<p><strong>{name}</strong> (Mã sản phẩm: <strong>{code}</strong>) do Phúc An Minh phân phối.</p>"
+    if row["desc_mn"]:
+        desc += f"<h3>Thông số kỹ thuật (bản mầm non):</h3><p>{row['desc_mn']}</p>"
+    if row["desc_th"] and row["desc_th"] != row["desc_mn"]:
+        desc += f"<h3>Bản dành cho tiểu học, khu vui chơi:</h3><p>{row['desc_th']}</p>"
+    desc += "<p>Liên hệ Phúc An Minh để được tư vấn và báo giá chi tiết.</p>"
+    return OrderedDict(
+        id=f"prod-{slug}", name=name, slug=slug, code=code, categoryIds=ncc_categories(row),
+        price=base.get("price", "Liên hệ"), oldPrice=base.get("oldPrice", 0), discount=base.get("discount"),
+        thumbnail=row["images"][0], images=list(row["images"]),
+        summary=f"{name} (Mã {code})." + (f" Kích thước: {dims}." if dims else "") + " Phân phối chính hãng bởi Phúc An Minh.",
+        description=desc, specifications=specs,
+        inStock=True, isHot=bool(base.get("isHot")), origin="Phân phối chính hãng Phúc An Minh",
+    )
+
+
+# ---------------------------------------------------------------- 1) chọn sản phẩm giữ mã catalog
 CONF_RANK = {"exact": 0, "likely": 1}
+holder = {}  # n -> ("web", code) | ("ncc", supplier code)
 for code in sorted(WEB, key=lambda c: int(c[3:])):
-    if code in DROP:
+    if int(code[3:]) > 156 or code in DROP:
         continue
-    m = MATCH[code]
-    n = MATCH_OVERRIDE.get(code, m["cat"]) if code in MATCH_OVERRIDE else m["cat"]
+    n = MATCH_OVERRIDE[code] if code in MATCH_OVERRIDE else MATCH[code]["cat"]
     if n is None:
         continue
     if n in holder:
-        prev = holder[n]
-        if CONF_RANK[m["conf"]] < CONF_RANK[MATCH[prev]["conf"]]:
-            holder[n] = code
-            DROP[prev] = ("cat", n)
+        prev = holder[n][1]
+        if CONF_RANK[MATCH[code]["conf"]] < CONF_RANK[MATCH[prev]["conf"]]:
+            holder[n] = ("web", code); DROP[prev] = ("cat", n)
         else:
             DROP[code] = ("cat", n)
     else:
-        holder[n] = code
-# override list: these were matched but must be hàng riêng
-for code, val in MATCH_OVERRIDE.items():
-    if val is None:
-        for n, h in list(holder.items()):
-            if h == code:
-                del holder[n]
+        holder[n] = ("web", code)
 
-products, log = [], []
-cat_slug = {}
+NCC_BY = {r["code"]: r for r in NCC}
+for r in NCC:
+    n = cat_num(r["catalog"]) if r.get("catalog") else (NEW_NCC_MATCH.get(r["code"], (None,))[0])
+    if n is None:
+        continue
+    if n in holder:  # đã có sản phẩm khác giữ mã -> bản này thành hàng riêng
+        continue
+    holder[n] = ("ncc", r["code"])
+
+
+def base_for_ncc(r):
+    for oc in r.get("old_codes", []):
+        if oc in WEB:
+            return WEB[oc]
+    return {}
+
+
+# ---------------------------------------------------------------- 2) build
+products, cat_slug, web_slug, ncc_slug = [], {}, {}, {}
 for n in sorted(CAT):
-    web = WEB[holder[n]] if n in holder else None
-    p = catalog_product(CAT[n], web)
+    src = holder.get(n)
+    if src and src[0] == "web":
+        w = WEB[src[1]]
+        p = catalog_product(CAT[n], list(w["images"]) or [w["thumbnail"]], w)
+        web_slug[src[1]] = p["slug"]
+    elif src:
+        r = NCC_BY[src[1]]
+        p = catalog_product(CAT[n], list(r["images"]), base_for_ncc(r))
+        ncc_slug[src[1]] = p["slug"]
+    else:
+        p = catalog_product(CAT[n])
     products.append(p)
     cat_slug[n] = p["slug"]
 
-# 2) hàng riêng
-web_slug = {}
 pam_i = 0
+held_web = {v[1] for v in holder.values() if v[0] == "web"}
+held_ncc = {v[1] for v in holder.values() if v[0] == "ncc"}
 for code in sorted(WEB, key=lambda c: int(c[3:])):
-    if code in DROP or code in holder.values():
+    if int(code[3:]) > 156 or code in DROP or code in held_web:
         continue
     pam_i += 1
-    p = pam_product(WEB[code], f"PAM-{pam_i:03d}")
+    p = pam_from_web(WEB[code], f"PAM-{pam_i:03d}")
     products.append(p)
     web_slug[code] = p["slug"]
-for n, code in holder.items():
-    web_slug[code] = cat_slug[n]
+for r in NCC:
+    if r["code"] in held_ncc:
+        continue
+    pam_i += 1
+    p = pam_from_ncc(r, f"PAM-{pam_i:03d}", base_for_ncc(r))
+    products.append(p)
+    ncc_slug[r["code"]] = p["slug"]
 
-# 3) redirects + log
-redirects = {}
+# ---------------------------------------------------------------- 3) redirects + log
+old_to_ncc = {oc: r["code"] for r in NCC for oc in r.get("old_codes", [])}
+old_to_ncc.update(OLD_DUP_TO_NCC)
+by_slug = {p["slug"]: p for p in products}
 cats_now = {c["id"]: c for c in json.load(open(f"{ROOT}/src/data/categories.json"))}
+redirects, log = {}, []
 for code in sorted(WEB, key=lambda c: int(c[3:])):
     old = WEB[code]["slug"]
-    new_p = next((p for p in products if p["slug"] == web_slug.get(code)), None)
     if code in DROP:
         kind, ref = DROP[code]
-        if kind == "cat":
-            target = f"/san-pham/{cat_slug[ref]}"; act = f"Bỏ (trùng) -> {tt(ref)}"
-        elif kind == "web":
-            target = f"/san-pham/{web_slug[ref]}"; act = f"Bỏ (trùng) -> sản phẩm của {ref}"
-        else:
-            target = f"/danh-muc/{cats_now[ref]['slug']}"; act = "Bỏ (không ảnh, không xác định) -> danh mục"
+        target = (f"/san-pham/{cat_slug[ref]}" if kind == "cat" else
+                  f"/san-pham/{web_slug[ref]}" if kind == "web" else
+                  f"/danh-muc/{cats_now[ref]['slug']}")
+        act = "Bỏ (trùng / không ảnh)"
         redirects[old] = target
         log.append([code, WEB[code]["name"], act, "", "", target])
+        continue
+    if int(code[3:]) > 156:
+        nc = old_to_ncc[code]
+        new = by_slug[ncc_slug[nc]]
+        act = f"Thay bằng dữ liệu nhà cung cấp ({nc})"
     else:
-        if new_p["slug"] != old:
-            redirects[old] = f"/san-pham/{new_p['slug']}"
-        kind = "Đổi sang mã catalog" if new_p["code"].startswith("TT ") else "Hàng riêng (mã PAM)"
-        if code in REMOVE_IMAGE:
-            kind += ", gỡ ảnh sai"
-        log.append([code, WEB[code]["name"], kind, new_p["code"], new_p["name"], f"/san-pham/{new_p['slug']}"])
+        new = by_slug[web_slug[code]]
+        act = "Giữ"
+    act += ", mã catalog" if new["code"].startswith("TT ") else ", hàng riêng"
+    if code in REMOVE_IMAGE:
+        act += ", gỡ ảnh sai"
+    if new["slug"] != old:
+        redirects[old] = f"/san-pham/{new['slug']}"
+    log.append([code, WEB[code]["name"], act, new["code"], new["name"], f"/san-pham/{new['slug']}"])
+for r in NCC:
+    if not r.get("old_codes"):
+        new = by_slug[ncc_slug[r["code"]]]
+        log.append(["(mới)", f"{r['code']} {r['name']}", "Thêm mới từ bảng giá nhà cung cấp", new["code"], new["name"], f"/san-pham/{new['slug']}"])
 
 # ---------------------------------------------------------------- checks
 codes = [p["code"] for p in products]
@@ -396,6 +387,9 @@ slugs = [p["slug"] for p in products]
 assert len(codes) == len(set(codes)), "trùng mã"
 assert len(slugs) == len(set(slugs)), "trùng slug"
 assert sum(c.startswith("TT ") for c in codes) == 539
+for p in products:
+    for i in p["images"]:
+        assert os.path.exists(f"{ROOT}/public{i}"), i
 img_use = defaultdict(list)
 for p in products:
     for i in p["images"]:
@@ -429,12 +423,14 @@ json.dump(cats, open(f"{ROOT}/src/data/categories.json", "w"), ensure_ascii=Fals
 json.dump(redirects, open(f"{ROOT}/src/data/product-redirects.json", "w"), ensure_ascii=False, indent=2)
 with open(f"{ROOT}/docs/doi-chieu-catalog/3-ket-qua-chuyen-doi.csv", "w", encoding="utf-8-sig", newline="") as f:
     w = csv.writer(f)
-    w.writerow(["Mã web cũ", "Tên web cũ", "Xử lý", "Mã mới", "Tên mới", "Đường dẫn mới / redirect"])
+    w.writerow(["Mã web cũ", "Tên web cũ / nguồn", "Xử lý", "Mã mới", "Tên mới", "Đường dẫn mới / redirect"])
     w.writerows(log)
 
-n_cat_web = len(holder)
-n_pam = pam_i
-print(f"Tổng sản phẩm: {len(products)}  (catalog: 539, trong đó dùng ảnh web: {n_cat_web}; hàng riêng PAM: {n_pam})")
+src_count = defaultdict(int)
+for v in holder.values():
+    src_count[v[0]] += 1
+print(f"Tổng sản phẩm: {len(products)}  (catalog 539: ảnh web nội thất {src_count['web']}, "
+      f"ảnh nhà cung cấp {src_count['ncc']}, ảnh cắt từ catalog {539 - len(holder)}; hàng riêng PAM: {pam_i})")
 print(f"Bỏ: {len(DROP)}  Redirect: {len(redirects)}")
-print("Không ảnh:", sum(1 for p in products if not p["thumbnail"]))
+print("Không ảnh:", [p["name"] for p in products if not p["thumbnail"]])
 print("Ảnh dùng chung:", {k: v for k, v in img_use.items() if len(v) > 1})
