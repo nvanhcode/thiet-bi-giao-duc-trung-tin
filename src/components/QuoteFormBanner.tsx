@@ -260,7 +260,7 @@ export default function QuoteFormBanner({ siteInfo = defaultSiteInfo }: QuoteFor
                   className="w-full bg-[#c8102e] hover:bg-[#a00c24] text-white font-extrabold text-xs py-2.5 px-4 rounded-lg transition-all shadow-md flex items-center justify-center gap-2 group cursor-pointer"
                 >
                   <PhoneCall className="w-4 h-4 text-yellow-300 animate-bounce" />
-                  <span>Gọi Hotline: {siteInfo.hotline || "0978 618 790"}</span>
+                  <span>Gọi Hotline: {siteInfo.hotline || "0962 402 681"}</span>
                 </a>
               </div>
 

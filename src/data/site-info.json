@@ -3,12 +3,12 @@
   "siteSubName": "Đồ Chơi & Thiết Bị Giáo Dục Mầm Non",
   "logoText": "PHÚC AN MINH",
   "logoUrl": "/logo.png",
-  "hotline": "0978 618 790",
+  "hotline": "0962 402 681",
   "landline": "0982 402 681",
   "email": "Phucanminhgroup@gmail.com",
   "address": "Xóm 3 – Thôn Yên Bài- Xã Tiến Thắng – TP. Hà Nội",
   "factoryAddress": "Số 15 Đường Vĩ Cầm 4, KĐT An Lạc Green Symphony, Sơn Đồng Hà Nội",
-  "zaloNumber": "0978618790",
+  "zaloNumber": "0962402681",
   "facebookUrl": "https://web.facebook.com/dochoingoaitroi/",
   "youtubeUrl": "",
   "tiktokUrl": "",
@@ -20,7 +20,7 @@
   "ogImageUrl": "/og-image.jpg",
   "workingHours": "07:30 - 18:00 (Từ Thứ 2 đến Chủ Nhật)",
   "workingHoursDescription": "Đội ngũ tư vấn & chăm sóc khách hàng luôn sẵn sàng tiếp nhận yêu cầu báo giá và khảo sát công trình.",
-  "contactDescription": "Công ty TNHH Thương Mại Công Nghệ Phúc An Minh sẵn sàng hỗ trợ tư vấn thiết kế, gửi catalog 260+ sản phẩm mầm non và báo giá trực tiếp cho quý trường, đại lý và chủ đầu tư.",
+  "contactDescription": "Công ty TNHH Thương Mại Công Nghệ Phúc An Minh sẵn sàng hỗ trợ tư vấn thiết kế, gửi catalog 530+ sản phẩm mầm non và báo giá trực tiếp cho quý trường, đại lý và chủ đầu tư.",
   "bannerSlides": [
     {
       "id": "slide-1",
@@ -46,7 +46,7 @@
     "title": "Công ty Thương mại Công nghệ",
     "titleHighlight": "Phúc An Minh – Giải pháp toàn diện cho Trường Mầm Non & Khu Vui Chơi",
     "description1": "Công ty TNHH Thương Mại Công Nghệ Phúc An Minh là đơn vị chuyên phân phối, nhập khẩu và cung cấp toàn bộ hệ thống thiết bị mầm non, đồ chơi vận động ngoài trời, nội thất phòng học và thiết bị nhà bếp mầm non đạt chuẩn quy định của Bộ Giáo dục & Đào tạo.",
-    "description2": "Với danh mục hơn 260+ sản phẩm catalog chính hãng, Phúc An Minh cam kết mang đến sản phẩm an toàn tuyệt đối cho trẻ nhỏ, mẫu mã đa dạng phong phú, độ bền vượt trội và giá thành cạnh tranh cho quý trường, đại lý và chủ đầu tư.",
+    "description2": "Với danh mục hơn 530+ sản phẩm catalog chính hãng, Phúc An Minh cam kết mang đến sản phẩm an toàn tuyệt đối cho trẻ nhỏ, mẫu mã đa dạng phong phú, độ bền vượt trội và giá thành cạnh tranh cho quý trường, đại lý và chủ đầu tư.",
     "highlights": [
       {
         "title": "Nội thất phòng học",
@@ -65,7 +65,7 @@
         "subtitle": "Tượng cổ tích, bộ đèn giao thông, sa bàn học tập"
       }
     ],
-    "primaryButtonText": "Xem catalog 260+ sản phẩm",
+    "primaryButtonText": "Xem catalog 530+ sản phẩm",
     "primaryButtonLink": "/san-pham",
     "secondaryButtonText": "Nhận tư vấn & báo giá",
     "secondaryButtonLink": "/lien-he",
@@ -73,7 +73,7 @@
     "cardSubtitle": "Uy tín - Chất lượng - Chuẩn Bộ Giáo Dục",
     "stats": [
       {
-        "value": "260+",
+        "value": "530+",
         "label": "Mã sản phẩm Catalog"
       },
       {

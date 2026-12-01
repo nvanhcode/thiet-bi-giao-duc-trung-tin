@@ -70,13 +70,14 @@ export default function NewProductPage() {
       if (catRes.ok) setCategories(await catRes.json());
       if (filterRes.ok) setFilterOptions(await filterRes.json());
       if (prodRes.ok) {
-        // Mã sản phẩm thống nhất dạng TT-001: gợi ý mã kế tiếp
+        // Mã "TT xx" dành riêng cho hàng trong catalog Trung Tín (nhập tay đúng mã catalog).
+        // Hàng ngoài catalog dùng mã PAM-001: gợi ý mã PAM kế tiếp.
         const products: Product[] = await prodRes.json();
         const maxCode = products.reduce((max, p) => {
-          const m = /^TT-(\d+)$/.exec(p.code || "");
+          const m = /^PAM-(\d+)$/.exec(p.code || "");
           return m ? Math.max(max, Number(m[1])) : max;
         }, 0);
-        const nextCode = `TT-${String(maxCode + 1).padStart(3, "0")}`;
+        const nextCode = `PAM-${String(maxCode + 1).padStart(3, "0")}`;
         setFormData((prev) => (prev.code ? prev : { ...prev, code: nextCode }));
       }
     } catch (err) {

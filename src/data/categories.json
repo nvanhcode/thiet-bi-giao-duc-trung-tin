@@ -7,7 +7,7 @@
     "parentId": null,
     "icon": "Armchair",
     "color": "bg-amber-50 text-amber-700",
-    "image": "/products/catalog/tt-01.jpg",
+    "image": "/products/trung-tin/tt-001.jpg",
     "displayOrder": 1
   },
   {
@@ -18,7 +18,7 @@
     "parentId": null,
     "icon": "Trees",
     "color": "bg-red-50 text-[#c8102e]",
-    "image": "/products/catalog/tt-129.jpg",
+    "image": "/products/trung-tin/tt-195.jpg",
     "displayOrder": 2
   },
   {
@@ -29,7 +29,7 @@
     "parentId": null,
     "icon": "Utensils",
     "color": "bg-emerald-50 text-emerald-600",
-    "image": "/products/catalog/tt-352.jpg",
+    "image": "/products/trung-tin/tt-364.jpg",
     "displayOrder": 3
   },
   {
@@ -40,7 +40,7 @@
     "parentId": null,
     "icon": "Building2",
     "color": "bg-blue-50 text-blue-600",
-    "image": "/products/catalog/tt-400.jpg",
+    "image": "/products/trung-tin/tt-415.jpg",
     "displayOrder": 4
   },
   {
@@ -51,7 +51,7 @@
     "parentId": null,
     "icon": "Castle",
     "color": "bg-purple-50 text-purple-600",
-    "image": "/products/catalog/tt-450.jpg",
+    "image": "/products/trung-tin/tt-443.jpg",
     "displayOrder": 5
   },
   {
@@ -62,7 +62,7 @@
     "parentId": null,
     "icon": "GraduationCap",
     "color": "bg-orange-50 text-orange-600",
-    "image": "/products/catalog/tt-471.jpg",
+    "image": "/products/trung-tin/tt-509.jpg",
     "displayOrder": 6
   },
   {
@@ -74,5 +74,113 @@
     "image": "/co-nhan-tao/co-nhan-tao-4.jpg",
     "displayOrder": 7,
     "href": "/co-nhan-tao"
+  },
+  {
+    "id": "cat-gia-ke-go-thong",
+    "name": "Giá kệ gỗ thông",
+    "slug": "gia-ke-go-thong",
+    "description": "Giá kệ gỗ thông – theo catalog thiết bị mầm non.",
+    "parentId": "cat-noi-that-phong-hoc",
+    "image": "/products/catalog/cat_xlsx_img_110_90.jpg",
+    "displayOrder": 1
+  },
+  {
+    "id": "cat-ban-ghe",
+    "name": "Bàn ghế",
+    "slug": "ban-ghe",
+    "description": "Bàn ghế – theo catalog thiết bị mầm non.",
+    "parentId": "cat-noi-that-phong-hoc",
+    "image": "/products/trung-tin/tt-073.jpg",
+    "displayOrder": 2
+  },
+  {
+    "id": "cat-go-mdf",
+    "name": "Gỗ MDF",
+    "slug": "go-mdf",
+    "description": "Gỗ MDF – theo catalog thiết bị mầm non.",
+    "parentId": "cat-noi-that-phong-hoc",
+    "image": "/products/trung-tin/tt-097.jpg",
+    "displayOrder": 3
+  },
+  {
+    "id": "cat-gia-do-choi-nhua",
+    "name": "Giá đồ chơi nhựa",
+    "slug": "gia-do-choi-nhua",
+    "description": "Giá đồ chơi nhựa – theo catalog thiết bị mầm non.",
+    "parentId": "cat-noi-that-phong-hoc",
+    "image": "/products/trung-tin/tt-157.jpg",
+    "displayOrder": 4
+  },
+  {
+    "id": "cat-tu-tu-trang-chan-chieu",
+    "name": "Tủ tư trang, chăn chiếu",
+    "slug": "tu-tu-trang-chan-chieu",
+    "description": "Tủ tư trang, chăn chiếu – theo catalog thiết bị mầm non.",
+    "parentId": "cat-noi-that-phong-hoc",
+    "image": "/products/trung-tin/tt-169.jpg",
+    "displayOrder": 5
+  },
+  {
+    "id": "cat-lien-hoan-cau-truot",
+    "name": "Khu vui chơi liên hoàn cầu trượt",
+    "slug": "khu-vui-choi-lien-hoan-cau-truot",
+    "description": "Khu vui chơi liên hoàn cầu trượt – theo catalog thiết bị mầm non.",
+    "parentId": "cat-do-choi-ngoai-troi",
+    "image": "/products/trung-tin/tt-194.jpg",
+    "displayOrder": 1
+  },
+  {
+    "id": "cat-xich-du-du-quay-mam-quay",
+    "name": "Xích đu, đu quay, mâm quay",
+    "slug": "xich-du-du-quay-mam-quay",
+    "description": "Xích đu, đu quay, mâm quay – theo catalog thiết bị mầm non.",
+    "parentId": "cat-do-choi-ngoai-troi",
+    "image": "/products/trung-tin/tt-242.jpg",
+    "displayOrder": 2
+  },
+  {
+    "id": "cat-xich-du-bap-benh",
+    "name": "Xích đu, bập bênh",
+    "slug": "xich-du-bap-benh",
+    "description": "Xích đu, bập bênh – theo catalog thiết bị mầm non.",
+    "parentId": "cat-do-choi-ngoai-troi",
+    "image": "/products/trung-tin/tt-266.jpg",
+    "displayOrder": 3
+  },
+  {
+    "id": "cat-bap-benh-thu-nhun",
+    "name": "Bập bênh, thú nhún",
+    "slug": "bap-benh-thu-nhun",
+    "description": "Bập bênh, thú nhún – theo catalog thiết bị mầm non.",
+    "parentId": "cat-do-choi-ngoai-troi",
+    "image": "/products/catalog/vdtc_img_13.jpg",
+    "displayOrder": 4
+  },
+  {
+    "id": "cat-be-bong-ham-chui",
+    "name": "Bập bênh, bể bóng, hầm chui nhựa",
+    "slug": "bap-benh-be-bong-ham-chui-nhua",
+    "description": "Bập bênh, bể bóng, hầm chui nhựa – theo catalog thiết bị mầm non.",
+    "parentId": "cat-do-choi-ngoai-troi",
+    "image": "/products/trung-tin/tt-303.jpg",
+    "displayOrder": 5
+  },
+  {
+    "id": "cat-bo-the-chat",
+    "name": "Bộ thể chất",
+    "slug": "bo-the-chat",
+    "description": "Bộ thể chất – theo catalog thiết bị mầm non.",
+    "parentId": "cat-do-choi-ngoai-troi",
+    "image": "/products/trung-tin/tt-315.jpg",
+    "displayOrder": 6
+  },
+  {
+    "id": "cat-bo-the-chat-gym",
+    "name": "Bộ thể chất - Gym",
+    "slug": "bo-the-chat-gym",
+    "description": "Bộ thể chất - Gym – theo catalog thiết bị mầm non.",
+    "parentId": "cat-do-choi-ngoai-troi",
+    "image": "/products/catalog/vdtc_img_88.jpg",
+    "displayOrder": 7
   }
 ]

@@ -499,7 +499,7 @@ export default function BaoGiaClient({ siteInfo }: BaoGiaClientProps) {
                   <input
                     type="tel"
                     required
-                    placeholder="VD: 0978 618 790"
+                    placeholder="VD: 0962 402 681"
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
                     className="w-full pl-9 pr-3 py-2.5 text-xs border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#c8102e] focus:border-transparent outline-none bg-gray-50/50 font-medium"

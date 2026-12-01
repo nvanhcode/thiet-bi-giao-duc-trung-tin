@@ -1,0 +1,5392 @@
+[
+{
+"code": "TT 01",
+"name": "Giá đồ chơi 2 khoang 5 tầng",
+"dims": "D100 x C100 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "3",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 02",
+"name": "Giá đồ chơi 2 khoang 7 tầng",
+"dims": "D100 x C100 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "3",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 03",
+"name": "Giá đồ chơi 2 tầng",
+"dims": "D90 x C70 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "3",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 04",
+"name": "Giá đồ chơi 2 tầng 5 khoang",
+"dims": "D100 x C90 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "3",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 05",
+"name": "Giá đồ chơi 2 tầng 5 ô",
+"dims": "D90 x C70 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "3",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 06",
+"name": "Giá đồ chơi 2 tầng 6 ô",
+"dims": "D90 x C70 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "3",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 07",
+"name": "Giá đồ chơi 3 khoang 7 ô",
+"dims": "D100 x C100 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "3",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 08",
+"name": "Giá đồ chơi 3 tầng",
+"dims": "D90 x C80 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "3",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 09",
+"name": "Giá đồ chơi 3 tầng 3 ô kéo",
+"dims": "D100 x C100 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "3",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 10",
+"name": "Giá đồ chơi 3 tầng 6 ô",
+"dims": "D90 x C80 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "3",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 11",
+"name": "Giá đồ chơi 3 tầng 7 ô",
+"dims": "D90 x C80 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "3",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 12",
+"name": "Giá đồ chơi 3 tầng 8 ô",
+"dims": "D90 x C80 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "3",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 13",
+"name": "Giá đồ chơi 4 tầng 8 ô",
+"dims": "D90 x C100 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "4",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 14",
+"name": "Giá đồ chơi 4 tầng cây đàn",
+"dims": "D110 x C100 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "4",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 15",
+"name": "Giá đồ chơi 4 tầng vịt Donal",
+"dims": "D100 x C110 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "4",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 16",
+"name": "Giá đồ chơi 9 ô",
+"dims": "D90 x C90 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "4",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 17",
+"name": "Giá đồ chơi bán hàng lưu động",
+"dims": "D90 x C100 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "4",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 18",
+"name": "Giá đồ chơi hình học",
+"dims": "D100 x C80 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "4",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 19",
+"name": "Giá đồ chơi quả táo",
+"dims": "D90 x C90 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "4",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 20",
+"name": "Giá đựng đồ chơi 8 khoang",
+"dims": "D120 x C90 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "4",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 21",
+"name": "Giá góc học toán số 2 gỗ thông",
+"dims": "D120 x C90 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "4",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 22",
+"name": "Giá góc nghệ thuật đuôi công gỗ thông",
+"dims": "D180 x C90 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "4",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 23",
+"name": "Giá góc nghệ thuật gỗ thông",
+"dims": "D180 x C90 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "4",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 24",
+"name": "Giá góc tam giác gỗ thông",
+"dims": "D30 x C70 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "4",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 25",
+"name": "Giá góc tam giác hình hoa",
+"dims": "D40 x C100 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "5",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 26",
+"name": "Giá góc xây dựng 1 mái",
+"dims": "D120 x C120 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "5",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 27",
+"name": "Giá góc xây dựng 2 mái",
+"dims": "D220 x C110 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "5",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 28",
+"name": "Giá góc xây dựng",
+"dims": "D90 x C90 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "5",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 29",
+"name": "Giá học tập",
+"dims": "D90 x C80 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "5",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 30",
+"name": "Giá học toán",
+"dims": "D120 x C100 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "5",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 31",
+"name": "Giá sách truyện số 1 gỗ thông",
+"dims": "D100 x C100 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "5",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 32",
+"name": "Giá sách truyện số 2 gỗ thông",
+"dims": "D100 x C100 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "5",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 33",
+"name": "Giá sách truyện số 3 gỗ thông",
+"dims": "D100 x C100 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "5",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 34",
+"name": "Giá sách truyện số 4 gỗ thông",
+"dims": "D100 x C100 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "5",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 35",
+"name": "Giá sách truyện số 5 gỗ thông",
+"dims": "D100 x C100 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "5",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 36",
+"name": "Giá sách truyện số 6 gỗ thông",
+"dims": "D100 x C100 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "5",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 37",
+"name": "Giá xây dựng 4 tầng",
+"dims": "D100 x C120 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "6",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 38",
+"name": "Giá xây dựng hình mái nhà gỗ thông",
+"dims": "D100 x C100 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "6",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 39",
+"name": "Hàng rào gỗ thông",
+"dims": "D100 x C70 x R20 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "6",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 40",
+"name": "Kệ 2 tầng 3 khoang",
+"dims": "D90 x C80 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "6",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 41",
+"name": "Kệ 2 tầng 5 khoang",
+"dims": "D100 x C80 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "6",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 42",
+"name": "Kệ 3 tầng 9 ô",
+"dims": "D100 x C100 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "6",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 43",
+"name": "Kệ 3 tầng cong",
+"dims": "D100 x C80 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "6",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 44",
+"name": "Kệ 4 tầng 7 khoang",
+"dims": "D90 x C100 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "6",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 45",
+"name": "Kệ 4 tầng hình mái nhà",
+"dims": "D60 x C110 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "6",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 46",
+"name": "Kệ 6 ô hình lục giác trung tâm",
+"dims": "D100 x C75 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "6",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 47",
+"name": "Kệ đồ chơi 2 khoang 5 tầng",
+"dims": "D110 x C65 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "6",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 48",
+"name": "Kệ đồ chơi 3 ngăn kéo 6 ô",
+"dims": "D100 x C80 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "6",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 49",
+"name": "Kệ đồ chơi 3 tầng",
+"dims": "D100 x C80 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "7",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 50",
+"name": "Kệ đồ chơi 3 tầng 6 khoang",
+"dims": "D100 x C80 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "7",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 51",
+"name": "Kệ đồ chơi 3 tầng 7 ô",
+"dims": "D100 x C90 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "7",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 52",
+"name": "Kệ đồ chơi 4 khoang 2 ô tủ",
+"dims": "D90 x C90 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "7",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 53",
+"name": "Kệ đồ chơi 4 tầng",
+"dims": "D110 x C90 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "7",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 54",
+"name": "Kệ siêu thị 2 mái",
+"dims": "D240 x C140 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "7",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 55",
+"name": "Kệ siêu thị 3 tầng",
+"dims": "D100 x C90 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "7",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 56",
+"name": "Kệ trưng bày",
+"dims": "D100 x C90 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "7",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 57",
+"name": "Quầy chữ L gỗ thông số 1",
+"dims": "D120 x C65 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "7",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 58",
+"name": "Quầy chữ L gỗ thông số 2",
+"dims": "D120 x C65 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "7",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 59",
+"name": "Tủ 2 tầng 10 ô",
+"dims": "D150 x C75 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "7",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 60",
+"name": "Tủ 4 khoang",
+"dims": "D90 x C70 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "7",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 61",
+"name": "Tủ đồ chơi mái nhà ba tư",
+"dims": "D220 x C100 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "8",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 62",
+"name": "Tủ đồ chơi bác sỹ",
+"dims": "D100 x C110 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "8",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 63",
+"name": "Tủ đồ chơi gia đình",
+"dims": "D120 x C110 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "8",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 64",
+"name": "Tủ đồ chơi góc bếp",
+"dims": "D120 x C110 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "8",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 65",
+"name": "Tủ y tế",
+"dims": "D100 x C110 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "8",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 66",
+"name": "Giá học toán số 1",
+"dims": "D90 x C120 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "8",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 67",
+"name": "Giá đồ chơi 3 tầng 6 ô",
+"dims": "D70 x C90 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "8",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 68",
+"name": "Giá góc xây dựng gỗ thông",
+"dims": "D150 x C110 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "8",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 69",
+"name": "Giá học tập gỗ thông",
+"dims": "D120 x C110 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "8",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 70",
+"name": "Giá để đồ chơi gỗ thông",
+"dims": "D140 x C90 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "8",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 71",
+"name": "Giá đồ chơi con chim gỗ thông",
+"dims": "D100 x C100 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "8",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 72",
+"name": "Tủ đồ chơi bếp gỗ thông",
+"dims": "D140 x C120 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá kệ gỗ thông",
+"page": "8",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 73",
+"name": "Bàn chơi đa năng hình oval",
+"dims": "",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Bàn ghế",
+"page": "9",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 74",
+"name": "Bàn chơi đa năng hình tròn",
+"dims": "ĐK 126 x C49 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Bàn ghế",
+"page": "9",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 75",
+"name": "Bàn hoạt động góc hình chữ nhật",
+"dims": "D90 x R40 x C30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Bàn ghế",
+"page": "9",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 76",
+"name": "Bàn hoạt động góc hình tròn",
+"dims": "ĐK 100 x C28 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Bàn ghế",
+"page": "9",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 77",
+"name": "Bàn mẫu giáo mặt gỗ chân ống thép",
+"dims": "D90 x R48 x C48 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Bàn ghế",
+"page": "9",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 78",
+"name": "Bàn mẫu giáo mặt nhựa chân ống thép",
+"dims": "D90 x R48 x C48 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Bàn ghế",
+"page": "9",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 79",
+"name": "Bàn mẫu giáo nhựa đúc 2 lớp chân ống thép",
+"dims": "D90 x R48 x C48 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Bàn ghế",
+"page": "9",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 80",
+"name": "Bàn mẫu giáo nhựa đúc hình chữ nhật",
+"dims": "",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Bàn ghế",
+"page": "9",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 81",
+"name": "Bàn mẫu giáo nhựa đúc hình tròn",
+"dims": "ĐK 115 x C50 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Bàn ghế",
+"page": "9",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 82",
+"name": "Bàn mẫu giáo nhựa đúc hình vuông",
+"dims": "",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Bàn ghế",
+"page": "9",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 83",
+"name": "Bàn mẫu giáo nhựa đúc liền khối",
+"dims": "D90 x R48 x C48 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Bàn ghế",
+"page": "9",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 84",
+"name": "Bảng quay đa năng",
+"dims": "D120 x R80 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Bàn ghế",
+"page": "9",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 85",
+"name": "Ghế giáo viên nhựa PP nhập khẩu",
+"dims": "D36 x R33 x C31 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Bàn ghế",
+"page": "10",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 86",
+"name": "Ghế mẫu giáo nhựa PP hàng trong nước",
+"dims": "D31 x R30 x C28 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Bàn ghế",
+"page": "10",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 87",
+"name": "Ghế mẫu giáo nhựa PP nhập khẩu",
+"dims": "D31 x R30 x C28 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Bàn ghế",
+"page": "10",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 88",
+"name": "Bàn giáo viên",
+"dims": "D90 x C50 x R90 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Bàn ghế",
+"page": "10",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 89",
+"name": "Ghế mẫu giáo chân sắt mặt gỗ",
+"dims": "",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Bàn ghế",
+"page": "10",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 90",
+"name": "Ghế nhựa nhập khẩu mặt kẻ chìm",
+"dims": "",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Bàn ghế",
+"page": "10",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 91",
+"name": "Giá đồ chơi 3 con thú",
+"dims": "D90 x C90 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Bàn ghế",
+"page": "10",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 92",
+"name": "Giá đồ chơi con thỏ",
+"dims": "D100 x C110 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Bàn ghế",
+"page": "10",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 93",
+"name": "Giá đồ chơi vịt",
+"dims": "D100 x C100 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Bàn ghế",
+"page": "10",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 194",
+"name": "Giá đồ chơi con gà",
+"dims": "D100 x C100 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Bàn ghế",
+"page": "10",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 95",
+"name": "Giá đồ chơi con mèo",
+"dims": "D100 x C110 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Bàn ghế",
+"page": "10",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 96",
+"name": "Giá đồ chơi vịt donal",
+"dims": "D100 x C110 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Bàn ghế",
+"page": "10",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 97",
+"name": "Giá góc nghệ thuật",
+"dims": "D180 x C90 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "11",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 98",
+"name": "Giá góc nghệ thuật đuôi công",
+"dims": "D180 x C90 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "11",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 99",
+"name": "Giá góc xây dựng",
+"dims": "D180 x C110 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "11",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 100",
+"name": "Giá học tập",
+"dims": "D120 x C100 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "11",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 101",
+"name": "Giá học tập 3 tầng",
+"dims": "D100 x C90 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "11",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 102",
+"name": "Giá học toán số 2",
+"dims": "D120 x C90 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "11",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 103",
+"name": "Giá làm quen với chữ cái",
+"dims": "D100 x C90 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "11",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 104",
+"name": "Kệ siêu thị 1 mái",
+"dims": "D90 x C100 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "11",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 105",
+"name": "Giá tạo hình 2 cây nấm",
+"dims": "D100 x C110 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "11",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 106",
+"name": "Giá tạo hình chuột mickey",
+"dims": "D100 x C110 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "11",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 107",
+"name": "Giá tạo hình con mèo",
+"dims": "D110 x C100 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "11",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 108",
+"name": "Giá tạo hình mái nhà",
+"dims": "D100 x C110 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "11",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 109",
+"name": "Giá tạo hình mặt trời",
+"dims": "D120 x C110 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "12",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 110",
+"name": "Giá xây dựng 1 mái",
+"dims": "D100 x C110 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "12",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 111",
+"name": "Giá toán số",
+"dims": "D80 x C90 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "12",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 112",
+"name": "Giá xây dựng 4 tầng 1 mái",
+"dims": "D120 x C90 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "12",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 113",
+"name": "Giá xây dựng cầu vồng 1 mái",
+"dims": "D120 x C110 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "12",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 114",
+"name": "Giá xây dựng cây nấm",
+"dims": "D110 x C100 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "12",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 115",
+"name": "Giá xây dựng hình hoa",
+"dims": "D110 x C90 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "12",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 116",
+"name": "Giá xây dựng hình lá",
+"dims": "D120 x C90 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "12",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 117",
+"name": "Giá xây dựng hình thú",
+"dims": "D120 x C110 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "12",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 118",
+"name": "Giá xây dựng lắp ráp",
+"dims": "D120 x C90 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "12",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 119",
+"name": "Giá xây dựng lâu đài",
+"dims": "D100 x C110 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "12",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 120",
+"name": "Tủ đồ chơi 8 khoang 2 ô kéo",
+"dims": "D120 x C80 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "12",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 121",
+"name": "Bộ giá đồ chơi",
+"dims": "D100 x C80 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "13",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 122",
+"name": "Giá đồ chơi cầu vồng",
+"dims": "D80 x C100 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "13",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 123",
+"name": "Giá đồ chơi chim chích",
+"dims": "D120 x C120 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "13",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 124",
+"name": "Giá sách truyện số 1",
+"dims": "D100 x C100 x S25",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "13",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 125",
+"name": "Giá sách truyện số 2",
+"dims": "D110 x C90 x S25",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "13",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 126",
+"name": "Giá sách truyện số 3",
+"dims": "D100 x C100 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "13",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 127",
+"name": "Giá xây dựng 3 tầng",
+"dims": "D90 x C100 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "13",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 128",
+"name": "Kệ siêu thị 2 mái",
+"dims": "D100 x C110 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "13",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 129",
+"name": "Giá siêu thị 2 mái",
+"dims": "D100 x C110 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "13",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 130",
+"name": "Kệ gia đình",
+"dims": "D120 x C110 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "13",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 131",
+"name": "Giá xây dựng 3 tầng 1 mái",
+"dims": "D110 x C90 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "13",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 132",
+"name": "Giá học toán số 3",
+"dims": "D100 x C100 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "13",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 133",
+"name": "Giá xây dựng 4 tầng",
+"dims": "D100 x C110 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "14",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 134",
+"name": "Giá học toán số 4",
+"dims": "D120 x C110 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "14",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 135",
+"name": "Kệ siêu thị số 2",
+"dims": "D100 x C100 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "14",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 136",
+"name": "Quầy bán hàng chữ L",
+"dims": "D120 x C60 x R50",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "14",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 137",
+"name": "Giá đồ chơi 3 tầng",
+"dims": "D100 x C90 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "14",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 138",
+"name": "Giá đồ chơi con gấu",
+"dims": "D100 x C110 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "14",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 139",
+"name": "Giá đồ chơi con hươu",
+"dims": "D90 x C100 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "14",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 140",
+"name": "Giá đồ chơi con heo",
+"dims": "D100 x C110 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "14",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 141",
+"name": "Giá toán quả tròn",
+"dims": "D100 x C90 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "14",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 142",
+"name": "Tủ bác sỹ của bé",
+"dims": "D100 x C110 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "14",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 143",
+"name": "Tủ bếp của bé 1",
+"dims": "D100 x C110 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "14",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 144",
+"name": "Giá xây dựng",
+"dims": "D270 x C110 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "14",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 145",
+"name": "Giá đồ chơi quả táo số 2",
+"dims": "D80 x C100 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "15",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 146",
+"name": "Giá đồ chơi hình nấm",
+"dims": "D80 x C100 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "15",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 147",
+"name": "Giá đồ chơi chim sẻ",
+"dims": "D100 x C100 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "15",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 148",
+"name": "Giá sách truyện số 1",
+"dims": "D100 x C100 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "15",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 149",
+"name": "Giá đồ chơi 2 tầng 5 khoang",
+"dims": "D100 x C80 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "15",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 150",
+"name": "Giá góc cây thông",
+"dims": "D120 x R45 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "15",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 151",
+"name": "Giá sách hình bút chì",
+"dims": "D90 x C90 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "15",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 152",
+"name": "Kệ siêu thị số 2",
+"dims": "D100 x C110 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "15",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 153",
+"name": "Giá sách hình mái nhà",
+"dims": "D90 x C100 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "15",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 154",
+"name": "Giá tạo hình quả táo",
+"dims": "D120 x C110 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "15",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 155",
+"name": "Giá đồ chơi hình thú",
+"dims": "D100 x C110 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "15",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 156",
+"name": "Kệ đồ chơi 2 mái 1 cánh tủ",
+"dims": "D120 x C100 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Gỗ MDF",
+"page": "15",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 157",
+"name": "Giá đồ chơi 3 tầng 7 ô nhựa",
+"dims": "D109 x C82 x S34 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá đồ chơi nhựa",
+"page": "16",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 158",
+"name": "Giá đồ chơi chuột Mickey nhựa",
+"dims": "D88 x C78 x S42 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá đồ chơi nhựa",
+"page": "16",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 159",
+"name": "Giá đồ chơi con heo nhựa",
+"dims": "D110 x C110 x S38 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá đồ chơi nhựa",
+"page": "16",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 160",
+"name": "Giá đồ chơi con voi nhựa",
+"dims": "D77 x C91 x S40 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá đồ chơi nhựa",
+"page": "16",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 161",
+"name": "Giá đồ chơi Doremon nhựa",
+"dims": "D94 x C85 x S57 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá đồ chơi nhựa",
+"page": "16",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 162",
+"name": "Giá đồ chơi gấu trắng nhựa",
+"dims": "D88 x C78 x S42 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá đồ chơi nhựa",
+"page": "16",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 163",
+"name": "Giá đồ chơi Hello Kitty nhựa",
+"dims": "D88 x C78 x S42 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá đồ chơi nhựa",
+"page": "16",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 164",
+"name": "Giá đồ chơi Minion nhựa",
+"dims": "D94 x C85 x S54 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá đồ chơi nhựa",
+"page": "16",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 165",
+"name": "Giá đồ chơi Monkey nhựa",
+"dims": "D90 xC80 x S42 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá đồ chơi nhựa",
+"page": "16",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 166",
+"name": "Giá sách con hươu nhựa",
+"dims": "D82 x C100 x S46 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá đồ chơi nhựa",
+"page": "16",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 167",
+"name": "Tủ đồ chơi đa năng nhựa",
+"dims": "D109 x C105 x S45 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá đồ chơi nhựa",
+"page": "16",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 168",
+"name": "Kệ đồ chơi 3 tầng 7 ô nhựa",
+"dims": "D90 x C90 x S25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Giá đồ chơi nhựa",
+"page": "16",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 169",
+"name": "Tủ đựng chăn màn chiếu bằng gỗ",
+"dims": "D160 x C120 x S40 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Tủ tư trang, chăn chiếu",
+"page": "17",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 170",
+"name": "Tủ đựng chăn, màn chiếu bằng thép số 1",
+"dims": "D160 x C120 x S60 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Tủ tư trang, chăn chiếu",
+"page": "17",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 171",
+"name": "Tủ tư trang 15 ô",
+"dims": "D150 x C90 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Tủ tư trang, chăn chiếu",
+"page": "17",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 172",
+"name": "Tủ tư trang 20 ô",
+"dims": "D150 x C120 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Tủ tư trang, chăn chiếu",
+"page": "17",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 173",
+"name": "Tủ tư trang 15 ô bằng thép",
+"dims": "D175 x C110 x S35 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Tủ tư trang, chăn chiếu",
+"page": "17",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 174",
+"name": "Tủ tư trang 15 ô bằng thép có ngăn để giày dép",
+"dims": "D150 x C125 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Tủ tư trang, chăn chiếu",
+"page": "17",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 175",
+"name": "Tủ tư trang 20 ô bằng thép",
+"dims": "D175 x C145 x S35 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Tủ tư trang, chăn chiếu",
+"page": "17",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 176",
+"name": "Tủ tư trang 15 ô không cánh bằng gỗ thông",
+"dims": "D150 x C95 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Tủ tư trang, chăn chiếu",
+"page": "17",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 177",
+"name": "Tủ tư trang 15 ô có ngăn để giày déo bằng gỗ thông",
+"dims": "D150 x C125 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Tủ tư trang, chăn chiếu",
+"page": "17",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 178",
+"name": "Tủ tư trang 20 ô gỗ thông",
+"dims": "D150 x C120 x S30 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Tủ tư trang, chăn chiếu",
+"page": "17",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 179",
+"name": "Tủ tư trang 12 ô bằng nhựa",
+"dims": "D105 x C145 x S35 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Tủ tư trang, chăn chiếu",
+"page": "17",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 180",
+"name": "Tủ tư trang 18 ô có ngăn để giày dép bằng nhựa",
+"dims": "",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "Tủ tư trang, chăn chiếu",
+"page": "17",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 181",
+"name": "Ghế ngồi thay giày dép",
+"dims": "D100 x R25 x C25 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "",
+"page": "18",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 182",
+"name": "Giá vẽ đa năng gỗ MDF",
+"dims": "D60 x C90 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "",
+"page": "18",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 183",
+"name": "Giá vẽ đa năng gỗ thông",
+"dims": "D60 x C90 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "",
+"page": "18",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 184",
+"name": "Giá vẽ đa năng nhựa",
+"dims": "D60 x C110 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "",
+"page": "18",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 185",
+"name": "Giường bạt",
+"dims": "D120 x R80 x C7 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "",
+"page": "18",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 186",
+"name": "Giường lưới",
+"dims": "D120 x R80 x C7 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "",
+"page": "18",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 187",
+"name": "Phản ngủ gỗ thông",
+"dims": "D120 x R80 x C7 (cm)",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "",
+"page": "18",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 188",
+"name": "Tủ đồ dùng âm nhạc",
+"dims": "",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "",
+"page": "18",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 189",
+"name": "Tủ đồ dùng âm nhạc gỗ thông",
+"dims": "",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "",
+"page": "18",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 190",
+"name": "Sân khấu rối",
+"dims": "",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "",
+"page": "18",
+"row": "3",
+"col": "4"
+},
+{
+"code": "TT 191",
+"name": "Bộ bàn ghế (học vui kidsmart)",
+"dims": "",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "",
+"page": "18",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 192",
+"name": "Thảm xốp",
+"dims": "",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "",
+"page": "18",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 193",
+"name": "Gương, giống múa",
+"dims": "",
+"section": "THIẾT BỊ NỘI THẤT PHÒNG HỌC",
+"subsection": "",
+"page": "18",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 194",
+"name": "Bộ nhà chơi mái vòm, mái vuông",
+"dims": "D770 x R480 x C350 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "19",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 195",
+"name": "Bộ thể chất đa năng số 1",
+"dims": "D770 x R580 x C330 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "19",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 196",
+"name": "Bộ thể chất đa năng số 2",
+"dims": "D600 x R370 x C330 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "19",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 197",
+"name": "Bộ thể chất đa năng số 3",
+"dims": "D600 x R370 x C330 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "19",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 198",
+"name": "Bộ thể chất đa năng số 4",
+"dims": "D770 x R300 x C200 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "19",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 199",
+"name": "Bộ thể chất đa năng số 5",
+"dims": "D600 x R350 x C330 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "19",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 200",
+"name": "Bộ thể chất đa năng số 6",
+"dims": "D780 x R550 x C350 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "19",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 201",
+"name": "Nhà chơi 1 cầu trượt mái vuông",
+"dims": "D390 x R120 x C330 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "19",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 202",
+"name": "Nhà chơi 1 cầu trượt xoắn",
+"dims": "",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "19",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 203",
+"name": "Nhà chơi 2 cầu trượt",
+"dims": "D470 x R380 x C330 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "19",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 204",
+"name": "Nhà chơi 2 khối cầu trượt ống",
+"dims": "D500 x R370 x C330 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "19",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 205",
+"name": "Nhà chơi 2 khối 1 mái vuông",
+"dims": "D520 x R330 x C330 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "19",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 206",
+"name": "Nhà chơi 2 khối cầu trượt xoắn",
+"dims": "D480 x R350 x C400 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "20",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 207",
+"name": "Nhà chơi 2 khối, xích đu",
+"dims": "D690 x R600 x C300 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "20",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 208",
+"name": "Nhà chơi 3 cầu trượt số 1",
+"dims": "D670 x R360 x C330 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "20",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 209",
+"name": "Nhà chơi 3 cầu trượt số 2",
+"dims": "D480 x R480 x C350 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "20",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 210",
+"name": "Nhà chơi 3 khối cầu trượt kép",
+"dims": "D700 x R390 x C400 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "20",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 211",
+"name": "Nhà chơi cầu dao động",
+"dims": "D300 x R140 x C230 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "20",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 212",
+"name": "Nhà chơi cầu dao động đu treo",
+"dims": "D440 x R140 x C230 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "20",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 213",
+"name": "Nhà chơi cầu dao động xích đu",
+"dims": "D440 x R140 x C230 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "20",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 214",
+"name": "Nhà chơi cầu trượt kép mái chóp",
+"dims": "D500 x R280 x C400 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "20",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 215",
+"name": "Nhà chơi cầu trượt kép, ống",
+"dims": "D480 x R400 x C330 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "20",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 216",
+"name": "Nhà chơi cầu trượt kép, xoắn",
+"dims": "D590 x R470 x C350 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "20",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 217",
+"name": "Nhà chơi cầu trượt mái chóp",
+"dims": "D800 x R410 x C400 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "20",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 218",
+"name": "Nhà chơi cầu trượt mái vòm",
+"dims": "D580 x R280 x C330 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "21",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 219",
+"name": "Nhà chơi cầu trượt ống",
+"dims": "D480 x R380 x C330 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "21",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 220",
+"name": "Nhà chơi cầu trượt tàu hỏa",
+"dims": "D470 x R220 x C200 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "21",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 221",
+"name": "Nhà chơi cầu trượt xích đu",
+"dims": "D570 x R470 x C330 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "21",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 222",
+"name": "Nhà chơi cầu trượt xoắn",
+"dims": "",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "21",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 223",
+"name": "Nhà chơi cầu trượt",
+"dims": "",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "21",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 224",
+"name": "Nhà chơi liên hoàn 1 mái vuông",
+"dims": "D780 x R360 x C330 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "21",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 225",
+"name": "Nhà chơi liên hoàn 2 mái vuông",
+"dims": "D950 x R650 x C330 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "21",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 226",
+"name": "Nhà chơi liên hoàn 3 khối cầu trượt xoắn",
+"dims": "D800 x R410 x C400 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "21",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 227",
+"name": "Nhà chơi liên hoàn 4 khối",
+"dims": "D840 x R380 x C330 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "21",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 228",
+"name": "Nhà chơi liên hoàn cầu trượt 3 khối",
+"dims": "D950 x R430 x C330 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "21",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 229",
+"name": "Nhà chơi liên hoàn cầu trượt đa năng",
+"dims": "D750 x R330 x C330 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "21",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 230",
+"name": "Nhà chơi liên hoàn xích đu",
+"dims": "D620 x R500 x C330 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "22",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 231",
+"name": "Nhà chơi xích đu cầu trượt",
+"dims": "D620 x R350 x C400 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "22",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 232",
+"name": "Nhà chơi xích đu mái chóp",
+"dims": "D520 x R430 x C400 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "22",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 233",
+"name": "Nhà chơi xích đu mái vuông",
+"dims": "D510 x R300 x R330 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "22",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 234",
+"name": "Nhà chơi xích đu, xà đu",
+"dims": "D510 x R390 x C330 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "22",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 235",
+"name": "Bộ cầu trượt xích đu chữ A số 1",
+"dims": "D460 x R470 x C200 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "22",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 236",
+"name": "Bộ cầu trượt xích đu chữ A số 2",
+"dims": "D410 x R350 x C180 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "22",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 237",
+"name": "Bộ cầu trượt xích đu chữ A số 3",
+"dims": "D460 x R300 x C280 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "22",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 238",
+"name": "Bộ nhà chơi cầu trượt xích đu số 1",
+"dims": "D460 x R470 x C330 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "22",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 239",
+"name": "Bộ nhà chơi cầu trượt xích đu số 2",
+"dims": "D510 x R380 x C330 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "22",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 240",
+"name": "Bộ nhà chơi cầu trượt xích đu số 3",
+"dims": "D650 x R560 x C330 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "22",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 241",
+"name": "Bộ nhà chơi cầu trượt xích đu số 4",
+"dims": "D380 x R280 x C330 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Khu vui chơi liên hoàn cầu trượt",
+"page": "22",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 242",
+"name": "Nhà chơi 1 cầu trượt",
+"dims": "",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Đu quay",
+"page": "23",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 243",
+"name": "Nhà chơi 1 mái vuông 2 cầu trượt",
+"dims": "D590 x R350 x C350 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Đu quay",
+"page": "23",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 244",
+"name": "Nhà chơi 2 khối 3 cầu trượt",
+"dims": "D470 x R470 x C400 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Đu quay",
+"page": "23",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 245",
+"name": "Nhà chơi 2 khối cầu trượt kép số 1",
+"dims": "D600 x R380 x C330 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Đu quay",
+"page": "23",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 246",
+"name": "Nhà chơi 2 khối cầu trượt kép số 2",
+"dims": "D600 x R380 x C330 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Đu quay",
+"page": "23",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 247",
+"name": "Bộ xích đu cầu trượt đơn",
+"dims": "D510 x R390 x C200 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Đu quay",
+"page": "23",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 248",
+"name": "Đu quay 4 chỗ ghế gấu",
+"dims": "ĐK 160 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Đu quay",
+"page": "23",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 249",
+"name": "Đu quay 4 con giống",
+"dims": "ĐK 160 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Đu quay",
+"page": "23",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 250",
+"name": "Đu quay 4 máy bay",
+"dims": "ĐK 160 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Đu quay",
+"page": "23",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 251",
+"name": "Đu quay 8 máy bay có mái che",
+"dims": "ĐK330 x C280 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Đu quay",
+"page": "23",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 252",
+"name": "Đu quay đạp chân trên ray 6 chỗ",
+"dims": "ĐK 180 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Đu quay",
+"page": "23",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 253",
+"name": "Đu quay đạp chân trên ray 12 chỗ",
+"dims": "ĐK 215 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Đu quay",
+"page": "23",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 254",
+"name": "Đu quay quả lê",
+"dims": "ĐK 160 x C190 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Xích đu, đu quay, mâm quay",
+"page": "24",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 255",
+"name": "Đu treo thuyền rồng",
+"dims": "D350 x R150 x C180 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Xích đu, đu quay, mâm quay",
+"page": "24",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 256",
+"name": "Mâm quay 4 con giống",
+"dims": "ĐK 150 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Xích đu, đu quay, mâm quay",
+"page": "24",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 257",
+"name": "Mâm quay 5 con ngựa",
+"dims": "ĐK 210 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Xích đu, đu quay, mâm quay",
+"page": "24",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 258",
+"name": "Mâm quay 6 con giống",
+"dims": "ĐK 230 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Xích đu, đu quay, mâm quay",
+"page": "24",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 259",
+"name": "Thang leo cầu trượt 4 xích đu",
+"dims": "D510 x R250 x C180 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Xích đu, đu quay, mâm quay",
+"page": "24",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 260",
+"name": "Thang leo liên hoàn xích đu cầu trượt",
+"dims": "D420 x R250 x C180 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Xích đu, đu quay, mâm quay",
+"page": "24",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 261",
+"name": "Xích đu 1 chỗ",
+"dims": "D180 x R160 x C180 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Xích đu, đu quay, mâm quay",
+"page": "24",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 262",
+"name": "Xích đu 2 chỗ",
+"dims": "D250 x R160 x C180 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Xích đu, đu quay, mâm quay",
+"page": "24",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 263",
+"name": "Xích đu 2 máy bay",
+"dims": "D190 x R150 x C155 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Xích đu, đu quay, mâm quay",
+"page": "24",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 264",
+"name": "Xích đu 3 con giống nhựa composite",
+"dims": "D280 x R150 x C155 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Xích đu, đu quay, mâm quay",
+"page": "24",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 265",
+"name": "Xích đu 3 con giống nhựa PP",
+"dims": "D280 x R160 x C180 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Xích đu, đu quay, mâm quay",
+"page": "24",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 266",
+"name": "Xích đu cầu trượt kép",
+"dims": "D640 x R190 x C240 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Xích đu, bập bênh",
+"page": "25",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 267",
+"name": "Xích đu ghế kép",
+"dims": "D125 x R115 x C155 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Xích đu, bập bênh",
+"page": "25",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 268",
+"name": "Xích đu 4 chỗ ghế gấu",
+"dims": "D125 x R115 x C155 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Xích đu, bập bênh",
+"page": "25",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 269",
+"name": "Bập bênh 2 chỗ cá ngựa",
+"dims": "D160 x R60 x C85 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Xích đu, bập bênh",
+"page": "25",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 270",
+"name": "Bập bênh 2 chỗ",
+"dims": "D130 x R30 x C50 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Xích đu, bập bênh",
+"page": "25",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 271",
+"name": "Bập bênh 2 con ngựa",
+"dims": "D160 x R60 x C85 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Xích đu, bập bênh",
+"page": "25",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 272",
+"name": "Bập bênh 3 chỗ",
+"dims": "D135 x R30 x C40 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Xích đu, bập bênh",
+"page": "25",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 273",
+"name": "Bập bênh 4 chỗ",
+"dims": "D300 x R40 x C60 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Xích đu, bập bênh",
+"page": "25",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 274",
+"name": "Bập bênh 4 chỗ ghế gấu",
+"dims": "D120 x R60 x C60 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Xích đu, bập bênh",
+"page": "25",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 275",
+"name": "Bập bênh 4 chỗ nan sắt",
+"dims": "D120 x R60 x C60 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Xích đu, bập bênh",
+"page": "25",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 276",
+"name": "Bập bênh 4 con ngựa",
+"dims": "D250 x R40 x C80 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Xích đu, bập bênh",
+"page": "25",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 277",
+"name": "Bập bênh cá ngựa",
+"dims": "D105 x R60 x C85 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Xích đu, bập bênh",
+"page": "25",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 278",
+"name": "Bập bênh con rùa",
+"dims": "D130 x R30 x C40 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, thú nhún",
+"page": "26",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 279",
+"name": "Bập bênh con voi",
+"dims": "D85 x R30 x C44 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, thú nhún",
+"page": "26",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 280",
+"name": "Bập bênh đôn 6 chỗ composite",
+"dims": "D250 x R50 x C65 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, thú nhún",
+"page": "26",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 281",
+"name": "Bập bênh tam mã",
+"dims": "D163 x R163 x C90 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, thú nhún",
+"page": "26",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 282",
+"name": "Ngựa khớp",
+"dims": "D100 x R50 x C80 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, thú nhún",
+"page": "26",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 283",
+"name": "Nhún máy bay đế composite",
+"dims": "D60 x R40 x C60 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, thú nhún",
+"page": "26",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 284",
+"name": "Thú nhún 2 chỗ máy bay",
+"dims": "D145 x R120 x C95 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, thú nhún",
+"page": "26",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 285",
+"name": "Thú nhún cá heo",
+"dims": "D80 x R80 x C60 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, thú nhún",
+"page": "26",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 286",
+"name": "Thú nhún cá heo đế composite",
+"dims": "D60 x R40 xC60 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, thú nhún",
+"page": "26",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 287",
+"name": "Thú nhún cá ngựa đế composite",
+"dims": "D60 x R40 x C60 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, thú nhún",
+"page": "26",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 288",
+"name": "Thú nhún cá ngựa đế sắt",
+"dims": "D95 x R40 x C95 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, thú nhún",
+"page": "26",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 289",
+"name": "Thú nhún cá ngựa đế thép ống",
+"dims": "D80 x R80 x C60 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, thú nhún",
+"page": "26",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 290",
+"name": "Thú nhún con cá",
+"dims": "D91 x R40 x C95 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, thú nhún",
+"page": "27",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 291",
+"name": "Thú nhún con chim",
+"dims": "D91 x R40 x C95 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, thú nhún",
+"page": "27",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 292",
+"name": "Thú nhún con chó",
+"dims": "D85 x R40 x C95 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, thú nhún",
+"page": "27",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 293",
+"name": "Thú nhún con hổ đế composite",
+"dims": "D60 x R60 x C50 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, thú nhún",
+"page": "27",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 294",
+"name": "Thú nhún con mèo",
+"dims": "D80 x R45 x C95 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, thú nhún",
+"page": "27",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 295",
+"name": "Thú nhún con ngựa có yên",
+"dims": "D85 x R50 x C75 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, thú nhún",
+"page": "27",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 296",
+"name": "Thú nhún con ngựa đế composite",
+"dims": "D60 x R 40 x C60 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, thú nhún",
+"page": "27",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 297",
+"name": "Thú nhún con ngựa đế sắt",
+"dims": "D60 x R40 x C70 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, thú nhún",
+"page": "27",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 298",
+"name": "Thú nhún con vịt đế composite",
+"dims": "D60 x R60 x C50 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, thú nhún",
+"page": "27",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 299",
+"name": "Thú nhún hải cẩu",
+"dims": "D60 x R60 x C50 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, thú nhún",
+"page": "27",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 300",
+"name": "Thú nhún hải cẩu đế composite",
+"dims": "D60 x R40 x C60 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, thú nhún",
+"page": "27",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 301",
+"name": "Bập bênh cá vàng",
+"dims": "D130 x R30 x C120 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, thú nhún",
+"page": "27",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 302",
+"name": "Bập bênh con giống đôi",
+"dims": "D130 x R45 x C60 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, thú nhún",
+"page": "27",
+"row": "4",
+"col": "4"
+},
+{
+"code": "TT 303",
+"name": "Bập bênh con giống đơn",
+"dims": "D80 x R45 x C60 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, bể bóng, hầm chui nhựa",
+"page": "28",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 304",
+"name": "Bập bênh con ngựa số 1",
+"dims": "D80 x R45 x C60 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, bể bóng, hầm chui nhựa",
+"page": "28",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 305",
+"name": "Bập bênh con ngựa số 2",
+"dims": "D105 x R60 x C80 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, bể bóng, hầm chui nhựa",
+"page": "28",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 306",
+"name": "Bể bóng lục giác",
+"dims": "D158 x R135 x C56 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, bể bóng, hầm chui nhựa",
+"page": "28",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 307",
+"name": "Bể bóng ngũ giác",
+"dims": "D140 x R130 x C83 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, bể bóng, hầm chui nhựa",
+"page": "28",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 308",
+"name": "Nhà bóng lục giác có mái che",
+"dims": "ĐK 280 x C280 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, bể bóng, hầm chui nhựa",
+"page": "28",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 309",
+"name": "Bộ liên hoàn cầu trượt xích đu con thỏ",
+"dims": "D160 x R170 x C111 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, bể bóng, hầm chui nhựa",
+"page": "28",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 310",
+"name": "Bộ liên hoàn lâu đài cầu trượt 2 xích đu",
+"dims": "D284 x R178 x C170 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, bể bóng, hầm chui nhựa",
+"page": "28",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 311",
+"name": "Bộ nhà leo cầu trượt 2 khối",
+"dims": "D308 x R175 x C170 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, bể bóng, hầm chui nhựa",
+"page": "28",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 312",
+"name": "Cầu trượt con thỏ",
+"dims": "D160 x R88 x C111 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, bể bóng, hầm chui nhựa",
+"page": "28",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 313",
+"name": "Cầu trượt con voi",
+"dims": "D168 x R86 x C108 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, bể bóng, hầm chui nhựa",
+"page": "28",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 314",
+"name": "Hầm chui con sâu",
+"dims": "D140 x R110 x C122 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bập bênh, bể bóng, hầm chui nhựa",
+"page": "28",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 315",
+"name": "Hầm chui cú mèo",
+"dims": "D215 x R100 x C103 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất",
+"page": "29",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 316",
+"name": "Hầm chui tàu hỏa",
+"dims": "D240 x R98 x C106 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất",
+"page": "29",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 317",
+"name": "Bể chơi cát nước con rùa",
+"dims": "D118 x R92 x C20 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất",
+"page": "29",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 318",
+"name": "Bể chơi cát nước quả bí ngô",
+"dims": "ĐK 110 x C30 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất",
+"page": "29",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 319",
+"name": "Bộ thang leo cầu trượt đa năng",
+"dims": "D300 x R120 x C120 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất",
+"page": "29",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 320",
+"name": "Bộ thế chất số 1",
+"dims": "D400 x R70 x C80 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất",
+"page": "29",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 321",
+"name": "Bộ vận động đa năng",
+"dims": "D300 x R120 x C180 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất",
+"page": "29",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 322",
+"name": "Bộ xà đu đa năng",
+"dims": "D200 x R180 x C180 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất",
+"page": "29",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 323",
+"name": "Bộ xà đu liên hoàn",
+"dims": "D200 x R180 x C180 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất",
+"page": "29",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 324",
+"name": "Cầu dao động thăng bằng số 1",
+"dims": "D170 x R60 x C60 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất",
+"page": "29",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 325",
+"name": "Cầu dao động thăng bằng số 2",
+"dims": "D250 x R80 x C180 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất",
+"page": "29",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 326",
+"name": "Cầu dao động thăng bằng số 3",
+"dims": "D250 x R70 x C70 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất",
+"page": "29",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 327",
+"name": "Cầu dao động thăng bằng số 4",
+"dims": "D250 x R70 x C170 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất",
+"page": "30",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 328",
+"name": "Cỏ nhân tạo",
+"dims": "",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất",
+"page": "30",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 329",
+"name": "Cung chui hình con rồng",
+"dims": "D240 x R75 x C100 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất",
+"page": "30",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 330",
+"name": "Đu treo xích đu",
+"dims": "D300 x R180 x C200 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất",
+"page": "30",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 331",
+"name": "Thang leo 1 cầu trượt",
+"dims": "D250 x R60 x C120 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất",
+"page": "30",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 332",
+"name": "Thang leo 3 độ tuổi",
+"dims": "D200 x R120 x C160 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất",
+"page": "30",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 333",
+"name": "Thang leo 4 phía",
+"dims": "D280 x R280 x C155 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất",
+"page": "30",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 334",
+"name": "Thang leo bán cầu nan dây",
+"dims": "D250 x R110 x C120 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất",
+"page": "30",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 335",
+"name": "Thang leo bán cầu nan sắt",
+"dims": "D250 x R110 x C120 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất",
+"page": "30",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 336",
+"name": "Thang leo cầu vồng đôi",
+"dims": "D300 x R300 x C135 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất",
+"page": "30",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 337",
+"name": "Thang leo dây 2 phía",
+"dims": "D220 x R180 x C180 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất",
+"page": "30",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 338",
+"name": "Thang leo dây và lốp",
+"dims": "D650 x C180 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất",
+"page": "30",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 339",
+"name": "Thang leo núi",
+"dims": "D200 x R180 x C180 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất - Gym",
+"page": "31",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 340",
+"name": "Vách leo cong",
+"dims": "D250 x R250 x C200 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất - Gym",
+"page": "31",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 341",
+"name": "Xà đu vòng",
+"dims": "D200 x R80 x C180 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất - Gym",
+"page": "31",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 342",
+"name": "Xà du vòng leo dây",
+"dims": "D200 x R120 x C180 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất - Gym",
+"page": "31",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 343",
+"name": "Bộ gym chạy tại chỗ số 1",
+"dims": "D88 x R56 x C100 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất - Gym",
+"page": "31",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 344",
+"name": "Bộ gym chạy tại chỗ số 2",
+"dims": "D72 x R59 x C77 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất - Gym",
+"page": "31",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 345",
+"name": "Bộ gym chèo thuyền",
+"dims": "D95 x R33 x C53 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất - Gym",
+"page": "31",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 346",
+"name": "Bộ gym cưỡi ngựa",
+"dims": "D74 x R43 x C105 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất - Gym",
+"page": "31",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 347",
+"name": "Bộ gym đạp xe",
+"dims": "D50 x R35 x C66 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất - Gym",
+"page": "31",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 348",
+"name": "Bộ gym đẩy tạ",
+"dims": "D50 x R35 x C66 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất - Gym",
+"page": "31",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 349",
+"name": "Bộ gym đi bộ",
+"dims": "D45 x R39 x C85 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất - Gym",
+"page": "31",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 350",
+"name": "Bộ gym lắc hông",
+"dims": "D52 x R38 x C100 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất - Gym",
+"page": "31",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 351",
+"name": "Bộ gym luyện nhảy cao",
+"dims": "D81 x R81 x C105 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất - Gym",
+"page": "31",
+"row": "4",
+"col": "4"
+},
+{
+"code": "TT 352",
+"name": "Bộ gym phát triển cơ bụng",
+"dims": "D89 x R38 x C54 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất - Gym",
+"page": "32",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 353",
+"name": "Bộ gym phát triển cơ ngực",
+"dims": "D66 x R41 x C85 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất - Gym",
+"page": "32",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 354",
+"name": "Bộ leo núi kim tự tháp",
+"dims": "D203 X R203 x C125 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất - Gym",
+"page": "32",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 355",
+"name": "Cầu thăng bằng cong",
+"dims": "D410 x R22 x C24 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất - Gym",
+"page": "32",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 356",
+"name": "Cầu thăng bằng thẳng",
+"dims": "D480 x R30 x C16 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất - Gym",
+"page": "32",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 357",
+"name": "Cột gôn bóng đá",
+"dims": "D122 x R46 x C76 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất - Gym",
+"page": "32",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 358",
+"name": "Cột ném bống rổ",
+"dims": "D63 x R56 x C220 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất - Gym",
+"page": "32",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 359",
+"name": "Đệm thể dục",
+"dims": "D100 x R100 x C5 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất - Gym",
+"page": "32",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 360",
+"name": "Bộ cung chui nhựa",
+"dims": "R67 x C60 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất - Gym",
+"page": "32",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 361",
+"name": "Bộ cung chui cá biển",
+"dims": "R85 x C75 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất - Gym",
+"page": "32",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 362",
+"name": "Bộ cung chui chim cánh cụt",
+"dims": "R88 x C73 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất - Gym",
+"page": "32",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 363",
+"name": "Bộ cung chui chú chuột xòe tay",
+"dims": "R80 x C75 (cm)",
+"section": "THIẾT BỊ ĐỒ CHƠI NGOÀI TRỜI",
+"subsection": "Bộ thể chất - Gym",
+"page": "32",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 364",
+"name": "Tủ cơm ga 15 - 30 kg gạo",
+"dims": "",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "33",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 365",
+"name": "Tủ cơm ga 40 - 70 kg gạo",
+"dims": "",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "33",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 366",
+"name": "Bếp ga đôi",
+"dims": "D150 x R80 x C40 (cm)",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "33",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 367",
+"name": "Bếp ga ba",
+"dims": "D215 x R80 x C40 (cm)",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "33",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 368",
+"name": "Bàn chia thức ăn",
+"dims": "D200 x R80 x C75 (cm)",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "33",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 369",
+"name": "Bàn sơ chế",
+"dims": "D200 x R80 x C75 (cm)",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "33",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 370",
+"name": "Bồn rửa inox 2 chậu rửa",
+"dims": "D160 x R80 x C75 (cm)",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "33",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 371",
+"name": "Bồn rửa inox 3 chậu",
+"dims": "D200 x R80 x C75 (cm)",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "33",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 372",
+"name": "Tủ sấy bát 1 cánh kính",
+"dims": "D80 x S60 x C160 (cm)",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "33",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 373",
+"name": "Tủ sấy bát 1 cánh inox",
+"dims": "D80 x S60 x C160 (cm)",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "33",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 374",
+"name": "Tủ sấy bát 2 cánh inox",
+"dims": "D120 x S60 x C160 (cm)",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "33",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 375",
+"name": "Tủ sấy bát 2 cánh kính khay phẳng",
+"dims": "D120 x S60 x C160 (cm)",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "33",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 376",
+"name": "Tủ sấy bát 2 cánh kính khay rổ",
+"dims": "D120 x S60 x C160 (cm)",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "34",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 377",
+"name": "Tủ hấp khăn",
+"dims": "D68 x S57 x C 106 ( cm)",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "34",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 378",
+"name": "Tủ úp bát",
+"dims": "D120 x S50 x C160 (cm)",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "34",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 379",
+"name": "Nồi nấu cháo 50 lít - 200 lít",
+"dims": "",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "34",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 380",
+"name": "Giá chia thức ăn chín",
+"dims": "D200 x C160 x S50 (cm)",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "34",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 381",
+"name": "Tủ đựng gia vị",
+"dims": "D60 x C120 x S40 (cm)",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "34",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 382",
+"name": "Nồi đun nước 50 lít  - 200 lít",
+"dims": "",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "34",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 383",
+"name": "Thùng đựng gạo",
+"dims": "",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "34",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 384",
+"name": "Xe đẩy nồi",
+"dims": "D90 x R60 x C90 (cm)",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "34",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 385",
+"name": "Toa hút mùi công nghiệp",
+"dims": "",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "34",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 386",
+"name": "Xe để gia vị",
+"dims": "D90 x R60 x C90 (cm)",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "34",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 387",
+"name": "Xe đẩy thức ăn 3 tầng",
+"dims": "D100 x R60 x C90 (cm)",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "34",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 388",
+"name": "Giá úp xoong nồi 4 tầng",
+"dims": "D200 x C160 x S50 (cm)",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "35",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 389",
+"name": "Nồi nấu cơm điện công nghiệp 10 lít",
+"dims": "",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "35",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 390",
+"name": "Nồi nấu cơm ga công nghiệp 10 lít",
+"dims": "",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "35",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 391",
+"name": "Máy xay thịt số 1",
+"dims": "",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "35",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 392",
+"name": "Máy xay thịt số 2",
+"dims": "",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "35",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 393",
+"name": "Máy xay thịt số 3",
+"dims": "",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "35",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 394",
+"name": "Máy thái rau củ quả",
+"dims": "",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "35",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 395",
+"name": "Máy khử độc thực phẩm",
+"dims": "",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "35",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 396",
+"name": "Thùng đựng cơm canh 10 lít - 50 lít",
+"dims": "",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "35",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 397",
+"name": "Tủ thuốc y tế",
+"dims": "D80 x C160 x S40 (cm)",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "35",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 398",
+"name": "Giường y tế",
+"dims": "D180 x C70 x R80 (cm)",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "35",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 399",
+"name": "Cân đo sức khỏe",
+"dims": "",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "35",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 400",
+"name": "Bình ủ nước 10L - 30L",
+"dims": "",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "36",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 401",
+"name": "Thùng đựng nước inox 1 lớp 20L - 40 L",
+"dims": "",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "36",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 402",
+"name": "Tủ úp cốc",
+"dims": "C100 x R60 x S25 (cm)",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "36",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 403",
+"name": "Tủ để dao thớt",
+"dims": "D80 x C100 x S30 (cm)",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "36",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 404",
+"name": "Giá phơi khăn chữ A",
+"dims": "D90 x C90 x S50 (cm)",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "36",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 405",
+"name": "Giá phơi khăn 1 phía",
+"dims": "D90 x C90 x S30 (cm)",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "36",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 406",
+"name": "Giá phơi khăn hình mái nhà",
+"dims": "D90 x C90 x S50 (cm)",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "36",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 407",
+"name": "Giá phơi khăn hình cây thông",
+"dims": "D100 x C90 x S40 (cm)",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "36",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 408",
+"name": "Giá để giầy dép 4 tầng",
+"dims": "D120 x C70 x S25 (cm)",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "36",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 409",
+"name": "Giá để giày dép 5 tầng",
+"dims": "D90 x C90 x S25 (cm)",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "36",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 410",
+"name": "Giá úp cốc inox",
+"dims": "D90 x C90 x S25 (cm)",
+"section": "THIẾT BỊ CHĂM SÓC NUÔI DƯỠNG",
+"subsection": "Thiết bị bếp",
+"page": "36",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 411",
+"name": "Bàn ghế tiếp khách mẫu 1",
+"dims": "D200 x R56 x C76 (cm)",
+"section": "THIẾT BỊ NỘI THẤT VĂN PHÒNG",
+"subsection": "",
+"page": "37",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 412",
+"name": "Bàn ghế tiếp khách mẫu 2",
+"dims": "D200 x R56 x C76 (cm)",
+"section": "THIẾT BỊ NỘI THẤT VĂN PHÒNG",
+"subsection": "",
+"page": "37",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 413",
+"name": "Bàn hiệu trưởng mẫu 1",
+"dims": "D180 x R90 x C75 (cm)",
+"section": "THIẾT BỊ NỘI THẤT VĂN PHÒNG",
+"subsection": "",
+"page": "37",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 414",
+"name": "Bàn hiệu trưởng mẫu 2",
+"dims": "D180 x R90 x C75 (cm)",
+"section": "THIẾT BỊ NỘI THẤT VĂN PHÒNG",
+"subsection": "",
+"page": "37",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 415",
+"name": "Bàn hiệu trưởng mẫu 3",
+"dims": "D180 x R90 x C75 (cm)",
+"section": "THIẾT BỊ NỘI THẤT VĂN PHÒNG",
+"subsection": "",
+"page": "37",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 416",
+"name": "Bàn hiệu phó mẫu 1",
+"dims": "D160 x R80 x C75 (cm)",
+"section": "THIẾT BỊ NỘI THẤT VĂN PHÒNG",
+"subsection": "",
+"page": "37",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 417",
+"name": "Bàn hiệu phó mẫu 2",
+"dims": "D160 x R80 x C75 (cm)",
+"section": "THIẾT BỊ NỘI THẤT VĂN PHÒNG",
+"subsection": "",
+"page": "37",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 418",
+"name": "Bàn họp hội đồng mẫu 1",
+"dims": "D500 x R 180 x C75 (cm)",
+"section": "THIẾT BỊ NỘI THẤT VĂN PHÒNG",
+"subsection": "",
+"page": "37",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 419",
+"name": "Bàn họp hội đồng mẫu 2",
+"dims": "D400 x R160 x C75 (cm)",
+"section": "THIẾT BỊ NỘI THẤT VĂN PHÒNG",
+"subsection": "",
+"page": "37",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 420",
+"name": "Bàn họp hội đồng mẫu 3",
+"dims": "D300 x R120 x C75 (cm)",
+"section": "THIẾT BỊ NỘI THẤT VĂN PHÒNG",
+"subsection": "",
+"page": "37",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 421",
+"name": "Bàn họp hội đồng mẫu số 4",
+"dims": "D400 x R150 x C75 (cm)",
+"section": "THIẾT BỊ NỘI THẤT VĂN PHÒNG",
+"subsection": "",
+"page": "37",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 422",
+"name": "Bàn hội trường",
+"dims": "D150 x R50 x C75",
+"section": "THIẾT BỊ NỘI THẤT VĂN PHÒNG",
+"subsection": "",
+"page": "37",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 423",
+"name": "Bục để tượng bác",
+"dims": "D60 x S50 x C115 (cm)",
+"section": "THIẾT BỊ NỘI THẤT VĂN PHÒNG",
+"subsection": "",
+"page": "38",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 424",
+"name": "Bục phát biểu",
+"dims": "D72 x S60 x C115 (cm)",
+"section": "THIẾT BỊ NỘI THẤT VĂN PHÒNG",
+"subsection": "",
+"page": "38",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 425",
+"name": "Ghế văn phòng mẫu 1",
+"dims": "D51 x R44 x C84 (cm)",
+"section": "THIẾT BỊ NỘI THẤT VĂN PHÒNG",
+"subsection": "",
+"page": "38",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 426",
+"name": "Ghế văn phòng mẫu 2",
+"dims": "D50 x R40 x C103 (cm)",
+"section": "THIẾT BỊ NỘI THẤT VĂN PHÒNG",
+"subsection": "",
+"page": "38",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 427",
+"name": "Ghế văn phòng mẫu 3",
+"dims": "D50 x R40 x C103 (cm)",
+"section": "THIẾT BỊ NỘI THẤT VĂN PHÒNG",
+"subsection": "",
+"page": "38",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 428",
+"name": "Tủ hồ sơ gỗ 2 cánh",
+"dims": "D100 x C200 x S40 (cm)",
+"section": "THIẾT BỊ NỘI THẤT VĂN PHÒNG",
+"subsection": "",
+"page": "38",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 429",
+"name": "Tủ hồ sơ gỗ 3 buồng mẫu 1",
+"dims": "D135 x C200 x S40 (cm)",
+"section": "THIẾT BỊ NỘI THẤT VĂN PHÒNG",
+"subsection": "",
+"page": "38",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 430",
+"name": "Tủ hồ sơ gỗ 3 buồng mẫu 2",
+"dims": "D135 x C200 x S40 (cm)",
+"section": "THIẾT BỊ NỘI THẤT VĂN PHÒNG",
+"subsection": "",
+"page": "38",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 431",
+"name": "Tủ hồ sơ gỗ 4 buồng mẫu 1",
+"dims": "D180 x C200 x S40 (cm)",
+"section": "THIẾT BỊ NỘI THẤT VĂN PHÒNG",
+"subsection": "",
+"page": "38",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 432",
+"name": "Tủ hồ sơ gỗ 4 buồng mẫu 2",
+"dims": "D180 x C200 x S40  (cm)",
+"section": "THIẾT BỊ NỘI THẤT VĂN PHÒNG",
+"subsection": "",
+"page": "38",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 433",
+"name": "Tủ hồ sơ gỗ 4 buồng mẫu 3",
+"dims": "D180 x C200 x S40  (cm)",
+"section": "THIẾT BỊ NỘI THẤT VĂN PHÒNG",
+"subsection": "",
+"page": "38",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 434",
+"name": "Tủ tài liệu 2 cánh kính 3 cánh sắt",
+"dims": "D135 x C183 x S45 (cm)",
+"section": "THIẾT BỊ NỘI THẤT VĂN PHÒNG",
+"subsection": "",
+"page": "39",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 435",
+"name": "Tủ tài liệu 3 cánh kính 3 cánh sắt",
+"dims": "D135 x C183 x S45 (cm)",
+"section": "THIẾT BỊ NỘI THẤT VĂN PHÒNG",
+"subsection": "",
+"page": "39",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 436",
+"name": "Tủ tài liệu 2 cánh",
+"dims": "D100 x C183 x S45 (cm)",
+"section": "THIẾT BỊ NỘI THẤT VĂN PHÒNG",
+"subsection": "",
+"page": "39",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 437",
+"name": "Tủ tài liệu 4 cánh",
+"dims": "D100 x C183 x S45 (cm)",
+"section": "THIẾT BỊ NỘI THẤT VĂN PHÒNG",
+"subsection": "",
+"page": "39",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 438",
+"name": "Tủ tài liệu 6 cánh",
+"dims": "D100 x C183 x S45 (cm)",
+"section": "THIẾT BỊ NỘI THẤT VĂN PHÒNG",
+"subsection": "",
+"page": "39",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 439",
+"name": "Tủ tài liệu 8 cánh",
+"dims": "D100 x C183 x S45 (cm)",
+"section": "THIẾT BỊ NỘI THẤT VĂN PHÒNG",
+"subsection": "",
+"page": "39",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 440",
+"name": "Tủ tài liệu cánh kính",
+"dims": "D100 x C183 x S45 (cm)",
+"section": "THIẾT BỊ NỘI THẤT VĂN PHÒNG",
+"subsection": "",
+"page": "39",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 441",
+"name": "Tượng bác hồ",
+"dims": "D60 x C80 (cm)",
+"section": "THIẾT BỊ NỘI THẤT VĂN PHÒNG",
+"subsection": "",
+"page": "39",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 442",
+"name": "Bàn vi tính",
+"dims": "D120 x R60 x C75 (cm)",
+"section": "THIẾT BỊ NỘI THẤT VĂN PHÒNG",
+"subsection": "",
+"page": "39",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 443",
+"name": "Bộ dèn tín hiệu giao thông tự động",
+"dims": "",
+"section": "THIẾT BỊ GIAO THÔNG - VƯỜN CỔ TÍCH - MÔI TRƯỜNG",
+"subsection": "",
+"page": "40",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 444",
+"name": "Bộ dèn tín hiệu giao thông",
+"dims": "",
+"section": "THIẾT BỊ GIAO THÔNG - VƯỜN CỔ TÍCH - MÔI TRƯỜNG",
+"subsection": "",
+"page": "40",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 445",
+"name": "Cây nấm khổng lồ",
+"dims": "",
+"section": "THIẾT BỊ GIAO THÔNG - VƯỜN CỔ TÍCH - MÔI TRƯỜNG",
+"subsection": "",
+"page": "40",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 446",
+"name": "Cổng vườn cổ tích",
+"dims": "",
+"section": "THIẾT BỊ GIAO THÔNG - VƯỜN CỔ TÍCH - MÔI TRƯỜNG",
+"subsection": "",
+"page": "40",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 447",
+"name": "Giá góc thiên nhiên mái nấm",
+"dims": "",
+"section": "THIẾT BỊ GIAO THÔNG - VƯỜN CỔ TÍCH - MÔI TRƯỜNG",
+"subsection": "",
+"page": "40",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 448",
+"name": "Quần thể nấm",
+"dims": "",
+"section": "THIẾT BỊ GIAO THÔNG - VƯỜN CỔ TÍCH - MÔI TRƯỜNG",
+"subsection": "",
+"page": "40",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 449",
+"name": "Tượng bác gấu",
+"dims": "",
+"section": "THIẾT BỊ GIAO THÔNG - VƯỜN CỔ TÍCH - MÔI TRƯỜNG",
+"subsection": "",
+"page": "40",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 450",
+"name": "Tượng Bạch Tuyết và 7 chú lùn",
+"dims": "",
+"section": "THIẾT BỊ GIAO THÔNG - VƯỜN CỔ TÍCH - MÔI TRƯỜNG",
+"subsection": "",
+"page": "40",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 451",
+"name": "Tượng cô Tấm",
+"dims": "",
+"section": "THIẾT BỊ GIAO THÔNG - VƯỜN CỔ TÍCH - MÔI TRƯỜNG",
+"subsection": "",
+"page": "40",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 452",
+"name": "Tượng con voi",
+"dims": "",
+"section": "THIẾT BỊ GIAO THÔNG - VƯỜN CỔ TÍCH - MÔI TRƯỜNG",
+"subsection": "",
+"page": "40",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 453",
+"name": "Tượng dê đen và dê trắng",
+"dims": "",
+"section": "THIẾT BỊ GIAO THÔNG - VƯỜN CỔ TÍCH - MÔI TRƯỜNG",
+"subsection": "",
+"page": "40",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 454",
+"name": "Tượng đôi hươu",
+"dims": "",
+"section": "THIẾT BỊ GIAO THÔNG - VƯỜN CỔ TÍCH - MÔI TRƯỜNG",
+"subsection": "",
+"page": "40",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 455",
+"name": "Tượng gà trống, gà mái",
+"dims": "",
+"section": "THIẾT BỊ GIAO THÔNG - VƯỜN CỔ TÍCH - MÔI TRƯỜNG",
+"subsection": "",
+"page": "40",
+"row": "4",
+"col": "4"
+},
+{
+"code": "TT 456",
+"name": "Tượng ngựa vằn",
+"dims": "",
+"section": "THIẾT BỊ GIAO THÔNG - VƯỜN CỔ TÍCH - MÔI TRƯỜNG",
+"subsection": "",
+"page": "41",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 457",
+"name": "Tượng thánh gióng",
+"dims": "",
+"section": "THIẾT BỊ GIAO THÔNG - VƯỜN CỔ TÍCH - MÔI TRƯỜNG",
+"subsection": "",
+"page": "41",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 458",
+"name": "Tượng Thiên nga",
+"dims": "",
+"section": "THIẾT BỊ GIAO THÔNG - VƯỜN CỔ TÍCH - MÔI TRƯỜNG",
+"subsection": "",
+"page": "41",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 459",
+"name": "Tượng thỏ mẹ, thỏ con",
+"dims": "",
+"section": "THIẾT BỊ GIAO THÔNG - VƯỜN CỔ TÍCH - MÔI TRƯỜNG",
+"subsection": "",
+"page": "41",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 460",
+"name": "Tượng đôi vịt",
+"dims": "",
+"section": "THIẾT BỊ GIAO THÔNG - VƯỜN CỔ TÍCH - MÔI TRƯỜNG",
+"subsection": "",
+"page": "41",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 461",
+"name": "Tượng em bé cưỡi trâu",
+"dims": "",
+"section": "THIẾT BỊ GIAO THÔNG - VƯỜN CỔ TÍCH - MÔI TRƯỜNG",
+"subsection": "",
+"page": "41",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 462",
+"name": "Tượng Hươu đứng",
+"dims": "",
+"section": "THIẾT BỊ GIAO THÔNG - VƯỜN CỔ TÍCH - MÔI TRƯỜNG",
+"subsection": "",
+"page": "41",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 463",
+"name": "Tượng Hươu nằm",
+"dims": "",
+"section": "THIẾT BỊ GIAO THÔNG - VƯỜN CỔ TÍCH - MÔI TRƯỜNG",
+"subsection": "",
+"page": "41",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 464",
+"name": "Thùng đựng rác 90 lít",
+"dims": "",
+"section": "THIẾT BỊ GIAO THÔNG - VƯỜN CỔ TÍCH - MÔI TRƯỜNG",
+"subsection": "",
+"page": "41",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 465",
+"name": "Thùng đựng rác 120 - 240 lít",
+"dims": "",
+"section": "THIẾT BỊ GIAO THÔNG - VƯỜN CỔ TÍCH - MÔI TRƯỜNG",
+"subsection": "",
+"page": "41",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 466",
+"name": "Thùng đựng rác cá heo",
+"dims": "",
+"section": "THIẾT BỊ GIAO THÔNG - VƯỜN CỔ TÍCH - MÔI TRƯỜNG",
+"subsection": "",
+"page": "41",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 467",
+"name": "Thùng đựng rác chim cánh cụt",
+"dims": "",
+"section": "THIẾT BỊ GIAO THÔNG - VƯỜN CỔ TÍCH - MÔI TRƯỜNG",
+"subsection": "",
+"page": "41",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 468",
+"name": "Thùng đựng rác con gấu",
+"dims": "",
+"section": "THIẾT BỊ GIAO THÔNG - VƯỜN CỔ TÍCH - MÔI TRƯỜNG",
+"subsection": "",
+"page": "41",
+"row": "4",
+"col": "4"
+},
+{
+"code": "TT 469",
+"name": "Lồng hộp tròn",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "42",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 470",
+"name": "Lồng hộp vuông",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "42",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 471",
+"name": "Đồng hồ học số hình học",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "42",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 472",
+"name": "Bàn tính học đếm đến 10",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "42",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 473",
+"name": "Bộ nhận biết hình phẳng",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "42",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 474",
+"name": "Tranh ghép đôi bàn chân",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "42",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 475",
+"name": "Tranh ghép đôi bàn tay",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "42",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 476",
+"name": "Xe cũi thả hình",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "42",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 477",
+"name": "Xe ôtô thả hình",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "42",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 478",
+"name": "Khối hình học",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "43",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 479",
+"name": "Tranh ghép chữ cái con hươu",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "43",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 480",
+"name": "Tranh ghép con gấu",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "43",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 481",
+"name": "Tranh ghép cây táo",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "43",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 482",
+"name": "Bảng chun học toán",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "43",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 483",
+"name": "Cây táo học chữ và số",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "43",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 484",
+"name": "Đồng hồ học số lắp ráp",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "43",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 485",
+"name": "Cân chia vạch",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "43",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 486",
+"name": "Vòng tháp 7 màu",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "43",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 487",
+"name": "Lô tô hình và số lượng",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "43",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 488",
+"name": "Bộ hình khối",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "43",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 489",
+"name": "Xắc xô lớn",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "43",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 490",
+"name": "Quạt múa",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "44",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 491",
+"name": "Đất nặn",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "44",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 492",
+"name": "Phách gỗ",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "44",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 493",
+"name": "Kéo thủ công",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "44",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 494",
+"name": "Trống cơm",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "44",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 495",
+"name": "Xâu dây hoa lá",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "44",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 496",
+"name": "Xâu dây con giống",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "44",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 497",
+"name": "Bộ lắp ghép 55 chi tiết",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "44",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 498",
+"name": "Ghép nút lớn",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "44",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 499",
+"name": "Con vật kéo dây có khớp",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "44",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 500",
+"name": "Con ong kéo dây",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "44",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 501",
+"name": "Lắp ghép tầu hỏa",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "44",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 502",
+"name": "Bộ luồn hạt",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "45",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 503",
+"name": "Xếp hình 30 chi tiết",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "45",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 504",
+"name": "Gạch xây dựng",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "45",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 505",
+"name": "Xếp hình",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "45",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 506",
+"name": "Xe xếp hình 26 chi tiết",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "45",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 507",
+"name": "Xếp hình 44 chi tiết",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "45",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 508",
+"name": "Xếp hình 108 chi tiết",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "45",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 509",
+"name": "Bộ xếp hình xây dựng",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "45",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 510",
+"name": "Bộ xếp hình lăng bác",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "45",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 511",
+"name": "Bộ lắp ghép trường học",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "45",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 512",
+"name": "Lô tô các loại hoa",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "45",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 513",
+"name": "Lô tô các loại rau củ quả",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "45",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 514",
+"name": "Búp bê trai gái",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "46",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 515",
+"name": "Kính lúp",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "46",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 516",
+"name": "Bộ động vật biển",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "46",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 517",
+"name": "Bộ động vật nuôi",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "46",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 518",
+"name": "Bộ động vật rừng",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "46",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 519",
+"name": "Bộ côn trùng",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "46",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 520",
+"name": "Bộ dinh dưỡng 1",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "46",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 521",
+"name": "Bộ dinh dưỡng 2",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "46",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 522",
+"name": "Bộ dinh dưỡng 3",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "46",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 523",
+"name": "Bộ dinh dưỡng 4",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "46",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 524",
+"name": "Giỏ trái cây",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "46",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 525",
+"name": "Mô hình hàm răng",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "46",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 526",
+"name": "Bộ dụng cụ bác sỹ",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "47",
+"row": "1",
+"col": "1"
+},
+{
+"code": "TT 527",
+"name": "Bộ dụng cụ nhà bếp",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "47",
+"row": "1",
+"col": "2"
+},
+{
+"code": "TT 528",
+"name": "Bộ dụng cụ chăm sóc cây",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "47",
+"row": "1",
+"col": "3"
+},
+{
+"code": "TT 529",
+"name": "Bộ đồ dùng ăn uống",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "47",
+"row": "2",
+"col": "1"
+},
+{
+"code": "TT 530",
+"name": "Bộ sa bàn giao thông",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "47",
+"row": "2",
+"col": "2"
+},
+{
+"code": "TT 531",
+"name": "Xe ô tô chòi chân của bé",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "47",
+"row": "2",
+"col": "3"
+},
+{
+"code": "TT 532",
+"name": "Bộ trang phục cảnh sát giao thông",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "47",
+"row": "3",
+"col": "1"
+},
+{
+"code": "TT 533",
+"name": "Bộ trang phục nấu ăn",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "47",
+"row": "3",
+"col": "2"
+},
+{
+"code": "TT 534",
+"name": "Trang phục bác sỹ",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "47",
+"row": "3",
+"col": "3"
+},
+{
+"code": "TT 535",
+"name": "Bộ trang phục nông dân",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "47",
+"row": "3",
+"col": "4"
+},
+{
+"code": "TT 536",
+"name": "Trang phục hát quan họ",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "47",
+"row": "4",
+"col": "1"
+},
+{
+"code": "TT 537",
+"name": "Trang phục công nhân",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "47",
+"row": "4",
+"col": "2"
+},
+{
+"code": "TT 538",
+"name": "Trang phục múa",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "47",
+"row": "4",
+"col": "3"
+},
+{
+"code": "TT 539",
+"name": "Trang phục Tây Nguyên",
+"dims": "",
+"section": "THIẾT BỊ DẠY HỌC - ĐỒ CHƠI - HỌC LIỆU",
+"subsection": "",
+"page": "47",
+"row": "4",
+"col": "4"
+}
+]

@@ -1,0 +1,191 @@
+web_code	web_name	catalog_code	catalog_name	confidence	note
+TT-260	BỘ THỂ CHẤT SỐ 1			similar	ảnh vdtc_img_42 (trùng TT-301); gần TT 320 Bộ thể chất số 1 (D400) nhưng cấu trúc khác: web là thang chữ A + cầu, catalog là ghế bục + máng
+TT-261	BỘ THỂ CHẤT SỐ 2			none	ảnh vdtc_img_47 (trùng TT-306); không có trong catalog
+TT-262	BỘ THỂ CHẤT SỐ 3			none	khung thang + bục; không có trong catalog
+TT-263	BỘ THỂ CHẤT SỐ 4			none	cầu vòm thăng bằng có tay vịn; không có trong catalog
+TT-264	BỘ THỂ CHẤT SỐ 5			similar	thang + vòng chui; gần TT 329 Cung chui hình con rồng nhưng khác mẫu
+TT-265	BỘ THỂ CHẤT SỐ 6			none	ẢNH KHÔNG KHỚP TÊN: ảnh thú nhún con chim, trùng file vdtc_img_6 với TT-282 (=TT 291)
+TT-266	BỘ THỂ CHẤT SỐ 7			similar	tháp cầu trượt + lưới + xà; gần TT 260 Thang leo liên hoàn xích đu cầu trượt nhưng khác mẫu
+TT-267	BỘ THỂ CHẤT SỐ 8			none	ảnh vdtc_img_43 (trùng TT-302); chuỗi khung lưới, không có trong catalog
+TT-268	BỘ THỂ CHẤT SỐ 9			no-image	không có ảnh; tên trùng "BỘ THỂ CHẤT SỐ 9" với TT-270
+TT-269	BỘ THỂ CHẤT SỐ 10			none	ẢNH KHÔNG KHỚP TÊN: ảnh bể rùa, trùng file vdtc_img_10 với TT-294 (=TT 317); tên trùng "SỐ 10" với TT-271
+TT-270	BỘ THỂ CHẤT SỐ 9			similar	ảnh vdtc_img_44 (trùng TT-303); xích đu + lưới + vòng + thang; gần TT 260 nhưng khác mẫu
+TT-271	BỘ THỂ CHẤT SỐ 10			none	ẢNH KHÔNG KHỚP TÊN: ảnh bập bênh 2 chỗ, trùng file vdtc_img_12 với TT-291 (=TT 270)
+TT-272	BỘ THỂ CHẤT SỐ 11	TT 341	Xà đu vòng	likely	khung xà đu vòng + bục bước ở đầu; khác màu (web nâu/vàng, catalog xanh), khớp D200
+TT-273	BỘ THỂ CHẤT SỐ 12			none	xà leo + vách lưới + cầu thăng bằng; không có trong catalog
+TT-274	BỘ THỂ CHẤT SỐ 13			similar	xích đu 2 ghế ngồi + 1 ghế đôi nhỏ; gần TT 330 Đu treo xích đu nhưng bố trí ghế khác
+TT-275	BỘ THỂ CHẤT SỐ 14			similar	khung chữ A lưới 2 mặt + vòng; gần TT 337 Thang leo dây 2 phía / TT 332 nhưng khác mẫu
+TT-276	BỘ THỂ CHẤT SỐ 15	TT 330	Đu treo xích đu	likely	khung chữ A 2 xích đu dẹt + 1 ghế giỏ, D300; catalog có thêm 1 ghế dẹt
+TT-277	BẬP BÊNH TRÒN 4 CHỖ			similar	ảnh là đu quay 4 ghế có vô lăng (không phải bập bênh tròn); gần TT 248 Đu quay 4 chỗ ghế gấu; tên ảnh lệch
+TT-278	THÚ NHÚN CON NGỰA	TT 297	Thú nhún con ngựa đế sắt	exact	ngựa vàng tay nắm xanh, đế sắt vuông
+TT-279	THÚ NHÚN CÁ NGỰA	TT 288	Thú nhún cá ngựa đế sắt	likely	cùng khuôn cá ngựa; khác màu (web xanh, catalog đỏ)
+TT-280	THÚ NHÚN CON MÈO	TT 294	Thú nhún con mèo	likely	cùng khuôn mèo; khác màu (web vàng, catalog xanh)
+TT-281	THÚ NHÚN CON CHÓ	TT 292	Thú nhún con chó	likely	cùng khuôn chó; khác màu (web đỏ, catalog xanh lá)
+TT-282	THÚ NHÚN CON CHIM	TT 291	Thú nhún con chim	exact	chim xanh, cùng màu
+TT-283	THÚ NHÚN CON CÁ	TT 290	Thú nhún con cá	exact	cá vàng có quai
+TT-284	NHÚN MÁY BAY 2 CHỖ NGỒI	TT 284	Thú nhún 2 chỗ máy bay	exact	máy bay xanh 2 chỗ quai đỏ/vàng
+TT-285	BẬP BÊNH 2 CHỖ CÁ NGỰA			similar	bập bênh trục giữa 2 cá ngựa; TT 269 là khung đu chân cong, khác kết cấu
+TT-286	BẬP BÊNH 1 CÁ NGỰA	TT 277	Bập bênh cá ngựa	likely	cá ngựa trên khung cong; khác màu
+TT-287	BẬP BÊNH 2 CÁ NGỰA	TT 269	Bập bênh 2 chỗ cá ngựa	likely	2 cá ngựa (vàng+đỏ) trên khung cong xanh; đảo vị trí màu
+TT-288	BẬP BÊNH 1 NGỰA CON	TT 305	Bập bênh con ngựa số 2	likely	ngựa con trên khung cong; khác màu (web vàng/xanh lá, catalog xanh lá/xanh)
+TT-289	BẬP BÊNH 2 NGỰA CON	TT 271	Bập bênh 2 con ngựa	likely	2 ngựa con trên khung cong; khác màu
+TT-290	BẬP BÊNH 1 CHỖ			none	ẢNH KHÔNG KHỚP TÊN: ảnh thang leo bán nguyệt, trùng file vdtc_img_31 với TT-305 (=TT 334)
+TT-291	BẬP BÊNH 2 CHỖ	TT 270	Bập bênh 2 chỗ	likely	bập bênh nhựa 2 chỗ đầu thú (catalog chụp chồng nhiều màu); ảnh trùng TT-271
+TT-292	BẬP BÊNH 3 CHỖ	TT 278	Bập bênh con rùa	likely	bập bênh nhựa xanh dương đầu cá voi, chấm màu = "Bập bênh con rùa"; KHÔNG phải TT 272 Bập bênh 3 chỗ (khác khuôn)
+TT-293	BỂ CHƠI QUẢ BÍ NGÔ	TT 318	Bể chơi cát nước quả bí ngô	likely	bể bí ngô; khác màu
+TT-294	BỂ CHƠI CON RÙA	TT 317	Bể chơi cát nước con rùa	likely	bể con rùa; khác màu
+TT-295	BẬP BÊNH 4 CHỖ			no-image	không có ảnh; theo tên có thể là TT 273 Bập bênh 4 chỗ
+TT-296	BẬP BÊNH 2 CHỖ NGỒI			none	ẢNH KHÔNG KHỚP TÊN: ảnh đu quay ô che, trùng file vdtc_img_37 với TT-308 (=TT 252); theo tên gần TT 270
+TT-297	THANG LEO VÒNG CUNG	TT 333	Thang leo 4 phía	likely	2 vòm thang bắt chéo + vòng trên đỉnh = Thang leo 4 phía
+TT-298	MÂM QUAY 4 CON GIỐNG	TT 256	Mâm quay 4 con giống	likely	mâm có lan can, 4 con giống; web không có ô che, con giống khác catalog
+TT-299	MÂM QUAY 6 CON GIỐNG	TT 258	Mâm quay 6 con giống	likely	mâm sàn có ô che, 6 con giống
+TT-300	BẬP BÊNH 4 CON NGỰA	TT 276	Bập bênh 4 con ngựa	likely	bập bênh trục giữa 4 con giống
+TT-301	NHÀ BÓNG 3,2m			none	ẢNH KHÔNG KHỚP TÊN: ảnh trùng TT-260 (vdtc_img_42); theo tên có thể là TT 308 Nhà bóng lục giác có mái che (ảnh đúng ở TT-330)
+TT-302	NHÀ BÓNG 2,8m			none	ẢNH KHÔNG KHỚP TÊN: ảnh trùng TT-267 (vdtc_img_43)
+TT-303	NHÀ BÓNG 2.4m			none	ẢNH KHÔNG KHỚP TÊN: ảnh trùng TT-270 (vdtc_img_44)
+TT-304	XÍCH ĐU 3 CON GIỐNG	TT 265	Xích đu 3 con giống nhựa PP	likely	3 con giống nhựa trong khung quai, khung chữ A; khác màu
+TT-305	THANG LEO BÁN NGUYỆT	TT 334	Thang leo bán cầu nan dây	likely	vòm thang nan dây xanh = Thang leo bán cầu nan dây
+TT-306	THĂNG BẰNG DAO ĐỘNG			none	ẢNH KHÔNG KHỚP TÊN: ảnh trùng TT-261 (vdtc_img_47)
+TT-307	XÀ ĐU THANG LEO LIÊN HOÀN	TT 323	Bộ xà đu liên hoàn	likely	khối hộp: vách lưới + thang + vòng = Bộ xà đu liên hoàn; khác màu
+TT-308	ĐU QUAY 6 CON GIỐNG 3 BÀN ĐẠP	TT 252	Đu quay đạp chân trên ray 6 chỗ	likely	đu quay ô che, vành ray có bánh xe, ~6 con giống = Đu quay đạp chân trên ray 6 chỗ
+TT-309	VÁCH LEO CONG 1			none	ẢNH KHÔNG KHỚP TÊN: ảnh xích đu khung hoa lá, trùng file vdtc_img_50 với TT-320 (=TT 268); theo tên gần TT 340
+TT-310	THANG LEO 3 ĐỘ TUỔI	TT 332	Thang leo 3 độ tuổi	likely	khung thang chữ A; khác màu
+TT-311	THÚ NHÚN NGỰA CÓ YÊN	TT 295	Thú nhún con ngựa có yên	likely	ngựa có yên, tay nắm, đế ống thép; khác màu, đế vuông vs tam giác
+TT-312	BẬP BÊNH 2 NGỰA CÓ YÊN			none	ẢNH KHÔNG KHỚP TÊN: ảnh cầu thăng bằng treo, trùng file vdtc_img_53 với TT-325
+TT-313	MÂM QUAY 3 CON GIỐNG			none	ẢNH KHÔNG KHỚP TÊN: ảnh bộ vận động liên hoàn, trùng file vdtc_img_54 với TT-324
+TT-314	THANG LEO NÚI	TT 262	Xích đu 2 chỗ	likely	ẢNH KHÔNG KHỚP TÊN: ảnh là xích đu 2 chỗ khung chữ A (=TT 262); theo tên "Thang leo núi" thì là TT 339
+TT-315	VÁCH LEO CONG 2	TT 340	Vách leo cong	likely	2 vách cong có lỗ + thang giữa; khác màu (web vàng, catalog xanh/đỏ)
+TT-316	MÂM QUAY 6 CON GIỐNG (KO SÀN)			similar	đu quay ô che, tay đòn không sàn, 6 con giống; gần TT 249 Đu quay 4 con giống (4 con)
+TT-317	MÂM QUAY QUẢ LÊ	TT 254	Đu quay quả lê	likely	đu quay quả lê (vòm nan tròn)
+TT-318	ĐU QUAY 4 GHẾ GẤU			none	ẢNH KHÔNG KHỚP TÊN: ảnh cầu trượt đôi xanh lá + thang; theo tên là TT 248 Đu quay 4 chỗ ghế gấu (ảnh đúng ở TT-329)
+TT-319	XÍCH ĐU 2 GHẾ ĐÔI	TT 267	Xích đu ghế kép	likely	xích đu ghế kép khung trang trí; khác màu
+TT-320	XÍCH ĐU 4 GHẾ ĐƠN	TT 268	Xích đu 4 chỗ ghế gấu	likely	xích đu 2 ghế đôi đối diện khung hoa lá = Xích đu 4 chỗ ghế gấu; ảnh trùng TT-309
+TT-321	BẬP BÊNH 2 GHẾ ĐƠN			similar	bập bênh trục giữa 2 ghế; không có mẫu tương ứng (gần TT 273)
+TT-322	BẬP BÊNH 4 GHẾ ĐƠN			similar	khung cong 4 ghế đơn; TT 274 là 2 ghế đôi (xem TT-323)
+TT-323	BẬP BÊNH 2 GHẾ ĐÔI	TT 274	Bập bênh 4 chỗ ghế gấu	likely	khung cong + 2 ghế đôi (đỏ/xanh) = Bập bênh 4 chỗ ghế gấu
+TT-324	BỘ VẬN ĐỘNG LIÊN HOÀN			none	bộ vận động liên hoàn dài; không có trong catalog; ảnh trùng TT-313
+TT-325	CẦU THĂNG BẰNG			similar	cầu thăng bằng treo; gần TT 326 Cầu dao động thăng bằng số 3 nhưng khác kết cấu; ảnh trùng TT-312
+TT-326	VẬN ĐỘNG LEO NÚI ĐA NĂNG			none	ẢNH KHÔNG KHỚP TÊN: ảnh nhà chòi mái ngói màu (từ đây tên/ảnh bị lệch)
+TT-327	XÍCH ĐU THUYỀN RỒNG			similar	ẢNH KHÔNG KHỚP TÊN: ảnh mâm quay đĩa xanh 3 con giống (gần TT 257/256); theo tên là TT 255 Đu treo thuyền rồng
+TT-328	XÍCH ĐU TÀU HỎA			similar	ẢNH KHÔNG KHỚP TÊN: ảnh bập bênh khung cong 2 ghế đơn (gần TT 274)
+TT-329	XÍCH ĐU SÀN LẮC GHẾ ĐÔI	TT 248	Đu quay 4 chỗ ghế gấu	likely	ẢNH KHÔNG KHỚP TÊN: ảnh đu quay 4 ghế trên trụ có vô lăng = TT 248 (web không có ô che)
+TT-330	XÍCH ĐU SÀN LẮC GHẾ ĐƠN	TT 308	Nhà bóng lục giác có mái che	likely	ẢNH KHÔNG KHỚP TÊN: ảnh nhà bóng lục giác có mái che = TT 308
+TT-331	XÍCH ĐU 1 GHẾ			none	ẢNH KHÔNG KHỚP TÊN: ảnh vòm leo nhựa (dome); không có trong catalog
+TT-332	XÍCH ĐU 2 GHẾ			none	ẢNH KHÔNG KHỚP TÊN: ảnh trụ ống trượt; không có trong catalog
+TT-333	XÍCH ĐU 2 GHẾ ĐƠN ĐÔI			similar	ẢNH KHÔNG KHỚP TÊN: ảnh vòng cầu thăng bằng cong có cột (gần TT 355)
+TT-334	THANG LEO CẦU TRƯỢT ĐƠN			none	ẢNH KHÔNG KHỚP TÊN: ảnh khung leo lưới đỏ hình vòm
+TT-335	THANG LEO CẦU TRƯỢT ĐÔI			none	ẢNH KHÔNG KHỚP TÊN: ảnh khung leo lục giác
+TT-336	THANG LEO 2 CẦU ĐƠN			similar	ẢNH KHÔNG KHỚP TÊN: ảnh 2 khung xích đu + cầu trượt (gần TT 266 / TT 247)
+TT-337	THANG LEO 2 CẦU ĐƠN THẤP CAO			none	ẢNH KHÔNG KHỚP TÊN: ảnh khung leo hình học
+TT-338	THÚ NHÚN KHỚP NỐI			none	ẢNH KHÔNG KHỚP TÊN: ảnh bập bênh chữ thập 4 ghế; theo tên là TT 282 Ngựa khớp (ảnh gần ở TT-344)
+TT-339	LEO NÚI 3 MẢNH			none	ẢNH KHÔNG KHỚP TÊN: ảnh nhà chơi liên hoàn cầu trượt + vòm thang
+TT-340	CỘT NÉM BÓNG			no-image	không có ảnh; theo tên có thể là TT 358 Cột ném bóng rổ
+TT-341	THĂNG BẰNG LEO CONG 1			none	ẢNH KHÔNG KHỚP TÊN: ảnh khung bạt nhún + vách leo
+TT-342	THĂNG BẰNG LEO CONG 2			none	ẢNH KHÔNG KHỚP TÊN: ảnh ống chui ngắn
+TT-343	VÁCH LEO CONG 3 MẢNH			none	ẢNH KHÔNG KHỚP TÊN: ảnh liên hoàn cây dừa + cầu trượt
+TT-344	THANG LEO NGŨ GIÁC			similar	ẢNH KHÔNG KHỚP TÊN: ảnh ngựa nhựa trên khung khớp nối (gần TT 282 Ngựa khớp, khác thân ngựa)
+TT-345	LIÊN HOÀN ỐNG CHUI - LEO NÚI - DAO ĐỘNG			none	cột + ống cong liên hoàn; không có trong catalog
+TT-346	XÍCH ĐU CẦU TRƯỢT ĐƠN			similar	ẢNH KHÔNG KHỚP TÊN: ảnh bập bênh cá heo xanh 1 chỗ (gần TT 301 / TT 278)
+TT-347	THANG LEO 3 PHÍA	TT 339	Thang leo núi	likely	khung chữ A: vách leo có núm + thang; khác màu (web xanh, catalog vàng); cùng mẫu với ảnh TT-363
+TT-348	BẬP BÊNH DÀN 4 GHẾ			similar	ẢNH KHÔNG KHỚP TÊN: ảnh thú nhún cá heo xanh đế ống (gần TT 285, khác khuôn)
+TT-349	VÁCH LEO CẦU TRƯỢT			none	ẢNH KHÔNG KHỚP TÊN: ảnh thú nhún chó con vàng đế ống
+TT-350	ỖNG CHUI CONG			none	ẢNH KHÔNG KHỚP TÊN: ảnh thú nhún con bò đỏ
+TT-351	VẬN ĐỘNG ĐA NĂNG			none	ẢNH KHÔNG KHỚP TÊN: ảnh thú nhún sóc/cáo đỏ
+TT-352	ỐNG CHUI THẲNG			similar	ẢNH KHÔNG KHỚP TÊN: ảnh thú nhún máy bay đỏ 1 chỗ đế ống (gần TT 283, khác khuôn)
+TT-353	THANG LEO CẦU TRƯỢT LIÊN HOÀN			similar	ẢNH KHÔNG KHỚP TÊN: ảnh thú nhún cá ngựa xanh đế ống (khác khuôn TT-279/TT 288)
+TT-354	CẦU THĂNG BẰNG BƯỚC CHÂN	TT 294	Thú nhún con mèo	likely	ẢNH KHÔNG KHỚP TÊN: ảnh thú nhún mèo vàng (cùng khuôn TT-280), đế ống thay vì đế tấm
+TT-355	THANG LEO CẦU TRƯỢT NHÀ KHỐI LIÊN HOÀN	TT 292	Thú nhún con chó	likely	ẢNH KHÔNG KHỚP TÊN: ảnh thú nhún chó đỏ (cùng khuôn TT-281), đế ống
+TT-356	XÍCH ĐU TÀU HỎA	TT 291	Thú nhún con chim	likely	ẢNH KHÔNG KHỚP TÊN: ảnh thú nhún chim xanh (cùng khuôn TT-282), đế ống; tên trùng TT-328
+TT-357	VÁCH LEO THẲNG 2	TT 290	Thú nhún con cá	likely	ẢNH KHÔNG KHỚP TÊN: ảnh thú nhún cá vàng (cùng khuôn TT-283), đế ống
+TT-358	THÚ NHÚN CON SÂU			none	ẢNH KHÔNG KHỚP TÊN: ảnh chụp mặt tiền trường/cửa hàng, không phải sản phẩm
+TT-359	THÚ NHÚN CON HỔ 2			none	ẢNH KHÔNG KHỚP TÊN: ảnh thú nhún hà mã xanh
+TT-360	THÚ NHÚN CON TÊ GIÁC			none	ẢNH KHÔNG KHỚP TÊN: ảnh khung + ống chui
+TT-361	THÚ NHÚN CON HƯƠU CAO CỔ	TT 258	Mâm quay 6 con giống	likely	ẢNH KHÔNG KHỚP TÊN: ảnh mâm quay ô che sàn đen 6 con giống, cùng mẫu TT-299
+TT-362	BẬP BÊNH 2 CON SÂU, TÊ GIÁC, HƯƠU CAO CỔ			none	ẢNH KHÔNG KHỚP TÊN: ảnh vòm leo có núm + cột
+TT-363	TÀU HỎA BÁNH XE	TT 339	Thang leo núi	likely	ẢNH KHÔNG KHỚP TÊN: ảnh khung chữ A vàng vách leo + thang + lưới = gần nhất với ảnh TT 339; cùng mẫu TT-347
+TT-364	THÚ NHÚN CÁ HEO			similar	ẢNH KHÔNG KHỚP TÊN: ảnh bập bênh trục 2 ngựa đỏ (gần TT 271); theo tên là TT 285 Thú nhún cá heo
+TT-365	THÚ NHÚN CHÓ NHỎ			none	ẢNH KHÔNG KHỚP TÊN: ảnh vòm leo + lưới
+TT-366	THÚ NHÚN CON TRÂU			none	ẢNH KHÔNG KHỚP TÊN: ảnh bập bênh trục 2 hà mã xanh
+TT-367	THÚ NHÚN CON NAI			similar	ẢNH KHÔNG KHỚP TÊN: ảnh vách leo ghép mảnh (gần TT 340, khác mẫu)
+TT-368	THÚ NHÚN MÁY BAY 1 CHỖ			none	ẢNH KHÔNG KHỚP TÊN: ảnh thú nhún hươu cao cổ cam (khớp tên TT-361)
+TT-369	THÚ NHÚN CÁ NGỰA CON			none	ẢNH KHÔNG KHỚP TÊN: ảnh thú nhún hà mã/tê giác xanh
+TT-370	NHÀ CHƠI NẰM NGANG			none	ẢNH KHÔNG KHỚP TÊN: ảnh thú nhún con bò/trâu vàng
+TT-371	MÂM QUAY 9 CON GIỐNG			none	ẢNH KHÔNG KHỚP TÊN: ảnh sâu nhựa có bánh xe (khớp tên TT-363 Tàu hỏa bánh xe)
+
+# catalog_not_on_web
+TT 255	Đu treo thuyền rồng
+TT 257	Mâm quay 5 con ngựa
+TT 259	Thang leo cầu trượt 4 xích đu
+TT 260	Thang leo liên hoàn xích đu cầu trượt
+TT 261	Xích đu 1 chỗ
+TT 263	Xích đu 2 máy bay
+TT 264	Xích đu 3 con giống nhựa composite
+TT 266	Xích đu cầu trượt kép
+TT 272	Bập bênh 3 chỗ
+TT 273	Bập bênh 4 chỗ
+TT 275	Bập bênh 4 chỗ nan sắt
+TT 279	Bập bênh con voi
+TT 280	Bập bênh đôn 6 chỗ composite
+TT 281	Bập bênh tam mã
+TT 282	Ngựa khớp
+TT 283	Nhún máy bay đế composite
+TT 285	Thú nhún cá heo
+TT 286	Thú nhún cá heo đế composite
+TT 287	Thú nhún cá ngựa đế composite
+TT 289	Thú nhún cá ngựa đế thép ống
+TT 293	Thú nhún con hổ đế composite
+TT 296	Thú nhún con ngựa đế composite
+TT 298	Thú nhún con vịt đế composite
+TT 299	Thú nhún hải cẩu
+TT 300	Thú nhún hải cẩu đế composite
+TT 301	Bập bênh cá vàng
+TT 302	Bập bênh con giống đôi
+TT 303	Bập bênh con giống đơn
+TT 304	Bập bênh con ngựa số 1
+TT 306	Bể bóng lục giác
+TT 307	Bể bóng ngũ giác
+TT 309	Bộ liên hoàn cầu trượt xích đu con thỏ
+TT 310	Bộ liên hoàn lâu đài cầu trượt 2 xích đu
+TT 311	Bộ nhà leo cầu trượt 2 khối
+TT 312	Cầu trượt con thỏ
+TT 313	Cầu trượt con voi
+TT 314	Hầm chui con sâu
+TT 315	Hầm chui cú mèo
+TT 316	Hầm chui tàu hỏa
+TT 319	Bộ thang leo cầu trượt đa năng
+TT 320	Bộ thế chất số 1
+TT 321	Bộ vận động đa năng
+TT 322	Bộ xà đu đa năng
+TT 324	Cầu dao động thăng bằng số 1
+TT 325	Cầu dao động thăng bằng số 2
+TT 326	Cầu dao động thăng bằng số 3
+TT 327	Cầu dao động thăng bằng số 4
+TT 328	Cỏ nhân tạo
+TT 329	Cung chui hình con rồng
+TT 331	Thang leo 1 cầu trượt
+TT 335	Thang leo bán cầu nan sắt
+TT 336	Thang leo cầu vồng đôi
+TT 337	Thang leo dây 2 phía
+TT 338	Thang leo dây và lốp
+TT 342	Xà du vòng leo dây
+TT 343	Bộ gym chạy tại chỗ số 1
+TT 344	Bộ gym chạy tại chỗ số 2
+TT 345	Bộ gym chèo thuyền
+TT 346	Bộ gym cưỡi ngựa
+TT 347	Bộ gym đạp xe
+TT 348	Bộ gym đẩy tạ
+TT 349	Bộ gym đi bộ
+TT 350	Bộ gym lắc hông
+TT 351	Bộ gym luyện nhảy cao
+TT 352	Bộ gym phát triển cơ bụng
+TT 353	Bộ gym phát triển cơ ngực
+TT 354	Bộ leo núi kim tự tháp
+TT 355	Cầu thăng bằng cong
+TT 356	Cầu thăng bằng thẳng
+TT 357	Cột gôn bóng đá
+TT 358	Cột ném bống rổ
+TT 359	Đệm thể dục
+TT 360	Bộ cung chui nhựa
+TT 361	Bộ cung chui cá biển
+TT 362	Bộ cung chui chim cánh cụt
+TT 363	Bộ cung chui chú chuột xòe tay

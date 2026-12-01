@@ -1,0 +1,57 @@
+web_code	web_name	catalog_code	catalog_name	confidence	note
+TT-100	Giá vẽ 2 mặt 03	TT 183	Giá vẽ đa năng gỗ thông	likely	Cùng kiểu giá vẽ chữ A gỗ thông có khay+giá dưới; web bảng xanh, catalog bảng trắng (có thể 2 mặt). Web D50xC100 vs D60xC90
+TT-101	Kệ 4 tầng 12 ô			similar	Kệ 3 cột x4 tầng, đỉnh mây xanh; không có trong catalog (gần TT 13)
+TT-102	Kệ 3 tầng 7 ô	TT 11	Giá đồ chơi 3 tầng 7 ô	likely	Bố cục 2/3/2 ô giống TT 11 Giá đồ chơi 3 tầng 7 ô; web D120 vs D90
+TT-103	Kệ 4 tầng 10 ô	TT 07	Giá đồ chơi 3 khoang 7 ô	likely	Bố cục 3 cột 3/4/3 ô giống hệt TT 07 (3 khoang 7 ô); web D120xC80 vs D100xC100
+TT-104	Kệ 3 tầng 7 ô (01)			no-image	Theo tên có thể là TT 11 (3 tầng 7 ô)
+TT-105	Kệ 3 tầng 6 ô	TT 10	Giá đồ chơi 3 tầng 6 ô	likely	2 cột x3 tầng giống TT 10 Giá đồ chơi 3 tầng 6 ô; web D120 vs D90
+TT-106	Kệ 3 tầng 7 ô (02)	TT 11	Giá đồ chơi 3 tầng 7 ô	likely	ẢNH BỊ XOAY 90°; xoay lại thì là cùng kệ 2/3/2 như TT-102 -> trùng mẫu với TT-102
+TT-107	Kệ 4 ô 3 ngăn kéo			no-image	Theo tên gần TT 48 (Kệ 3 ngăn kéo 6 ô) hoặc TT 09; không chắc
+TT-108	Kệ sách chữ A			none	Kệ sách 2 tầng kiểu mới (ảnh nội thất); không có trong catalog
+TT-109	Gía sách 01			similar	Giá sách nghiêng 3 tấm có khấc; gần TT 34/TT 35 nhưng khác mẫu
+TT-110	Gía sách 02			similar	Giá sách nghiêng 4 tầng (render có sách); gần TT 35 nhưng khác mẫu
+TT-111	Gía sách 03	TT 34	Giá sách truyện số 4 gỗ thông	exact	Tấm cong lượn sóng + đáy răng cưa giống hệt TT 34 Giá sách truyện số 4; web C90 vs C100
+TT-112	Gía sách truyện tranh			similar	Giá sách nghiêng 3 tầng + 2 hộc dưới; gần TT 33 (3 hộc) nhưng khác
+TT-113	Tủ gỗ 10 ô	TT 59	Tủ 2 tầng 10 ô	likely	2 tầng x5 ô giống TT 59 Tủ 2 tầng 10 ô (D150); web C60 vs C75
+TT-114	Kệ rẻ quạt			similar	Kệ rẻ quạt sơn trắng tia cầu vồng + mặt trời; gần TT 23 / TT 97 nhưng khác mẫu
+TT-115	Bục bật sâu			none	Bục bật sâu - không có trong catalog
+TT-116	Gía xây dựng	TT 38	Giá xây dựng hình mái nhà gỗ thông	exact	Tháp có quai xách + bậc thang giống hệt TT 38 Giá xây dựng hình mái nhà; web C80 vs C100
+TT-117	Gía xây dựng mái nhà			no-image	Theo tên có thể TT 38 (giá xây dựng hình mái nhà) - nhưng TT-116 đã khớp TT 38
+TT-118	Tủ úp cốc 01			none	Tủ úp cốc gỗ cánh kính; catalog TT 402 là inox - khác
+TT-119	Tủ úp cốc 02			none	Tủ úp cốc gỗ 1 cánh; catalog TT 402 inox - khác
+TT-120	Bàn osin			similar	ẢNH KHÔNG KHỚP TÊN: ảnh lớp học với bàn ghế thường, không phải bàn osin thấp; theo tên gần TT 75
+TT-121	Bàn lục giác			none	Bàn lục giác ghép 2 hình thang - không có trong catalog
+TT-122	Bàn lục giác (bàn liền )			none	ẢNH KHÔNG KHỚP TÊN: ảnh là 1 chiếc ghế gỗ, không phải bàn lục giác
+TT-123	Bàn tròn			none	Bàn tròn gỗ ghép 2 bán nguyệt - không có (TT 76 là bàn tròn thấp)
+TT-124	Bàn tròn ( bàn liền )			similar	Bàn tròn gỗ liền chân cao; gần TT 76 (bàn hoạt động góc tròn C28) nhưng khác chiều cao
+TT-125	Bàn bán nguyệt			none	Bàn bán nguyệt gỗ - không có trong catalog
+TT-126	Bàn hạt đậu			none	Bàn hạt đậu gỗ - không có trong catalog
+TT-127	Bàn vuông			none	Bàn vuông gỗ - không có trong catalog
+TT-128	Quầy bán hàng L 2 tầng			similar	Quầy chữ L 2 tầng, khung hở; gần TT 57/TT 58/TT 136 nhưng khác
+TT-129	Quầy bán hàng L 3 tầng	TT 57	Quầy chữ L gỗ thông số 1	likely	Quầy L 3 tầng đầu cong + đoạn thẳng 2 cột, giống TT 57 Quầy chữ L gỗ thông số 1 (chụp chiều ngược); kích thước tương đương
+TT-130	Quầy bán hàng mái nhà			similar	Quầy mái nhà; gần TT 17 (bán hàng lưu động) nhưng khác kết cấu
+TT-131	Quầy bán hàng			none	Quầy bán hàng mái bạt sọc - không có trong catalog
+TT-132	Quầy bán hàng			none	Quầy bán hàng mái bạt sọc - không có trong catalog
+TT-133	Bảng chơi lego			none	Bảng chơi lego treo tường - không có trong catalog
+TT-135	Tủ để chăn màn cánh kính			none	Tủ chăn màn cánh kính - không có trong catalog
+TT-136	Tủ chăn màn chiếu			similar	Tủ chăn màn gỗ 2 cánh; gần TT 169 (cánh màu) nhưng khác
+TT-137	Tủ balo kết hợp tủ chăn chiếu			none	Tủ balo + chăn chiếu cánh trắng - không có trong catalog
+TT-138	Tủ tư trang 12 ô không cánh			similar	Tủ 12 ô không cánh (4x3); gần TT 176 (15 ô 5x3)
+TT-139	Tủ tư trang 15 ô có giá để giầy dép	TT 177	Tủ tư trang 15 ô có ngăn để giày déo bằng gỗ thông	likely	15 ô cánh gỗ + ngăn giày dưới giống TT 177 Tủ tư trang 15 ô có ngăn giày dép gỗ thông
+TT-140	Tủ tư trang 20 ô (kt 30cm)	TT 178	Tủ tư trang 20 ô gỗ thông	likely	20 ô cánh gỗ 5x4, cùng kiểu với TT 178 (ảnh catalog cũng mở 1 cánh); TT 178 S30 khớp kt 30cm
+TT-141	Tủ tư trang 20 ô (kt 35cm)			similar	DÙNG CHUNG ẢNH với TT-140; bản sâu 35cm không có trong catalog (gần TT 178 S30)
+TT-142	Tủ tư trang 16 ô			similar	Tủ tư trang 16 ô gỗ; gần TT 178 nhưng khác số ô
+TT-143	Tủ tư trang 24 ô			similar	Tủ tư trang 24 ô gỗ; gần TT 178 nhưng khác số ô
+TT-144	Tủ tư trang 24 ô có giá giầy dép			similar	24 ô + giá giày; gần TT 177 (15 ô) nhưng khác số ô
+TT-145	Bàn nhựa 01	TT 78	Bàn mẫu giáo mặt nhựa chân ống thép	exact	Mặt nhựa xanh chân thép trắng gấp, giống TT 78; D90xR48 khớp (catalog TT 88 dùng cùng ảnh)
+TT-146	Bàn nhựa 02	TT 78	Bàn mẫu giáo mặt nhựa chân ống thép	likely	DÙNG CHUNG ẢNH (giống hệt file) và cùng kích thước với TT-145 -> trùng sản phẩm
+TT-147	Ghế chữ A ( 28cm)	TT 87	Ghế mẫu giáo nhựa PP nhập khẩu	likely	Ghế nhựa PP lưng có khe, cùng kiểu TT 85/86/87; mặt 26cm/C28 khớp TT 87 (nhập khẩu) hoặc TT 86 (trong nước)
+TT-148	Ghế chữ A (C26cm)			similar	DÙNG CHUNG ẢNH với TT-147; C26cm không có trong catalog (gần TT 86/TT 87 C28)
+TT-149	Bàn giáo viên KT 950x500(mm)			similar	Ảnh là bàn nhựa đúc 2 lớp gấp (giống TT 79) nhưng tên Bàn giáo viên 950x500; catalog không có bản GV kiểu này (TT 88 là kiểu mặt nhựa TT 78)
+TT-150	Bàn MG/NT/GV HDPE	TT 79	Bàn mẫu giáo nhựa đúc 2 lớp chân ống thép	likely	Bàn HDPE đúc 2 lớp chân thép gấp, giống TT 79; D90xR48 khớp
+TT-151	Ghế chữ A giáo viên NK C35cm	TT 85	Ghế giáo viên nhựa PP nhập khẩu	likely	Ghế nhựa PP đỏ+xanh giống TT 85 Ghế giáo viên nhựa PP nhập khẩu; web C35 vs C31
+TT-152	Giường lưới	TT 186	Giường lưới	exact	Giường lưới sọc xanh trắng, chân góc xanh đậm giống TT 186; web R60xC10 vs R80xC7
+TT-153	Bàn gỗ mầm non	TT 77	Bàn mẫu giáo mặt gỗ chân ống thép	exact	Mặt gỗ chân ống thép gấp giống TT 77; D90xR48 khớp
+TT-154	Bàn gỗ GV			similar	DÙNG CHUNG ẢNH với TT-153; bản GV 950x500 không có trong catalog (gần TT 77)
+TT-155	Bàn gỗ mầm non			no-image	Trùng tên/kt với TT-153 -> theo tên là TT 77
+TT-156	Bàn gỗ GV			no-image	Trùng tên/kt với TT-154; không có bản GV mặt gỗ trong catalog

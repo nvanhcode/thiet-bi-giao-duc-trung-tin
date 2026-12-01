@@ -1,0 +1,147 @@
+web_code	web_name	catalog_code	catalog_name	confidence	note
+TT-157	Nhà chơi 2 khối con công			no-image	tên: con công – không có mẫu catalog tương ứng theo tên
+TT-158	Nhà chơi 3 khối mái lá			no-image	tên: 3 khối mái lá – có thể TT 208/TT 228 (chỉ đoán theo tên)
+TT-159	Nhà chơi 2 khối mái bạch tuộc			no-image	tên: mái bạch tuộc – không có trong catalog
+TT-160	Nhà 2 khối mái nấm			similar	ảnh kiểu ảnh chụp cũ, 2 tháp mái chóp (xanh+vàng), cầu xoắn + cầu sóng + thang; gần nhất TT 222/TT 202 nhưng khác mẫu; mái chóp, không phải mái nấm; tên "mái nấm" nhưng ảnh mái chóp; img dcnt_img_4.png
+TT-161	Nhà 2 khối ống chui 2 mái nấm			similar	2 tháp mái nấm + ống chui + 3 cầu (có xoắn) + khung xích đu 2 ghế; gần TT 197/TT 207 nhưng khác mẫu; ảnh trùng với TT-214; ảnh có thêm khung xích đu; img dcnt_img_58.jpg
+TT-162	Nhà 1 khối mái vuông			similar	1 tháp mái nấm, cầu kép vàng, cầu thang, thang cong; gần TT 201 nhưng khác chi tiết; ảnh trùng với TT-210; img dcnt_img_54.jpg
+TT-163	Nhà chơi cầu kép mái lá			no-image	tên: cầu kép mái lá – có thể TT 214/TT 215 (chỉ đoán theo tên)
+TT-164	Cầu trượt liên hoàn 2 khối ống chui			no-image	tên: 2 khối ống chui – có thể TT 204 "Nhà chơi 2 khối cầu trượt ống" (chỉ đoán theo tên)
+TT-165	Nhà chơi 2 khối vách con công			no-image	tên: vách con công – không có mẫu catalog tương ứng theo tên
+TT-166	Nhà 3 khối cầu trượt ống	TT 244	Nhà chơi 2 khối 3 cầu trượt	likely	1 tháp mái + sàn phụ, 3 cầu trượt (cam, vàng kép, xanh lá phía sau) + cầu thang; mái khác kiểu (catalog mái chóp có cọ); ảnh trùng với TT-253; ảnh không khớp tên (1 tháp, không có cầu ống, không phải 3 khối); img dcnt_img_10.jpg
+TT-167	Nhà chơi 2 khối lâu đài	TT 235	Bộ cầu trượt xích đu chữ A số 1	likely	tháp nhỏ không mái, bảng số, cầu trượt, 3 xích đu khung chữ A; khác màu/topper (cọ thay hoa mặt trời); ảnh trùng với TT-242; ảnh không khớp tên (không có lâu đài, là cầu trượt + 3 xích đu); img dcnt_img_11.jpg
+TT-168	Cầu trượt liên hoàn con công	TT 238	Bộ nhà chơi cầu trượt xích đu số 1	likely	tháp mái vàng, bảng số, 2 cầu trượt 2 phía, 3 xích đu khung chữ A; khác màu; ảnh trùng với TT-243; ảnh không khớp tên (không có con công); img dcnt_img_12.jpg
+TT-169	Nhà chơi 4 khối mái nhọn	TT 239	Bộ nhà chơi cầu trượt xích đu số 2	likely	tháp có mái giữa 2 khung chữ A, cầu kép, xích đu 1 bên + ghế băng 1 bên; mái khác kiểu; ảnh trùng với TT-245; ảnh không khớp tên (1 tháp + xích đu, không phải 4 khối mái nhọn); img dcnt_img_13.jpg
+TT-170	Bộ liên hoàn 5 khối 4 cầu trượt	TT 204	Nhà chơi 2 khối cầu trượt ống	likely	1 tháp mái + trụ topper, cầu ống + cầu thẳng + cầu thang (+ thú leo ốc sên); cũng gần TT 219; ảnh trùng với TT-258; ảnh không khớp tên (1 tháp, 2 cầu, không phải 5 khối 4 cầu); img dcnt_img_14.jpg
+TT-171	Bộ liên hoàn 6 khối mái lâu đài			similar	tháp nhỏ topper hoa+bướm, ốc sên leo, cầu vàng, 2 xích đu; gần TT 237/TT 235 nhưng khác mẫu; ảnh trùng với TT-248; ảnh không khớp tên (tháp nhỏ + xích đu, không phải 6 khối lâu đài); img dcnt_img_15.jpg
+TT-172	Bộ liên hoàn cầu trượt ống chui mái lá	TT 201	Nhà chơi 1 cầu trượt mái vuông	likely	1 tháp mái, vách cửa sổ, 1 cầu trượt, cầu thang; bố cục đảo chiều, khác màu; ảnh trùng với TT-251; ảnh không khớp tên (không có ống chui); img dcnt_img_16.jpg
+TT-173	Nhà chơi cầu xoắn mái lá	TT 209	Nhà chơi 3 cầu trượt số 2	likely	1 tháp mái, vách vòm, cầu xoắn xanh + cầu thẳng, cầu thang; mái khác màu; ảnh trùng với TT-249; img dcnt_img_17.jpg
+TT-174	Nhà chơi cầu trượt 2 xích đu	TT 240	Bộ nhà chơi cầu trượt xích đu số 3	likely	tháp mái + cây cọ, cầu thẳng + cầu ống, 2 xích đu khung chữ A; mái bọ rùa thay mái vuông; ảnh trùng với TT-250; img dcnt_img_18.jpg
+TT-175	Nhà chơi cầu xoắn, ống mái lá			similar	1 tháp mái + sàn phụ vách vàng, 1 cầu, thang xoắn, cầu thang; gần TT 205 (catalog 2 cầu); ảnh trùng với TT-252; ảnh không khớp tên (không có cầu xoắn, ống); img dcnt_img_19.jpg
+TT-176	Bộ liên hoàn xích đu cầu trượt xoắn	TT 224	Nhà chơi liên hoàn 1 mái vuông	likely	2 khối nối ống chui, 1 tháp mái, cầu + vách leo + cầu thang; bố cục đảo gương, thêm cầu xanh lá; ảnh trùng với TT-254; ảnh không khớp tên (không có xích đu, cầu xoắn); img dcnt_img_20.jpg
+TT-177	Bộ liên hoàn mái lá con công	TT 246	Nhà chơi 2 khối cầu trượt kép số 2	likely	khối vòm + ống chui + tháp mái, 2 cầu trượt 2 đầu, cầu thang giữa; khác màu; ảnh trùng với TT-256; ảnh không khớp tên (không có con công); img dcnt_img_21.jpg
+TT-178	HỆ THỐNG VUI CHƠI SỐ 63	TT 200	Bộ thể chất đa năng số 6	likely	2 vòm xanh, mái chóp, thang xà đơn bên trái, trụ cọ/hoa, cầu bên phải; khác màu; img dcnt_img_38.jpg
+TT-179	HỆ THỐNG VUI CHƠI SỐ 64			no-image	
+TT-180	HỆ THỐNG VUI CHƠI SỐ 65			similar	mái chóp vương miện + vòm xanh + ống cầu vồng + cầu ống + cầu xoắn; gần TT 226/TT 217 nhưng khác mẫu; ảnh trùng với TT-211; img dcnt_img_24.jpg
+TT-181	HỆ THỐNG VUI CHƠI SỐ 66			no-image	
+TT-182	HỆ THỐNG VUI CHƠI SỐ 67	TT 199	Bộ thể chất đa năng số 5	likely	tháp mái + cầu xoắn đỏ + cầu thẳng + xà đơn ngang có trụ hoa; mái lâu đài thay mái vuông; img dcnt_img_33.jpg
+TT-183	HỆ THỐNG VUI CHƠI SỐ 68			similar	2 tháp (mái lá xanh + mái bọ rùa), hoa, cầu kép vàng, cầu đỏ, cầu xoắn; không có mẫu tương ứng (gần TT 225/TT 228); ảnh trùng với TT-199; img dcnt_img_43.jpg
+TT-184	HỆ THỐNG VUI CHƠI SỐ 69			no-image	
+TT-185	HỆ THỐNG VUI CHƠI SỐ 70	TT 225	Nhà chơi liên hoàn 2 mái vuông	likely	2 tháp mái + cọ, cầu ống giữa, cầu trượt 2 đầu, cầu thang; khác màu; ảnh trùng với TT-257; img dcnt_img_29.jpg
+TT-186	HỆ THỐNG VUI CHƠI SỐ 71			no-image	
+TT-187	HỆ THỐNG VUI CHƠI SỐ 72			no-image	
+TT-188	HỆ THỐNG VUI CHƠI SỐ 73			no-image	
+TT-189	HỆ THỐNG VUI CHƠI SỐ 74			no-image	
+TT-190	HỆ THỐNG VUI CHƠI SỐ 75			no-image	
+TT-191	HỆ THỐNG VUI CHƠI SỐ 76			no-image	
+TT-192	HỆ THỐNG VUI CHƠI SỐ 77			no-image	
+TT-193	HỆ THỐNG VUI CHƠI SỐ 78			no-image	
+TT-194	HỆ THỐNG VUI CHƠI SỐ 79			no-image	
+TT-195	HỆ THỐNG VUI CHƠI SỐ 80	TT 236	Bộ cầu trượt xích đu chữ A số 2	likely	tháp không mái, vòm xanh, cầu kép, 3 xích đu khung chữ A; gần như cùng mẫu, khác màu; ảnh trùng với TT-246; img dcnt_img_39.jpg
+TT-196	HỆ THỐNG VUI CHƠI SỐ 81			no-image	
+TT-197	HỆ THỐNG VUI CHƠI SỐ 82			no-image	
+TT-198	HỆ THỐNG VUI CHƠI SỐ 83			no-image	
+TT-199	HỆ THỐNG VUI CHƠI SỐ 84			similar	2 tháp (mái lá xanh + mái bọ rùa), hoa, cầu kép vàng, cầu đỏ, cầu xoắn; không có mẫu tương ứng (gần TT 225/TT 228); ảnh trùng với TT-183; img dcnt_img_43.jpg
+TT-200	HỆ THỐNG VUI CHƠI SỐ 85			no-image	
+TT-201	HỆ THỐNG VUI CHƠI SỐ 86			no-image	
+TT-202	HỆ THỐNG VUI CHƠI SỐ 87			no-image	
+TT-203	HỆ THỐNG VUI CHƠI SỐ 88			no-image	
+TT-204	HỆ THỐNG VUI CHƠI SỐ 89			no-image	
+TT-205	HỆ THỐNG VUI CHƠI SỐ 90			no-image	
+TT-206	HỆ THỐNG VUI CHƠI SỐ 91			no-image	
+TT-207	HỆ THỐNG VUI CHƠI SỐ 92			no-image	
+TT-208	HỆ THỐNG VUI CHƠI SỐ 93			no-image	
+TT-209	HỆ THỐNG VUI CHƠI SỐ 94			no-image	
+TT-210	HỆ THỐNG VUI CHƠI SỐ 95			similar	1 tháp mái nấm, cầu kép vàng, cầu thang, thang cong; gần TT 201 nhưng khác chi tiết; ảnh trùng với TT-162; img dcnt_img_54.jpg
+TT-211	HỆ THỐNG VUI CHƠI SỐ 96			similar	mái chóp vương miện + vòm xanh + ống cầu vồng + cầu ống + cầu xoắn; gần TT 226/TT 217 nhưng khác mẫu; ảnh trùng với TT-180; img dcnt_img_24.jpg
+TT-212	HỆ THỐNG VUI CHƠI SỐ 97			no-image	
+TT-213	HỆ THỐNG VUI CHƠI SỐ 98			similar	vách cua, ốc sên, mái xanh, nhiều cầu (kép, vách leo, xoắn); không có mẫu tương ứng; img dcnt_img_27.jpg
+TT-214	HỆ THỐNG VUI CHƠI SỐ 99			similar	2 tháp mái nấm + ống chui + 3 cầu (có xoắn) + khung xích đu 2 ghế; gần TT 197/TT 207 nhưng khác mẫu; ảnh trùng với TT-161; img dcnt_img_58.jpg
+TT-215	HỆ THỐNG VUI CHƠI SỐ 100			no-image	
+TT-216	HỆ THỐNG VUI CHƠI SỐ 101			no-image	
+TT-217	HỆ THỐNG VUI CHƠI SỐ 102			no-image	
+TT-218	HỆ THỐNG VUI CHƠI SỐ 103			no-image	
+TT-219	HỆ THỐNG VUI CHƠI SỐ 104			no-image	
+TT-220	HỆ THỐNG VUI CHƠI SỐ 105			no-image	
+TT-221	HỆ THỐNG VUI CHƠI SỐ 106			no-image	
+TT-222	HỆ THỐNG VUI CHƠI SỐ 107			no-image	
+TT-223	HỆ THỐNG VUI CHƠI SỐ 108	TT 231	Nhà chơi xích đu cầu trượt	likely	mái chóp xanh lam + cầu xoắn đỏ + cầu thẳng + khung xích đu bên phải; khác chi tiết topper; img dcnt_img_67.jpg
+TT-224	HỆ THỐNG VUI CHƠI SỐ 109			no-image	
+TT-225	HỆ THỐNG VUI CHƠI SỐ 110			similar	3 tháp mái (đỏ/vàng/xanh lá) nhìn từ trên + xích đu + cầu ống/xoắn; gần TT 230 nhưng khác mẫu; img dcnt_img_23.jpg
+TT-226	HỆ THỐNG VUI CHƠI SỐ 111			no-image	
+TT-227	HỆ THỐNG VUI CHƠI SỐ 112			no-image	
+TT-228	HỆ THỐNG VUI CHƠI SỐ 113			similar	tháp mái nấm, ống chui, cầu xanh lá, cầu xoắn đỏ, vách leo; gần TT 216 nhưng có ống chui; img dcnt_img_72.jpg
+TT-229	HỆ THỐNG VUI CHƠI SỐ 114			no-image	
+TT-230	HỆ THỐNG VUI CHƠI SỐ 115			similar	2 tháp (mái nấm xanh lá + mái nhà xanh), xoắn đỏ, cầu ống, cầu kép, ốc sên; không có mẫu tương ứng; img dcnt_img_30.jpg
+TT-231	HỆ THỐNG VUI CHƠI SỐ 116			no-image	
+TT-232	HỆ THỐNG VUI CHƠI SỐ 117			no-image	
+TT-233	HỆ THỐNG VUI CHƠI SỐ 118			no-image	
+TT-234	HỆ THỐNG VUI CHƠI SỐ 119			similar	3 tháp mái (lá xanh, xanh lá, hoa cam) dài; gần TT 228/TT 227 nhưng khác mẫu; img dcnt_img_78.jpg
+TT-235	HỆ THỐNG VUI CHƠI SỐ 120			no-image	
+TT-236	HỆ THỐNG VUI CHƠI SỐ 121			similar	không mái, trụ hoa, cầu đỏ, cầu thang, bảng số, xà đơn; gần TT 198 nhưng khác mẫu; img dcnt_img_80.jpg
+TT-237	HỆ THỐNG VUI CHƠI SỐ 122			similar	topper bạch tuộc, 3 cầu (thẳng, kép, xoắn); cấu trúc gần TT 223 nhưng mái/topper khác hẳn; img dcnt_img_26.jpg
+TT-238	HỆ THỐNG VUI CHƠI SỐ 123			no-image	
+TT-239	HỆ THỐNG VUI CHƠI SỐ 124			similar	mái ô xanh + bạch tuộc, ống chui, cầu kép, xoắn; không có mẫu tương ứng; img dcnt_img_25.jpg
+TT-240	HỆ THỐNG VUI CHƠI SỐ 40	TT 247	Bộ xích đu cầu trượt đơn	exact	cùng cấu trúc: 2 xích đu trái, sàn có cọ + lưới leo + cầu xanh, ghế băng phải; khác màu; img dcnt_img_9.jpg
+TT-241	HỆ THỐNG VUI CHƠI SỐ 41	TT 260	Thang leo liên hoàn xích đu cầu trượt	exact	cùng cấu trúc: cầu trượt, thang, xích đu ngựa, lưới leo chữ A, vòng treo, vách leo; khác màu; img dcnt_img_6.jpg
+TT-242	HỆ THỐNG VUI CHƠI SỐ 42	TT 235	Bộ cầu trượt xích đu chữ A số 1	likely	tháp nhỏ không mái, bảng số, cầu trượt, 3 xích đu khung chữ A; khác màu/topper (cọ thay hoa mặt trời); ảnh trùng với TT-167; img dcnt_img_11.jpg
+TT-243	HỆ THỐNG VUI CHƠI SỐ 43	TT 238	Bộ nhà chơi cầu trượt xích đu số 1	likely	tháp mái vàng, bảng số, 2 cầu trượt 2 phía, 3 xích đu khung chữ A; khác màu; ảnh trùng với TT-168; img dcnt_img_12.jpg
+TT-244	HỆ THỐNG VUI CHƠI SỐ 44	TT 259	Thang leo cầu trượt 4 xích đu	exact	cùng cấu trúc: cầu trượt + thang, ghế em bé, xích đu, xích đu ngựa, ghế băng; khác màu; img dcnt_img_8.jpg
+TT-245	HỆ THỐNG VUI CHƠI SỐ 45	TT 239	Bộ nhà chơi cầu trượt xích đu số 2	likely	tháp có mái giữa 2 khung chữ A, cầu kép, xích đu 1 bên + ghế băng 1 bên; mái khác kiểu; ảnh trùng với TT-169; img dcnt_img_13.jpg
+TT-246	HỆ THỐNG VUI CHƠI SỐ 46	TT 236	Bộ cầu trượt xích đu chữ A số 2	likely	tháp không mái, vòm xanh, cầu kép, 3 xích đu khung chữ A; gần như cùng mẫu, khác màu; ảnh trùng với TT-195; img dcnt_img_39.jpg
+TT-247	HỆ THỐNG VUI CHƠI SỐ 48	TT 228	Nhà chơi liên hoàn cầu trượt 3 khối	likely	3 khối dài: 2 tháp mái + cọ, cầu treo, cầu xoắn 1 đầu, ống chui/cầu ống đầu kia, cầu kép giữa; đảo gương; img dcnt_img_5.jpg
+TT-248	HỆ THỐNG VUI CHƠI SỐ 49			similar	tháp nhỏ topper hoa+bướm, ốc sên leo, cầu vàng, 2 xích đu; gần TT 237/TT 235 nhưng khác mẫu; ảnh trùng với TT-171; img dcnt_img_15.jpg
+TT-249	HỆ THỐNG VUI CHƠI SỐ 54	TT 209	Nhà chơi 3 cầu trượt số 2	likely	1 tháp mái, vách vòm, cầu xoắn xanh + cầu thẳng, cầu thang; mái khác màu; ảnh trùng với TT-173; img dcnt_img_17.jpg
+TT-250	HỆ THỐNG VUI CHƠI SỐ 57	TT 240	Bộ nhà chơi cầu trượt xích đu số 3	likely	tháp mái + cây cọ, cầu thẳng + cầu ống, 2 xích đu khung chữ A; mái bọ rùa thay mái vuông; ảnh trùng với TT-174; img dcnt_img_18.jpg
+TT-251	HỆ THỐNG VUI CHƠI SỐ 58	TT 201	Nhà chơi 1 cầu trượt mái vuông	likely	1 tháp mái, vách cửa sổ, 1 cầu trượt, cầu thang; bố cục đảo chiều, khác màu; ảnh trùng với TT-172; img dcnt_img_16.jpg
+TT-252	HỆ THỐNG VUI CHƠI SỐ 62			similar	1 tháp mái + sàn phụ vách vàng, 1 cầu, thang xoắn, cầu thang; gần TT 205 (catalog 2 cầu); ảnh trùng với TT-175; img dcnt_img_19.jpg
+TT-253	HỆ THỐNG VUI CHƠI SỐ 1	TT 244	Nhà chơi 2 khối 3 cầu trượt	likely	1 tháp mái + sàn phụ, 3 cầu trượt (cam, vàng kép, xanh lá phía sau) + cầu thang; mái khác kiểu (catalog mái chóp có cọ); ảnh trùng với TT-166; img dcnt_img_10.jpg
+TT-254	HỆ THỐNG VUI CHƠI SỐ 4	TT 224	Nhà chơi liên hoàn 1 mái vuông	likely	2 khối nối ống chui, 1 tháp mái, cầu + vách leo + cầu thang; bố cục đảo gương, thêm cầu xanh lá; ảnh trùng với TT-176; img dcnt_img_20.jpg
+TT-255	HỆ THỐNG VUI CHƠI SỐ 8	TT 245	Nhà chơi 2 khối cầu trượt kép số 1	likely	tháp mái + cầu treo + khối thứ 2, 2 cầu trượt 2 đầu, cầu thang; vị trí mái đảo; img dcnt_img_22.jpg
+TT-256	HỆ THỐNG VUI CHƠI SỐ 9	TT 246	Nhà chơi 2 khối cầu trượt kép số 2	likely	khối vòm + ống chui + tháp mái, 2 cầu trượt 2 đầu, cầu thang giữa; khác màu; ảnh trùng với TT-177; img dcnt_img_21.jpg
+TT-257	HỆ THỐNG VUI CHƠI SỐ 11	TT 225	Nhà chơi liên hoàn 2 mái vuông	likely	2 tháp mái + cọ, cầu ống giữa, cầu trượt 2 đầu, cầu thang; khác màu; ảnh trùng với TT-185; img dcnt_img_29.jpg
+TT-258	HỆ THỐNG VUI CHƠI Sè 14	TT 204	Nhà chơi 2 khối cầu trượt ống	likely	1 tháp mái + trụ topper, cầu ống + cầu thẳng + cầu thang (+ thú leo ốc sên); cũng gần TT 219; ảnh trùng với TT-170; img dcnt_img_14.jpg
+TT-259	HỆ THỐNG VUI CHƠI Sè 16	TT 219	Nhà chơi cầu trượt ống	likely	1 tháp mái, cầu thang giữa, cầu ống một bên + cầu thẳng bên kia; thêm trụ topper hoa; img dcnt_img_7.jpg
+
+# catalog_not_on_web
+TT 194	Bộ nhà chơi mái vòm, mái vuông
+TT 195	Bộ thể chất đa năng số 1
+TT 196	Bộ thể chất đa năng số 2
+TT 197	Bộ thể chất đa năng số 3
+TT 198	Bộ thể chất đa năng số 4
+TT 202	Nhà chơi 1 cầu trượt xoắn
+TT 203	Nhà chơi 2 cầu trượt
+TT 205	Nhà chơi 2 khối 1 mái vuông
+TT 206	Nhà chơi 2 khối cầu trượt xoắn
+TT 207	Nhà chơi 2 khối, xích đu
+TT 208	Nhà chơi 3 cầu trượt số 1
+TT 210	Nhà chơi 3 khối cầu trượt kép
+TT 211	Nhà chơi cầu dao động
+TT 212	Nhà chơi cầu dao động đu treo
+TT 213	Nhà chơi cầu dao động xích đu
+TT 214	Nhà chơi cầu trượt kép mái chóp
+TT 215	Nhà chơi cầu trượt kép, ống
+TT 216	Nhà chơi cầu trượt kép, xoắn
+TT 217	Nhà chơi cầu trượt mái chóp
+TT 218	Nhà chơi cầu trượt mái vòm
+TT 220	Nhà chơi cầu trượt tàu hỏa
+TT 221	Nhà chơi cầu trượt xích đu
+TT 222	Nhà chơi cầu trượt xoắn
+TT 223	Nhà chơi cầu trượt
+TT 226	Nhà chơi liên hoàn 3 khối cầu trượt xoắn
+TT 227	Nhà chơi liên hoàn 4 khối
+TT 229	Nhà chơi liên hoàn cầu trượt đa năng
+TT 230	Nhà chơi liên hoàn xích đu
+TT 232	Nhà chơi xích đu mái chóp
+TT 233	Nhà chơi xích đu mái vuông
+TT 234	Nhà chơi xích đu, xà đu
+TT 237	Bộ cầu trượt xích đu chữ A số 3
+TT 241	Bộ nhà chơi cầu trượt xích đu số 4
+TT 242	Nhà chơi 1 cầu trượt
+TT 243	Nhà chơi 1 mái vuông 2 cầu trượt
+TT 248	Đu quay 4 chỗ ghế gấu
+TT 249	Đu quay 4 con giống
+TT 250	Đu quay 4 máy bay
+TT 251	Đu quay 8 máy bay có mái che
+TT 252	Đu quay đạp chân trên ray 6 chỗ
+TT 253	Đu quay đạp chân trên ray 12 chỗ

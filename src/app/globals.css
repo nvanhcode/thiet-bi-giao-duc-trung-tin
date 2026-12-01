@@ -61,6 +61,17 @@ body {
   color: var(--primary, #c8102e) !important;
 }
 
+.hover\:bg-\[\#c8102e\]:hover {
+  background-color: var(--primary, #c8102e) !important;
+}
+
+/* The !important .text-[#c8102e] rule above beats Tailwind's hover:text-white,
+   which made text disappear on red-filled hover buttons. Re-assert it. */
+.hover\:text-white:hover,
+.group:hover .group-hover\:text-white {
+  color: #fff !important;
+}
+
 /* Custom scrollbar */
 ::-webkit-scrollbar {
   width: 8px;

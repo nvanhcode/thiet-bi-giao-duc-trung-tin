@@ -306,7 +306,7 @@ export default function FloatingWidgets({ siteInfo = defaultSiteInfo }: Floating
                     className="w-full bg-[#c8102e] hover:bg-[#a00c24] text-white font-bold text-xs py-2 px-3 rounded-lg transition-all flex items-center justify-center gap-1.5 cursor-pointer"
                   >
                     <PhoneCall className="w-3.5 h-3.5 text-yellow-300 animate-bounce" />
-                    <span>Gọi Hotline: {siteInfo.hotline || "0978 618 790"}</span>
+                    <span>Gọi Hotline: {siteInfo.hotline || "0962 402 681"}</span>
                   </a>
                 </div>
 

@@ -1,6 +1,7 @@
 import React from "react";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
+import productRedirects from "@/data/product-redirects.json";
 import { getSiteInfo } from "@/lib/getSiteInfo";
 import { getCategories } from "@/lib/getCategories";
 import { getProducts } from "@/lib/getProducts";
@@ -29,6 +30,11 @@ export default async function ProductDetailPage({ params }: PageProps) {
   const product = allProducts.find((p) => p.slug === slug);
 
   if (!product) {
+    // Slug cũ (trước khi chuẩn hóa mã theo catalog) -> chuyển hướng vĩnh viễn
+    const target = (productRedirects as Record<string, string>)[slug];
+    if (target) {
+      permanentRedirect(target);
+    }
     notFound();
   }
 

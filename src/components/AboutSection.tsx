@@ -49,7 +49,7 @@ export default function AboutSection({
             <h2 className="text-2xl md:text-3xl font-black text-gray-900 leading-tight">
               {config.title}{" "}
               {config.titleHighlight && (
-                <span className="text-[#c8102e]">{config.titleHighlight}</span>
+                <span>{config.titleHighlight}</span>
               )}
             </h2>
 

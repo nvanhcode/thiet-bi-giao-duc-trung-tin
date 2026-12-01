@@ -1,0 +1,95 @@
+web_code	web_name	catalog_code	catalog_name	confidence	note
+TT-001	Tủ Bếp 01			similar	Bếp 5 khối (tủ lạnh+lò+máy giặt+bồn); gần nhất TT 72/TT 64 nhưng khác bố cục
+TT-002	Tủ Bếp 02			similar	Bếp gỗ dài; gần nhất TT 72 nhưng khác mẫu
+TT-003	Tủ bếp cầu vồng			none	Tủ bếp nóc cầu vồng – không có trong catalog
+TT-004	tủ bếp			similar	Bếp đứng có bảng treo (ảnh lifestyle); gần nhất TT 143 (MDF) khác mẫu
+TT-005	Bộ tủ bếp			similar	Tủ lạnh + bếp xám; gần nhất TT 143 (MDF) khác bố cục
+TT-006	Kệ ngôi nhà 3 khối			none	Kệ ngôi nhà mái xanh 3 khối – không có
+TT-007	Bộ gấu 5 khối			none	Bộ gấu 5 khối – không có
+TT-008	Bộ tàu hỏa 5 khối			none	Bộ tàu hỏa – không có
+TT-009	Kệ đồ chơi 4 khối xe buýt			none	Kệ xe buýt – không có
+TT-010	Giá đồ chơi 5 khối ngôi nhà			none	Kệ 5 khối ngôi nhà/đồng hồ – không có
+TT-011	Gía gỗ học tập 4 khối			similar	Dãy 4 khối đầu vòm + ngăn kéo; gần nhất TT 27 (đầu nhọn) khác mẫu. Ảnh gần giống hệt TT-012
+TT-012	Gía đồ chơi 4 khối hình có vòm			similar	"Gần như cùng render với TT-011 (chỉ khác ngăn giữa); tên ""có vòm"" nhưng ảnh không rõ vòm; gần TT 27"
+TT-013	Giá để đồ chơi cao cấp	TT 61	Tủ đồ chơi mái nhà ba tư	exact	Vòm-tam giác-vòm + 3 ngăn kéo; D200xC105 vs D220xC100
+TT-014	Kệ sách 8 ngăn			none	Kệ 2 tháp tai gấu hồng – không có
+TT-015	Quầy bán hàng số 01			similar	Quầy cong có mái sọc; gần TT 57/TT 68 nhưng khác mẫu
+TT-016	Quầy bán hàng số 02			similar	Quầy cong mái sọc; khác mẫu catalog
+TT-017	Quầy bán hàng 03			similar	Quầy cong 5 khối mái sọc; khác mẫu catalog
+TT-018	Kệ bán hàng 01			similar	Kệ bán hàng mái bạt sọc; gần TT 17 (mái gỗ) khác mẫu
+TT-019	Kệ bán hàng 02			similar	Quầy bán hàng mái bạt (ảnh lifestyle); gần TT 17 khác mẫu
+TT-020	Kệ bán hàng 03			similar	Quầy bán hàng mái bạt xanh; gần TT 17 khác mẫu
+TT-021	Kệ bán hàng 5 khối			none	Kệ mini shop 5 khối – không có (khác TT 54)
+TT-022	Bộ kệ 3 khối			none	3 khối hình nhà/bảng đen – không có
+TT-023	Kệ bút chì			none	Kệ bút chì (ảnh phòng có bàn tròn) – không có
+TT-024	Bộ kệ thư viện 01			none	Kệ thư viện ô tròn – không có
+TT-025	Bộ kệ thư viện 02			none	Kệ thư viện vòm màu – không có
+TT-026	Bộ kệ mái nhà			none	Bộ kệ cong mái hồng (ảnh giống phong cách TT-066) – không có
+TT-027	Tủ ý tế bác sỹ 01			similar	Tủ y tế: trái 3 tầng mở, phải cao có chữ thập + 2 cánh; gần TT 142 (MDF, trái bậc thang) / TT 65 – khác mẫu
+TT-028	Tủ ý tế bác sỹ 02	TT 65	Tủ y tế	exact	Chữ thập đỏ, 2 cánh dưới trái, bậc phải; D100xC80 vs D100xC110
+TT-029	Gía sách thư viện			similar	Giá sách nghiêng viền màu + 2 ô dưới; gần TT 124 (MDF)/TT 34 – khác mẫu
+TT-030	Bàn cong			none	Bàn cong (ảnh vòng bàn bày đồ ăn) – không có
+TT-031	Bàn hình bông hoa			none	Bàn bông hoa – không có (catalog chỉ bàn nhựa/chân sắt)
+TT-032	Tủ trang phục múa			none	Tủ trang phục cửa vòm – không có
+TT-033	Tủ âm nhạc			none	Tủ âm nhạc 2 cánh kính vòm – không có
+TT-034	Kệ 7 tầng			similar	Kệ 7 tầng nghiêng 1 khoang; gần TT 02/TT 53 khác mẫu
+TT-035	Ghế băng để trẻ thay giầy dép + để dép			none	Ghế băng đệm thay giày – không có
+TT-036	Gía để giầy dép			similar	Giá giày gỗ 4 tầng nan; gần TT 408 (inox) – khác vật liệu/mẫu
+TT-037	Bàn ghế máy tính cho trẻ			none	Bàn ghế máy tính – không có
+TT-038	Bộ bàn ghế gỗ			similar	Bàn ghế gỗ chân gỗ; TT 77 mặt gỗ chân thép – khác
+TT-039	Bàn tròn khuyết			none	Bàn tròn khuyết (ảnh lớp học) – không có
+TT-040	Ghế gỗ			no-image	Ghế gỗ – catalog A/C không có ghế gỗ
+TT-041	Bàn hình bông hoa			none	Bàn hoa (ảnh lớp, inset bàn khuyết) – trùng tên TT-031; không có
+TT-042	Bộ bàn lục lăng			none	Bàn lục lăng ghép tam giác xanh/vàng – không có
+TT-043	Bàn tam giác			none	Bàn tam giác bo tròn – không có
+TT-044	Bộ bàn lục lăng			none	Bàn lục lăng ghép hình thang màu – trùng tên TT-042; không có
+TT-045	Gía đồ chơi hình trăng sao			none	Giá trăng sao mây + panel chim – không có
+TT-046	kệ mầm non 2 tầng			similar	Kệ 2 tầng không hậu; gần TT 03 (có hậu) – kệ trơn phổ thông
+TT-047	Kệ 3 tầng 9 ô 2 cánh cách điệu			none	Kệ ô so le + 2 cánh dưới – không có (khác TT 52)
+TT-048	Bộ bàn ghế thư viện			none	Bàn ghế thư viện vòng tròn – không có
+TT-053	Ghế ngồi đọc kết hợp giá sách			none	Ghế đọc + giá sách (ảnh lifestyle) – không có
+TT-054	Góc thư viện			none	Góc thư viện hình cây – không có
+TT-055	Bàn đọc thư viện			none	Ảnh là cả phòng thư viện, không thấy rõ sản phẩm bàn đọc
+TT-056	Kệ bán nguyệt đa năng			none	"Ảnh là ghế băng bán nguyệt ngoài trời (xanh/cam), không khớp tên ""kệ"""
+TT-057	Bàn lego			none	Bàn lego – không có
+TT-058	Giá sách	TT 31	Giá sách truyện số 1 gỗ thông	exact	Giá nghiêng đỏ/tím/xanh + ô trái + 3 ô dưới; D100xC80 vs D100xC100
+TT-059	Tủ đôi thực hành cuộc sống			none	Tủ thực hành cuộc sống – không có
+TT-060	Kệ Sách con cá			none	Kệ con cá – không có
+TT-061	Chuỗi kệ đa năng			none	Chuỗi kệ bậc – không có
+TT-062	Phản cút góc	TT 187	Phản ngủ gỗ thông	likely	kiểm tra bổ sung trang 18: cùng tấm phản gỗ thông bọc góc
+TT-063	Phản bệt	TT 187	Phản ngủ gỗ thông	likely	kiểm tra bổ sung trang 18; trùng mã với TT-062
+TT-064	Giường đơn			none	Giường đơn – không có trong catalog A/C
+TT-065	Giường cũi			none	Giường cũi – không có trong catalog A/C
+TT-066	Gía góc 3 khối			none	Giá góc cong vàng ngăn kéo hồng – không có
+TT-067	Bộ kệ mái nhà 01			no-image	Bộ kệ mái nhà 3 khối – không đủ căn cứ
+TT-068	Bộ kệ bút chì			none	Bộ kệ mái đỏ/bút chì – không có
+TT-069	Bộ kệ mái nhà 02			none	Bộ kệ 2 mái nhà – không có
+TT-070	Kệ 2 tầng			similar	Ảnh xưởng, kệ 2 tầng thấp; gần TT 03 – không xác định
+TT-071	Kệ 3 tầng (Không hậu)	TT 56	Kệ trưng bày	likely	3 tầng không hậu, thanh chắn sau; D120xC80 vs D100xC90
+TT-072	Kệ 3 tầng (có hậu)			similar	Kệ có hậu nhiều tầng (render); gần TT 49/TT 08 nhưng số tầng khác
+TT-073	Kệ góc			similar	Kệ góc 1/4 tròn 4 tầng; TT 24 chỉ 3 tầng
+TT-074	Khay bê đồ			none	Khay bê đồ – không có
+TT-075	Bộ bàn ghế kistmart			no-image	Bàn ghế kistmart – không có; đoán theo tên: TT 191 Bộ bàn ghế (học vui kidsmart)
+TT-076	Bộ giá kệ 2 khối			none	2 kệ hình nhà – không có
+TT-077	Kệ đôi mái nhà			none	Kệ đôi mái nhà – không có
+TT-078	Bộ kệ mái nhà			none	Kệ mái nhà thấp – không có
+TT-079	Kệ mái nhà			similar	Kệ hàng rào + mái nhà nhỏ; gần TT 26 (khung mở) – khác mẫu
+TT-080	Kệ 8 ô	TT 29	Giá học tập	exact	2 tháp đầu cong + giữa thấp, so le; D120xC80 vs D90xC80
+TT-081	Kệ 3 tầng 8 ô	TT 12	Giá đồ chơi 3 tầng 8 ô	likely	Bố cục 3/2/3 giống; ảnh web là ảnh stock nước ngoài (ván ép, có nhãn hiệu)
+TT-082	Gía đồ chơi 2 tầng 5 ô	TT 41	Kệ 2 tầng 5 khoang	exact	Trên 2 ô, dưới 3 ô (giữa rộng); D100xC60 vs D100xC80
+TT-083	Gía đồ chơi 2 tầng	TT 40	Kệ 2 tầng 3 khoang	exact	Diềm cong trên, tầng mở, dưới 2 ô; D100xC60 vs D90xC80
+TT-084	Gía đồ chơi 6 ô			none	Ảnh chỉ là tấm gỗ/nan cầm tay – không phải sản phẩm kệ 6 ô
+TT-085	Gía góc 4 tầng	TT 44	Kệ 4 tầng 7 khoang	exact	2 tầng trống + 2 ô + 3 ô; C100 khớp
+TT-086	Kệ 3 tầng 9 ô (01) có hậu	TT 42	Kệ 3 tầng 9 ô	exact	3 khoang, tấm ngăn màu; D120xC80 vs D100xC100
+TT-087	Kệ 3 tầng 9 ô (02)	TT 16	Giá đồ chơi 9 ô	exact	Lưới 3x3 có bánh xe; D120xC80 vs D90xC90
+TT-088	Gía kệ 5 tầng	TT 01	Giá đồ chơi 2 khoang 5 tầng	exact	Trái 5 tầng, phải ô cao + ô dưới; D120xC110 vs D100xC100
+TT-089	Kệ 6 ô 3 ngăn kéo	TT 48	Kệ đồ chơi 3 ngăn kéo 6 ô	exact	6 ô so le + 3 ngăn kéo; D100xC80 khớp
+TT-090	Kệ gỗ mái nhà	TT 54	Kệ siêu thị 2 mái	likely	Mái nhà giữa-trái + tháp phải, nhiều ô; D240xC140 khớp
+TT-092	Kệ con gấu			none	Kệ trưng bày sách viền mây (không thấy con gấu rõ); khác TT 138 (MDF)
+TT-093	Bộ kệ mái nhà			no-image	Bộ kệ mái nhà 4 khối – không đủ căn cứ
+TT-094	Kệ sách xoay			none	Kệ sách xoay – không có
+TT-095	Kệ sách hình cây			none	Kệ sách hình cây – không có (TT 150 khác)
+TT-096	Giá sách thư viện			none	Giá sách cao nhiều ô – không có
+TT-097	GIÁ VẼ 1 MẶT			none	Giá vẽ – không có trong catalog A/C
+TT-098	Giá vẽ 2 mặt 01			none	Giá vẽ 2 mặt – không có trong catalog A/C
+TT-099	Giá vẽ 2 mặt 02	TT 183	Giá vẽ đa năng gỗ thông	likely	kiểm tra bổ sung trang 18: khung gỗ thông, bảng trắng, kệ dưới

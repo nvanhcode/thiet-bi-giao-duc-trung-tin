@@ -314,7 +314,7 @@ export default function Header({ siteInfo = defaultSiteInfo, categories = [] }: 
                 href={`tel:${(siteInfo.hotline || "").replace(/\s+/g, "")}`}
                 className="text-xs lg:text-sm font-bold text-[#c8102e] hover:underline"
               >
-                {siteInfo.hotline || "0978 618 790"}
+                {siteInfo.hotline || "0962 402 681"}
               </a>
             </div>
           </div>
@@ -399,7 +399,7 @@ export default function Header({ siteInfo = defaultSiteInfo, categories = [] }: 
           >
             <button
               onClick={() => setIsCategoryOpen(!isCategoryOpen)}
-              className="w-full bg-[#a00c24] hover:bg-[#880a1e] text-white py-3.5 px-4 font-bold text-xs lg:text-sm uppercase flex items-center justify-between transition-colors cursor-pointer"
+              className="w-full border-r border-white/20 hover:bg-white/10 text-white py-3.5 px-4 font-bold text-xs lg:text-sm uppercase flex items-center justify-between transition-colors cursor-pointer"
             >
               <div className="flex items-center gap-2">
                 <Menu className="w-5 h-5" />
@@ -488,8 +488,8 @@ export default function Header({ siteInfo = defaultSiteInfo, categories = [] }: 
                   key={item.href}
                   href={item.href}
                   className={`py-3.5 px-4 transition-colors whitespace-nowrap ${active
-                      ? "bg-[#a00c24] text-white shadow-inner"
-                      : "hover:bg-[#a00c24]"
+                      ? "text-white shadow-[inset_0_-3px_0_0_#fff]"
+                      : "hover:bg-white/10"
                     } ${item.isHighlight
                       ? "text-yellow-300" + (!active ? " animate-pulse" : "")
                       : ""
@@ -539,7 +539,7 @@ export default function Header({ siteInfo = defaultSiteInfo, categories = [] }: 
                   className="font-extrabold text-[#c8102e] text-xs hover:underline flex items-center gap-1"
                 >
                   <PhoneCall className="w-3 h-3 animate-pulse" />
-                  <span>{siteInfo.hotline || "0978 618 790"}</span>
+                  <span>{siteInfo.hotline || "0962 402 681"}</span>
                 </a>
               </div>
               <Link
