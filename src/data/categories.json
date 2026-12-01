@@ -90,7 +90,7 @@
     "slug": "ban-ghe",
     "description": "Bàn ghế – theo catalog thiết bị mầm non.",
     "parentId": "cat-noi-that-phong-hoc",
-    "image": "/products/trung-tin/tt-073.jpg",
+    "image": "/products/daily/tamphuc-1695.jpg",
     "displayOrder": 2
   },
   {
@@ -99,7 +99,7 @@
     "slug": "go-mdf",
     "description": "Gỗ MDF – theo catalog thiết bị mầm non.",
     "parentId": "cat-noi-that-phong-hoc",
-    "image": "/products/trung-tin/tt-097.jpg",
+    "image": "/products/daily/tamphuc-1568.jpg",
     "displayOrder": 3
   },
   {
@@ -108,7 +108,7 @@
     "slug": "gia-do-choi-nhua",
     "description": "Giá đồ chơi nhựa – theo catalog thiết bị mầm non.",
     "parentId": "cat-noi-that-phong-hoc",
-    "image": "/products/trung-tin/tt-157.jpg",
+    "image": "/products/daily/tamphuc-2022.jpg",
     "displayOrder": 4
   },
   {
