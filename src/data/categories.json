@@ -117,7 +117,7 @@
     "slug": "tu-tu-trang-chan-chieu",
     "description": "Tủ tư trang, chăn chiếu – theo catalog thiết bị mầm non.",
     "parentId": "cat-noi-that-phong-hoc",
-    "image": "/products/trung-tin/tt-169.jpg",
+    "image": "/products/trung-tin-net/tt-169.jpg",
     "displayOrder": 5
   },
   {
@@ -126,7 +126,7 @@
     "slug": "khu-vui-choi-lien-hoan-cau-truot",
     "description": "Khu vui chơi liên hoàn cầu trượt – theo catalog thiết bị mầm non.",
     "parentId": "cat-do-choi-ngoai-troi",
-    "image": "/products/trung-tin/tt-194.jpg",
+    "image": "/products/trung-tin-net/tt-194.jpg",
     "displayOrder": 1
   },
   {
@@ -135,7 +135,7 @@
     "slug": "xich-du-du-quay-mam-quay",
     "description": "Xích đu, đu quay, mâm quay – theo catalog thiết bị mầm non.",
     "parentId": "cat-do-choi-ngoai-troi",
-    "image": "/products/trung-tin/tt-242.jpg",
+    "image": "/products/trung-tin-net/tt-242.jpg",
     "displayOrder": 2
   },
   {
@@ -144,7 +144,7 @@
     "slug": "xich-du-bap-benh",
     "description": "Xích đu, bập bênh – theo catalog thiết bị mầm non.",
     "parentId": "cat-do-choi-ngoai-troi",
-    "image": "/products/trung-tin/tt-266.jpg",
+    "image": "/products/trung-tin-net/tt-266.jpg",
     "displayOrder": 3
   },
   {
@@ -162,7 +162,7 @@
     "slug": "bap-benh-be-bong-ham-chui-nhua",
     "description": "Bập bênh, bể bóng, hầm chui nhựa – theo catalog thiết bị mầm non.",
     "parentId": "cat-do-choi-ngoai-troi",
-    "image": "/products/trung-tin/tt-303.jpg",
+    "image": "/products/trung-tin-net/tt-303.jpg",
     "displayOrder": 5
   },
   {
@@ -171,7 +171,7 @@
     "slug": "bo-the-chat",
     "description": "Bộ thể chất – theo catalog thiết bị mầm non.",
     "parentId": "cat-do-choi-ngoai-troi",
-    "image": "/products/trung-tin/tt-315.jpg",
+    "image": "/products/trung-tin-net/tt-315.jpg",
     "displayOrder": 6
   },
   {

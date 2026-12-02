@@ -192,7 +192,11 @@ def catalog_product(x, images=None, base=None):
     slug = f"{slugify(name)}-{slugify(code)}"
     group = x["subsection"] or sentence_case(x["section"])
     dims = x["dims"].strip()
-    images = images or [f"/products/trung-tin/tt-{x['n']:03d}.jpg"]
+    if not images:
+        crop = f"/products/trung-tin/tt-{x['n']:03d}.jpg"
+        # Ảnh cắt từ catalog đã làm nét bằng AI (Real-ESRGAN x4) -> ảnh chính, ảnh cắt gốc làm ảnh phụ
+        sharp = f"/products/trung-tin-net/tt-{x['n']:03d}.jpg"
+        images = [sharp, crop] if os.path.exists(f"{ROOT}/public{sharp}") else [crop]
     specs = [{"key": "Mã sản phẩm", "value": code}]
     if dims:
         specs.append({"key": "Kích thước", "value": dims})
@@ -441,7 +445,7 @@ for v in holder.values():
     src_count[v[0]] += 1
 print(f"Tổng sản phẩm: {len(products)}  (catalog 539: ảnh web nội thất {src_count['web']}, "
       f"ảnh nhà cung cấp {src_count['ncc']}, ảnh thay thế đã duyệt {len(EXCEL_IMAGE)}, "
-      f"ảnh cắt từ catalog {539 - len(holder) - len(EXCEL_IMAGE)}; hàng riêng PAM: {pam_i})")
+      f"ảnh catalog (làm nét AI nếu có) {539 - len(holder) - len(EXCEL_IMAGE)}; hàng riêng PAM: {pam_i})")
 print(f"Bỏ: {len(DROP)}  Redirect: {len(redirects)}")
 print("Không ảnh:", [p["name"] for p in products if not p["thumbnail"]])
 print("Ảnh dùng chung:", {k: v for k, v in img_use.items() if len(v) > 1})
