@@ -1,5 +1,6 @@
 import ExcelJS from "exceljs";
 import { QuoteRequest, statusLabels, customerTypeLabels, cityLabels } from "@/types/quote-request";
+import { productDisplayName } from "@/lib/productName";
 
 export async function exportQuoteToExcel(quote: QuoteRequest) {
   const workbook = new ExcelJS.Workbook();
@@ -129,7 +130,7 @@ export async function exportQuoteToExcel(quote: QuoteRequest) {
       mainSheet.getCell(`B${currentRow}`).value = item.code || `SP-${item.id}`;
       mainSheet.getCell(`B${currentRow}`).alignment = { horizontal: "center" };
 
-      mainSheet.getCell(`C${currentRow}`).value = item.name;
+      mainSheet.getCell(`C${currentRow}`).value = productDisplayName(item);
 
       mainSheet.getCell(`D${currentRow}`).value = item.quantity;
       mainSheet.getCell(`D${currentRow}`).alignment = { horizontal: "center" };
@@ -197,7 +198,7 @@ export async function exportQuoteToExcel(quote: QuoteRequest) {
     pOverviewHeader.font = { name: "Arial", size: 11, bold: true, color: { argb: "C8102E" } };
 
     const prodInfoRows = [
-      ["Tên sản phẩm:", item.name],
+      ["Tên sản phẩm:", productDisplayName(item)],
       ["Mã sản phẩm:", item.code || `SP-${item.id}`],
       ["Số lượng báo giá:", `${item.quantity} bộ/chiếc`],
       ["Giá tham khảo:", typeof item.price === "number" && item.price > 0 ? `${item.price.toLocaleString("vi-VN")} VNĐ` : "Liên hệ"],

@@ -3,6 +3,7 @@
 import React, { createContext, useContext, useState, useEffect } from "react";
 import { Product } from "@/types/product";
 import { QuoteItem } from "@/types/quote-request";
+import { productDisplayName } from "@/lib/productName";
 
 interface QuoteContextType {
   items: QuoteItem[];
@@ -88,7 +89,7 @@ export function QuoteProvider({ children }: { children: React.ReactNode }) {
       }
     });
 
-    showToast(`Đã thêm "${product.name}" vào danh sách báo giá!`);
+    showToast(`Đã thêm "${productDisplayName(product)}" vào danh sách báo giá!`);
   };
 
   const removeFromQuote = (id: string) => {

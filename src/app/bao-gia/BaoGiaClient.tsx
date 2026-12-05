@@ -36,6 +36,7 @@ import {
   XCircle,
   Sparkles,
 } from "lucide-react";
+import { productDisplayName } from "@/lib/productName";
 
 interface BaoGiaClientProps {
   siteInfo: SiteInfo;
@@ -384,7 +385,7 @@ export default function BaoGiaClient({ siteInfo }: BaoGiaClientProps) {
                       <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-xl border border-gray-200 overflow-hidden bg-gray-50 p-1.5 shrink-0">
                         <img
                           src={item.image || DEFAULT_IMAGE}
-                          alt={item.name}
+                          alt={productDisplayName(item)}
                           className="w-full h-full object-contain"
                           onError={handleImageError}
                         />
@@ -396,7 +397,7 @@ export default function BaoGiaClient({ siteInfo }: BaoGiaClientProps) {
                           href={`/san-pham/${item.slug}`}
                           className="text-xs sm:text-sm font-bold text-gray-900 hover:text-[#c8102e] line-clamp-2 transition-colors"
                         >
-                          {item.name}
+                          {productDisplayName(item)}
                         </Link>
                         {item.code && (
                           <p className="text-[11px] text-gray-400 font-mono">
@@ -748,13 +749,13 @@ export default function BaoGiaClient({ siteInfo }: BaoGiaClientProps) {
                                   <div className="w-10 h-10 rounded bg-gray-50 border p-1 shrink-0">
                                     <img
                                       src={it.image || DEFAULT_IMAGE}
-                                      alt={it.name}
+                                      alt={productDisplayName(it)}
                                       className="w-full h-full object-contain"
                                       onError={handleImageError}
                                     />
                                   </div>
                                   <div>
-                                    <p className="font-bold text-gray-900">{it.name}</p>
+                                    <p className="font-bold text-gray-900">{productDisplayName(it)}</p>
                                     {it.code && <p className="text-[10px] text-gray-400">Mã: {it.code}</p>}
                                   </div>
                                 </div>

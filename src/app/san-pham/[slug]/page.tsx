@@ -13,6 +13,7 @@ import ProductDetailClient from "./ProductDetailClient";
 import ProductCard from "@/components/ProductCard";
 import { ChevronRight, Home as HomeIcon } from "lucide-react";
 import { absoluteUrl, breadcrumbJsonLd, jsonLdString, siteBrand, toMetaDescription } from "@/lib/seo";
+import { productDisplayName } from "@/lib/productName";
 
 export const revalidate = 0;
 
@@ -27,7 +28,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!product) return {};
 
   const brand = siteBrand(siteInfo);
-  const title = `${product.name}${product.code ? ` (Mã ${product.code})` : ""} | ${brand}`;
+  const title = `${productDisplayName(product)} | ${brand}`;
   const description = toMetaDescription(product.summary || product.description);
   const image = product.thumbnail || product.images?.[0];
   const canonical = `/san-pham/${product.slug}`;
@@ -41,7 +42,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       url: canonical,
       title,
       description,
-      images: image ? [{ url: image, alt: product.name }] : [],
+      images: image ? [{ url: image, alt: productDisplayName(product) }] : [],
     },
   };
 }
@@ -84,7 +85,7 @@ export default async function ProductDetailPage({ params }: PageProps) {
     "@context": "https://schema.org",
     "@type": "Product",
     "@id": `${absoluteUrl(productUrl)}#product`,
-    name: product.name,
+    name: productDisplayName(product),
     url: absoluteUrl(productUrl),
     ...(product.code ? { sku: product.code, mpn: product.code } : {}),
     ...(productImages.length ? { image: productImages } : {}),
@@ -104,7 +105,7 @@ export default async function ProductDetailPage({ params }: PageProps) {
   const breadcrumbLd = breadcrumbJsonLd([
     { name: "Trang chủ", path: "/" },
     ...(primaryCategory ? [{ name: primaryCategory.name, path: `/danh-muc/${primaryCategory.slug}` }] : []),
-    { name: product.name, path: productUrl },
+    { name: productDisplayName(product), path: productUrl },
   ]);
 
   return (
@@ -133,7 +134,7 @@ export default async function ProductDetailPage({ params }: PageProps) {
             </>
           )}
 
-          <span className="font-bold text-gray-900 truncate">{product.name}</span>
+          <span className="font-bold text-gray-900 truncate">{productDisplayName(product)}</span>
         </div>
       </div>
 

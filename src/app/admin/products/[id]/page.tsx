@@ -20,6 +20,7 @@ import {
   Tag,
   Layers,
 } from "lucide-react";
+import { productDisplayName } from "@/lib/productName";
 
 interface PageProps {
   params: Promise<{ id: string }>;
@@ -207,7 +208,7 @@ export default function EditProductPage({ params }: PageProps) {
             <ArrowLeft className="w-5 h-5" />
           </Link>
           <div>
-            <h2 className="text-xl font-extrabold text-gray-900">Chỉnh Sửa Sản Phẩm: {formData.name}</h2>
+            <h2 className="text-xl font-extrabold text-gray-900">Chỉnh Sửa Sản Phẩm: {productDisplayName(formData)}</h2>
             <p className="text-xs text-gray-500">
               Cập nhật thông tin chi tiết, mã sản phẩm, Rich Text Editor và thuộc tính bộ lọc
             </p>

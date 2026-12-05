@@ -25,6 +25,7 @@ import {
   Building2,
   Loader2,
 } from "lucide-react";
+import { productDisplayName } from "@/lib/productName";
 
 interface HeaderProps {
   siteInfo?: SiteInfo;
@@ -215,10 +216,10 @@ export default function Header({ siteInfo = defaultSiteInfo, categories = [] }: 
                           className="flex items-center gap-3 p-1.5 hover:bg-red-50/60 rounded-md transition-colors group"
                         >
                           <div className="w-9 h-9 rounded bg-gray-50 overflow-hidden shrink-0 border border-gray-100 p-0.5">
-                            <img src={p.thumbnail || (p.images && p.images[0]) || ""} alt={p.name} className="w-full h-full object-contain" />
+                            <img src={p.thumbnail || (p.images && p.images[0]) || ""} alt={productDisplayName(p)} className="w-full h-full object-contain" />
                           </div>
                           <div className="flex-1 truncate">
-                            <h4 className="text-xs font-semibold text-gray-800 group-hover:text-[#c8102e] truncate">{p.name}</h4>
+                            <h4 className="text-xs font-semibold text-gray-800 group-hover:text-[#c8102e] truncate">{productDisplayName(p)}</h4>
                             <span className="text-[10px] font-bold text-[#c8102e]">
                               {typeof p.price === "number" && p.price > 0 ? `${p.price.toLocaleString("vi-VN")}đ` : "Liên hệ"}
                             </span>

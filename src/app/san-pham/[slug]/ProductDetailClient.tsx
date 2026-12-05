@@ -15,6 +15,7 @@ import {
   Wrench,
   PackageCheck,
 } from "lucide-react";
+import { productDisplayName } from "@/lib/productName";
 
 interface ProductDetailClientProps {
   product: Product;
@@ -45,7 +46,7 @@ export default function ProductDetailClient({ product, siteInfo }: ProductDetail
           <div className="aspect-square w-full rounded-xl border border-gray-200 overflow-hidden bg-gray-50 p-4 relative group">
             <img
               src={activeImage}
-              alt={product.name}
+              alt={productDisplayName(product)}
               className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
               onError={handleImageError}
             />
@@ -69,7 +70,7 @@ export default function ProductDetailClient({ product, siteInfo }: ProductDetail
                 >
                   <img
                     src={img}
-                    alt={`${product.name} ${idx}`}
+                    alt={`${productDisplayName(product)} ${idx}`}
                     className="w-full h-full object-contain"
                     onError={handleImageError}
                   />
@@ -83,7 +84,7 @@ export default function ProductDetailClient({ product, siteInfo }: ProductDetail
         <div className="lg:col-span-6 space-y-4 lg:space-y-5 flex flex-col justify-between">
           <div className="space-y-3">
             <h1 className="text-lg sm:text-xl md:text-2xl font-black text-gray-900 leading-tight">
-              {product.name}
+              {productDisplayName(product)}
             </h1>
 
             {/* Code & Brand badges */}

@@ -15,6 +15,7 @@ import {
   Search,
   ExternalLink,
 } from "lucide-react";
+import { productDisplayName } from "@/lib/productName";
 
 export default function AdminProductsPage() {
   const [products, setProducts] = useState<Product[]>([]);
@@ -163,12 +164,12 @@ export default function AdminProductsPage() {
             <div key={prod.id} className="p-4 hover:bg-gray-50 transition-colors grid grid-cols-12 gap-4 items-center text-xs">
               <div className="col-span-1">
                 <div className="w-12 h-12 rounded border bg-gray-100 overflow-hidden">
-                  <img src={prod.thumbnail} alt={prod.name} className="w-full h-full object-cover" />
+                  <img src={prod.thumbnail} alt={productDisplayName(prod)} className="w-full h-full object-cover" />
                 </div>
               </div>
 
               <div className="col-span-4 space-y-1">
-                <div className="font-bold text-gray-900 line-clamp-1">{prod.name}</div>
+                <div className="font-bold text-gray-900 line-clamp-1">{productDisplayName(prod)}</div>
                 <div className="text-[10px] text-gray-400 font-mono flex items-center gap-2">
                   <span>Mã: <strong className="text-red-600">{prod.code || "N/A"}</strong></span>
                   <Link href={`/san-pham/${prod.slug}`} target="_blank" className="text-blue-500 hover:underline flex items-center gap-0.5">

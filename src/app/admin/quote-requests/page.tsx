@@ -35,6 +35,7 @@ import {
   UserX,
   FileText,
 } from "lucide-react";
+import { productDisplayName } from "@/lib/productName";
 
 export default function AdminQuoteRequestsPage() {
   const [requests, setRequests] = useState<QuoteRequest[]>([]);
@@ -175,7 +176,7 @@ export default function AdminQuoteRequestsPage() {
       req.phone.includes(q) ||
       (req.note && req.note.toLowerCase().includes(q)) ||
       (cityLabels[req.city || ""] || "").toLowerCase().includes(q) ||
-      (req.items && req.items.some((i) => i.name.toLowerCase().includes(q)));
+      (req.items && req.items.some((i) => productDisplayName(i).toLowerCase().includes(q)));
 
     return matchesStatus && matchesSearch;
   });
@@ -470,7 +471,7 @@ export default function AdminQuoteRequestsPage() {
 
                         {req.items && req.items.length > 0 && (
                           <div className="text-[11px] text-gray-600 line-clamp-2 italic pt-0.5">
-                            {req.items.map((i) => i.name).join(", ")}
+                            {req.items.map((i) => productDisplayName(i)).join(", ")}
                           </div>
                         )}
                       </td>
@@ -641,13 +642,13 @@ export default function AdminQuoteRequestsPage() {
                         <div className="w-14 h-14 rounded-xl bg-gray-50 border p-1 shrink-0">
                           <img
                             src={item.image || DEFAULT_IMAGE}
-                            alt={item.name}
+                            alt={productDisplayName(item)}
                             className="w-full h-full object-contain"
                             onError={handleImageError}
                           />
                         </div>
                         <div>
-                          <p className="text-xs font-bold text-gray-900">{item.name}</p>
+                          <p className="text-xs font-bold text-gray-900">{productDisplayName(item)}</p>
                           {item.code && <p className="text-[10px] text-gray-400">Mã: {item.code}</p>}
                           <p className="text-[11px] font-semibold text-[#c8102e]">
                             {typeof item.price === "number" && item.price > 0

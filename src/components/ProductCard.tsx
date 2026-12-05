@@ -6,6 +6,7 @@ import { Product } from "@/types/product";
 import { FilePlus } from "lucide-react";
 import { DEFAULT_IMAGE, handleImageError } from "@/lib/imageFallback";
 import { useQuote } from "@/context/QuoteContext";
+import { productDisplayName } from "@/lib/productName";
 
 interface ProductCardProps {
   product: Product;
@@ -22,7 +23,7 @@ export default function ProductCard({ product }: ProductCardProps) {
 
   const productUrl = `/san-pham/${product.slug || product.id}`;
   const imageSrc = product.thumbnail || (product.images && product.images[0]) || DEFAULT_IMAGE;
-  const titleText = product.name;
+  const titleText = productDisplayName(product);
 
   return (
     <div className="bg-white rounded-lg border border-gray-200 overflow-hidden hover:shadow-lg transition-all duration-300 flex flex-col justify-between group relative">
