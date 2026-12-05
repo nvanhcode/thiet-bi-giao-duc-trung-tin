@@ -13,12 +13,16 @@ import { Category } from "@/types/category";
 interface AboutSectionProps {
   aboutSection?: AboutSectionConfig;
   categories?: Category[];
+  /** Trang chủ dùng "h1" để có tiêu đề chính chứa từ khóa. */
+  headingLevel?: "h1" | "h2";
 }
 
 export default function AboutSection({
   aboutSection,
   categories = [],
+  headingLevel = "h2",
 }: AboutSectionProps) {
+  const Heading = headingLevel;
   const config = { ...defaultAboutSection, ...aboutSection };
 
   // Get matching sample categories based on sampleCategoryIds
@@ -46,12 +50,12 @@ export default function AboutSection({
               </div>
             )}
 
-            <h2 className="text-2xl md:text-3xl font-black text-gray-900 leading-tight">
+            <Heading className="text-2xl md:text-3xl font-black text-gray-900 leading-tight">
               {config.title}{" "}
               {config.titleHighlight && (
                 <span>{config.titleHighlight}</span>
               )}
-            </h2>
+            </Heading>
 
             {config.description1 && (
               <p className="text-gray-600 text-sm md:text-base leading-relaxed">

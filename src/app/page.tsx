@@ -11,8 +11,13 @@ import NewsSection from "@/components/NewsSection";
 import QuoteFormBanner from "@/components/QuoteFormBanner";
 import Footer from "@/components/Footer";
 import FloatingWidgets from "@/components/FloatingWidgets";
+import type { Metadata } from "next";
 
 export const revalidate = 0; // Ensure fresh data on request
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 export default async function Home() {
   const [siteInfo, categories, products] = await Promise.all([
@@ -26,7 +31,7 @@ export default async function Home() {
       <Header siteInfo={siteInfo} categories={categories} />
       <main className="flex-1">
         <Hero siteInfo={siteInfo} categories={categories} />
-        <AboutSection aboutSection={siteInfo.aboutSection} categories={categories} />
+        <AboutSection aboutSection={siteInfo.aboutSection} categories={categories} headingLevel="h1" />
         <ProductSection categories={categories} products={products} />
         <ProjectSection />
         <NewsSection />

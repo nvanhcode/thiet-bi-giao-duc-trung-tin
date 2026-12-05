@@ -1,4 +1,5 @@
 import React from "react";
+import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getSiteInfo } from "@/lib/getSiteInfo";
@@ -18,11 +19,37 @@ import {
   Newspaper,
   BookOpen,
 } from "lucide-react";
+import { absoluteUrl, breadcrumbJsonLd, jsonLdString, siteBrand, SITE_URL, toMetaDescription } from "@/lib/seo";
 
 export const revalidate = 0;
 
 interface PageProps {
   params: Promise<{ slug: string }>;
+}
+
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+  const { slug } = await params;
+  const [siteInfo, allArticles] = await Promise.all([getSiteInfo(), getArticles()]);
+  const article = allArticles.find((a) => a.slug === slug);
+  if (!article) return {};
+
+  const title = `${article.title} | ${siteBrand(siteInfo)}`;
+  const description = toMetaDescription(article.excerpt || article.content);
+  const canonical = `/tin-tuc/${article.slug}`;
+
+  return {
+    title,
+    description,
+    alternates: { canonical },
+    openGraph: {
+      type: "article",
+      url: canonical,
+      title,
+      description,
+      ...(article.author ? { authors: [article.author] } : {}),
+      images: article.image ? [{ url: article.image, alt: article.title }] : [],
+    },
+  };
 }
 
 export default async function ArticleDetailPage({ params }: PageProps) {
@@ -45,8 +72,34 @@ export default async function ArticleDetailPage({ params }: PageProps) {
     .filter((a) => a.id !== article.id && (a.categoryId === article.categoryId || !article.categoryId))
     .slice(0, 3);
 
+  const articleUrl = `/tin-tuc/${article.slug}`;
+  const articleLd = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: article.title,
+    description: toMetaDescription(article.excerpt || article.content),
+    ...(article.image ? { image: [absoluteUrl(article.image)] } : {}),
+    ...(isIsoDate(article.createdAt) ? { datePublished: article.createdAt } : {}),
+    ...(isIsoDate(article.updatedAt) ? { dateModified: article.updatedAt } : {}),
+    author: article.author
+      ? { "@type": "Person", name: article.author }
+      : { "@id": `${SITE_URL}/#organization` },
+    publisher: { "@id": `${SITE_URL}/#organization` },
+    mainEntityOfPage: absoluteUrl(articleUrl),
+    inLanguage: "vi-VN",
+  };
+  const breadcrumbLd = breadcrumbJsonLd([
+    { name: "Trang chủ", path: "/" },
+    { name: "Tin tức & Tư vấn", path: "/tin-tuc" },
+    { name: article.title, path: articleUrl },
+  ]);
+
   return (
     <div className="flex flex-col min-h-screen bg-gray-50">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: jsonLdString([articleLd, breadcrumbLd]) }}
+      />
       <Header siteInfo={siteInfo} categories={categories} />
 
       {/* Breadcrumb */}
@@ -189,4 +242,9 @@ export default async function ArticleDetailPage({ params }: PageProps) {
       <FloatingWidgets siteInfo={siteInfo} />
     </div>
   );
+}
+
+/** Chỉ đưa ngày vào JSON-LD khi đúng định dạng ISO 8601 (vd: 2026-05-12). */
+function isIsoDate(value?: string): value is string {
+  return !!value && /^\d{4}-\d{2}-\d{2}/.test(value);
 }

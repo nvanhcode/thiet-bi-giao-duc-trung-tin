@@ -14,6 +14,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const siteInfo = await getSiteInfo();
 
   return {
+    alternates: { canonical: "/khuyen-mai" },
     title: `Khuyến Mại | ${siteInfo.siteName || "PHÚC AN MINH"} - ${siteInfo.siteSubName || "Đồ Chơi & Thiết Bị Giáo Dục Mầm Non"}`,
     description: "Chương trình khuyến mại của Phúc An Minh đang được phát triển. Vui lòng quay lại sau hoặc liên hệ hotline để nhận báo giá ưu đãi.",
     robots: { index: false, follow: true },

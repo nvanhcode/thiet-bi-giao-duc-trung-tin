@@ -16,6 +16,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const siteInfo = await getSiteInfo();
 
   return {
+    alternates: { canonical: "/lien-he" },
     title: `Liên Hệ | ${siteInfo.siteName || "PHÚC AN MINH"} - ${siteInfo.siteSubName || "Đồ Chơi & Thiết Bị Giáo Dục Mầm Non"}`,
     description: `Thông tin liên hệ, hotline ${siteInfo.hotline}, email ${siteInfo.email}, địa chỉ trụ sở văn phòng và VPGD thiết bị mầm non Phúc An Minh tại Hà Nội.`,
     openGraph: {

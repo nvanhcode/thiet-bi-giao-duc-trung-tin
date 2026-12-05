@@ -1,4 +1,5 @@
 import React from "react";
+import type { Metadata } from "next";
 import Link from "next/link";
 import { getSiteInfo } from "@/lib/getSiteInfo";
 import { getCategories } from "@/lib/getCategories";
@@ -9,6 +10,11 @@ import { Home as HomeIcon, ChevronRight, FileText } from "lucide-react";
 import BaoGiaClient from "./BaoGiaClient";
 
 export const revalidate = 0;
+
+export const metadata: Metadata = {
+  title: "Yêu cầu báo giá",
+  robots: { index: false, follow: true },
+};
 
 export default async function BaoGiaPage() {
   const [siteInfo, categories] = await Promise.all([

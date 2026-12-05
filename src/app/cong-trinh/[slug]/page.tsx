@@ -1,4 +1,5 @@
 import React from "react";
+import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getSiteInfo } from "@/lib/getSiteInfo";
@@ -9,11 +10,35 @@ import Footer from "@/components/Footer";
 import FloatingWidgets from "@/components/FloatingWidgets";
 import ProjectDetailClient from "./ProjectDetailClient";
 import { ChevronRight, Home as HomeIcon } from "lucide-react";
+import { breadcrumbJsonLd, jsonLdString, siteBrand, toMetaDescription } from "@/lib/seo";
 
 export const revalidate = 0;
 
 interface PageProps {
   params: Promise<{ slug: string }>;
+}
+
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+  const { slug } = await params;
+  const [siteInfo, project] = await Promise.all([getSiteInfo(), getProjectBySlug(slug)]);
+  if (!project) return {};
+
+  const title = `${project.title} | Công trình ${siteBrand(siteInfo)}`;
+  const description = toMetaDescription(project.excerpt || project.description);
+  const canonical = `/cong-trinh/${project.slug}`;
+
+  return {
+    title,
+    description,
+    alternates: { canonical },
+    openGraph: {
+      type: "article",
+      url: canonical,
+      title,
+      description,
+      images: project.image ? [{ url: project.image, alt: project.title }] : [],
+    },
+  };
 }
 
 export default async function ProjectDetailPage({ params }: PageProps) {
@@ -32,8 +57,15 @@ export default async function ProjectDetailPage({ params }: PageProps) {
 
   const relatedProjects = allProjects.filter((p) => p.id !== project.id).slice(0, 3);
 
+  const breadcrumbLd = breadcrumbJsonLd([
+    { name: "Trang chủ", path: "/" },
+    { name: "Công trình tiêu biểu", path: "/cong-trinh" },
+    { name: project.title, path: `/cong-trinh/${project.slug}` },
+  ]);
+
   return (
     <div className="flex flex-col min-h-screen bg-gray-50">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(breadcrumbLd) }} />
       <Header siteInfo={siteInfo} categories={categories} />
 
       {/* Breadcrumb Navigation */}

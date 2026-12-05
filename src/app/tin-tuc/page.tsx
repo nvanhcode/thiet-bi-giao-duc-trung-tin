@@ -1,4 +1,5 @@
 import React from "react";
+import type { Metadata } from "next";
 import Link from "next/link";
 import { getSiteInfo } from "@/lib/getSiteInfo";
 import { getCategories } from "@/lib/getCategories";
@@ -10,6 +11,20 @@ import NewsListClient from "./NewsListClient";
 import { ChevronRight, Home as HomeIcon, Newspaper } from "lucide-react";
 
 export const revalidate = 0;
+
+export async function generateMetadata(): Promise<Metadata> {
+  const siteInfo = await getSiteInfo();
+  const title = `Tin Tức & Tư Vấn Thiết Bị Mầm Non | ${siteInfo.siteName || "PHÚC AN MINH"}`;
+  const description =
+    "Tin tức, kinh nghiệm chọn thiết bị trường học, đồ chơi mầm non, tiêu chuẩn an toàn và hướng dẫn lập dự toán thiết bị.";
+  return {
+    title,
+    description,
+    alternates: { canonical: "/tin-tuc" },
+    openGraph: { type: "website", url: "/tin-tuc", title, description },
+  };
+}
+
 
 export default async function NewsListPage() {
   const [siteInfo, categories, articles, articleCategories] = await Promise.all([

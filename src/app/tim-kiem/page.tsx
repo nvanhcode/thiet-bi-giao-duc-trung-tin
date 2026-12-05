@@ -1,4 +1,5 @@
 import React, { Suspense } from "react";
+import type { Metadata } from "next";
 import Link from "next/link";
 import { getSiteInfo } from "@/lib/getSiteInfo";
 import { getCategories } from "@/lib/getCategories";
@@ -12,6 +13,11 @@ import SearchResultsClient from "./SearchResultsClient";
 import { ChevronRight, Home as HomeIcon, Search as SearchIcon } from "lucide-react";
 
 export const revalidate = 0;
+
+export const metadata: Metadata = {
+  title: "Tìm kiếm sản phẩm, bài viết & công trình",
+  robots: { index: false, follow: true },
+};
 
 export default async function SearchPage() {
   const [siteInfo, categories, products, articles, projects] =

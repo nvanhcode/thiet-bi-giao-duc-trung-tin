@@ -16,6 +16,7 @@ export const revalidate = 0;
 export async function generateMetadata(): Promise<Metadata> {
   const siteInfo = await getSiteInfo();
   return {
+    alternates: { canonical: "/san-pham" },
     title: `Sản Phẩm & Danh Mục Thiết Bị Giáo Dục | ${siteInfo.siteName || "Phúc An Minh"}`,
     description:
       "Danh sách tất cả các danh mục thiết bị mầm non, đồ chơi ngoài trời, nội thất phòng học và chăm sóc nuôi dưỡng đạt chuẩn Bộ GD&ĐT.",

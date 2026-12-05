@@ -1,4 +1,5 @@
 import React from "react";
+import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { getSiteInfo } from "@/lib/getSiteInfo";
@@ -10,11 +11,39 @@ import Footer from "@/components/Footer";
 import FloatingWidgets from "@/components/FloatingWidgets";
 import CategoryProductsClient from "./CategoryProductsClient";
 import { ChevronRight, Home as HomeIcon } from "lucide-react";
+import { breadcrumbJsonLd, jsonLdString, siteBrand, toMetaDescription } from "@/lib/seo";
 
 export const revalidate = 0;
 
 interface PageProps {
   params: Promise<{ slug: string }>;
+}
+
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+  const { slug } = await params;
+  const [siteInfo, categories] = await Promise.all([getSiteInfo(), getCategories()]);
+  const category = categories.find((c) => c.slug === slug);
+  if (!category || category.href) return {};
+
+  const title = `${category.name} | ${siteBrand(siteInfo)}`;
+  const description = toMetaDescription(
+    category.description ||
+      `${category.name} cho trường mầm non, trường học và khu vui chơi. Tư vấn, báo giá và lắp đặt toàn quốc bởi ${siteBrand(siteInfo)}.`
+  );
+  const canonical = `/danh-muc/${category.slug}`;
+
+  return {
+    title,
+    description,
+    alternates: { canonical },
+    openGraph: {
+      type: "website",
+      url: canonical,
+      title,
+      description,
+      ...(category.image ? { images: [{ url: category.image, alt: category.name }] } : {}),
+    },
+  };
 }
 
 export default async function CategoryPage({ params }: PageProps) {
@@ -52,8 +81,15 @@ export default async function CategoryPage({ params }: PageProps) {
     (p.categoryIds || []).some((catId) => targetCategoryIds.includes(catId))
   );
 
+  const breadcrumbLd = breadcrumbJsonLd([
+    { name: "Trang chủ", path: "/" },
+    ...(parentCategory ? [{ name: parentCategory.name, path: `/danh-muc/${parentCategory.slug}` }] : []),
+    { name: currentCategory.name, path: `/danh-muc/${currentCategory.slug}` },
+  ]);
+
   return (
     <div className="flex flex-col min-h-screen bg-gray-50">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(breadcrumbLd) }} />
       <Header siteInfo={siteInfo} categories={categories} />
 
       {/* Breadcrumbs */}

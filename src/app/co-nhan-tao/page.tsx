@@ -70,6 +70,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const siteInfo = await getSiteInfo();
 
   return {
+    alternates: { canonical: "/co-nhan-tao" },
     title: `Cỏ Nhân Tạo | ${siteInfo.siteName || "PHÚC AN MINH"} - ${siteInfo.siteSubName || "Đồ Chơi & Thiết Bị Giáo Dục Mầm Non"}`,
     description: PAGE_DESCRIPTION,
     openGraph: {

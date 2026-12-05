@@ -29,6 +29,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const about = siteInfo.aboutSection;
 
   return {
+    alternates: { canonical: "/gioi-thieu" },
     title: `Giới Thiệu | ${siteInfo.siteName || "PHÚC AN MINH"} - ${siteInfo.siteSubName || "Đồ Chơi & Thiết Bị Giáo Dục Mầm Non"}`,
     description:
       about?.description1 ||

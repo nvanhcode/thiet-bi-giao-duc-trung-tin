@@ -1,4 +1,5 @@
 import React from "react";
+import type { Metadata } from "next";
 import Link from "next/link";
 import { getSiteInfo } from "@/lib/getSiteInfo";
 import { getCategories } from "@/lib/getCategories";
@@ -10,6 +11,20 @@ import ProjectListClient from "./ProjectListClient";
 import { ChevronRight, Home as HomeIcon, Building2 } from "lucide-react";
 
 export const revalidate = 0;
+
+export async function generateMetadata(): Promise<Metadata> {
+  const siteInfo = await getSiteInfo();
+  const title = `Công Trình Tiêu Biểu | ${siteInfo.siteName || "PHÚC AN MINH"}`;
+  const description =
+    "Các công trình trường mầm non, khu vui chơi và sân chơi ngoài trời đã được thiết kế, cung cấp và lắp đặt thiết bị.";
+  return {
+    title,
+    description,
+    alternates: { canonical: "/cong-trinh" },
+    openGraph: { type: "website", url: "/cong-trinh", title, description },
+  };
+}
+
 
 export default async function ProjectsPage() {
   const [siteInfo, categories, projects] = await Promise.all([
