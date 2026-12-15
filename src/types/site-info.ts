@@ -177,7 +177,7 @@ export const defaultSiteInfo: SiteInfo = {
   siteName: "PHÚC AN MINH",
   siteSubName: "Đồ Chơi & Thiết Bị Giáo Dục Mầm Non",
   logoText: "PHÚC AN MINH",
-  logoUrl: "/logo.png",
+  logoUrl: "/logo-mark.png",
   hotline: "0962 402 681",
   landline: "0982 402 681",
   email: "Phucanminhgroup@gmail.com",

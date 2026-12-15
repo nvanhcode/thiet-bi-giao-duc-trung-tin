@@ -21,7 +21,7 @@ export async function generateMetadata(): Promise<Metadata> {
     icons: {
       icon: siteInfo.faviconUrl || "/favicon.png",
       shortcut: siteInfo.faviconUrl || "/favicon.png",
-      apple: siteInfo.faviconUrl || "/favicon.png",
+      apple: "/apple-touch-icon.png",
     },
     openGraph: {
       type: "website",
@@ -47,7 +47,7 @@ export default async function RootLayout({
       <head>
         <link rel="icon" href={siteInfo.faviconUrl || "/favicon.png"} />
         <link rel="shortcut icon" href={siteInfo.faviconUrl || "/favicon.png"} />
-        <link rel="apple-touch-icon" href={siteInfo.faviconUrl || "/favicon.png"} />
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <style
           dangerouslySetInnerHTML={{
             __html: `:root { --primary: ${primaryColor}; --primary-hover: ${primaryColor}; }`,

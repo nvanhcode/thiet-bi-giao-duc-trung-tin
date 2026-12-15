@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import { Product } from "@/types/product";
 import { SiteInfo } from "@/types/site-info";
 import { DEFAULT_IMAGE, handleImageError } from "@/lib/imageFallback";
+import WatermarkedImage from "@/components/WatermarkedImage";
 import { useQuote } from "@/context/QuoteContext";
 import {
   FilePlus,
@@ -44,7 +45,7 @@ export default function ProductDetailClient({ product, siteInfo }: ProductDetail
         {/* Left Image Gallery */}
         <div className="lg:col-span-6 space-y-4">
           <div className="aspect-square w-full rounded-xl border border-gray-200 overflow-hidden bg-gray-50 p-4 relative group">
-            <img
+            <WatermarkedImage
               src={activeImage}
               alt={productDisplayName(product)}
               className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
@@ -68,7 +69,7 @@ export default function ProductDetailClient({ product, siteInfo }: ProductDetail
                     activeImage === img ? "border-[#c8102e] ring-2 ring-red-100" : "border-gray-200 hover:border-gray-400"
                   }`}
                 >
-                  <img
+                  <WatermarkedImage
                     src={img}
                     alt={`${productDisplayName(product)} ${idx}`}
                     className="w-full h-full object-contain"

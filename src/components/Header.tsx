@@ -133,12 +133,12 @@ export default function Header({ siteInfo = defaultSiteInfo, categories = [] }: 
         {/* Logo & Subtitle */}
         <Link href="/" className="flex items-center gap-2 group shrink-0">
           {siteInfo.logoUrl ? (
-            <div className="w-10 h-10 md:w-12 md:h-12 rounded-full overflow-hidden flex items-center justify-center shadow-md bg-white border border-gray-100 transform group-hover:scale-105 transition-transform shrink-0">
+            <div className="w-11 h-11 md:w-14 md:h-14 flex items-center justify-center transform group-hover:scale-105 transition-transform shrink-0">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={siteInfo.logoUrl}
                 alt={siteInfo.siteName || "PHÚC AN MINH"}
-                className="w-full h-full object-contain p-0.5"
+                className="w-full h-full object-contain"
               />
             </div>
           ) : (

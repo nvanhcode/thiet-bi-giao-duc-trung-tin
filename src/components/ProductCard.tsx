@@ -5,6 +5,7 @@ import Link from "next/link";
 import { Product } from "@/types/product";
 import { FilePlus } from "lucide-react";
 import { DEFAULT_IMAGE, handleImageError } from "@/lib/imageFallback";
+import WatermarkedImage from "@/components/WatermarkedImage";
 import { useQuote } from "@/context/QuoteContext";
 import { productDisplayName } from "@/lib/productName";
 
@@ -36,7 +37,7 @@ export default function ProductCard({ product }: ProductCardProps) {
 
       {/* Product Image Link */}
       <Link href={productUrl} className="relative aspect-square overflow-hidden bg-gray-50 p-2 sm:p-4 block">
-        <img
+        <WatermarkedImage
           src={imageSrc}
           alt={titleText}
           className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
