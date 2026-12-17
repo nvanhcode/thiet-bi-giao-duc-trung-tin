@@ -22,7 +22,7 @@ import {
   Factory,
 } from "lucide-react";
 
-export const revalidate = 0;
+export const revalidate = 3600; // ISR: dựng lại mỗi giờ, admin sửa sẽ revalidate ngay
 
 export async function generateMetadata(): Promise<Metadata> {
   const siteInfo = await getSiteInfo();
@@ -260,7 +260,7 @@ export default async function AboutPage() {
             {/* Right Story Visual */}
             <div className="lg:col-span-5 relative">
               <div className="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
-                <img
+                <img loading="lazy" decoding="async"
                   src={
                     about.storyImage || "/about/story.jpg"
                   }
@@ -461,7 +461,7 @@ export default async function AboutPage() {
                   key={idx}
                   className="group relative rounded-2xl overflow-hidden shadow-md border border-gray-200 h-60 bg-gray-100"
                 >
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={imgUrl}
                     alt={`Hình ảnh xưởng & công trình ${idx + 1}`}
                     className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"

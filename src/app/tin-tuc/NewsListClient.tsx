@@ -95,7 +95,7 @@ export default function NewsListClient({ articles, categories }: NewsListClientP
                 className="lg:col-span-7 group bg-white rounded-2xl border border-gray-200 shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col justify-between"
               >
                 <div className="relative h-64 sm:h-80 overflow-hidden bg-gray-100">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={item.image}
                     alt={item.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -140,7 +140,7 @@ export default function NewsListClient({ articles, categories }: NewsListClientP
                   className="group bg-white p-4 rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-all flex gap-4 items-center"
                 >
                   <div className="w-28 h-24 sm:w-32 sm:h-24 rounded-lg overflow-hidden shrink-0 bg-gray-100 relative">
-                    <img
+                    <img loading="lazy" decoding="async"
                       src={item.image}
                       alt={item.title}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
@@ -193,7 +193,7 @@ export default function NewsListClient({ articles, categories }: NewsListClientP
               >
                 <div>
                   <div className="relative h-48 overflow-hidden bg-gray-100">
-                    <img
+                    <img loading="lazy" decoding="async"
                       src={item.image}
                       alt={item.title}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"

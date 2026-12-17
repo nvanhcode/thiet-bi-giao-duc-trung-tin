@@ -2,6 +2,8 @@
 
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
+import { isLocalImage } from "@/lib/imageFallback";
 import { useRouter } from "next/navigation";
 import { SiteInfo, defaultSiteInfo, defaultBannerSlides } from "@/types/site-info";
 import { Category } from "@/types/category";
@@ -153,19 +155,23 @@ export default function Hero({ siteInfo = defaultSiteInfo, categories }: HeroPro
           <div className="flex-1 relative rounded-lg overflow-hidden shadow-sm bg-gray-900 group min-h-[280px] sm:min-h-[340px] md:min-h-[380px] flex flex-col justify-between p-4 md:p-6">
             {/* Slide Background Image */}
             <div className="absolute inset-0 z-0">
-              <img
+              <Image
                 src={activeSlide.image}
                 alt={activeSlide.title}
-                className="w-full h-full object-cover opacity-60 transition-opacity duration-700"
+                fill
+                priority={currentSlide === 0}
+                sizes="(min-width: 1280px) 960px, (min-width: 768px) 75vw, 100vw"
+                unoptimized={!isLocalImage(activeSlide.image)}
+                className="object-cover opacity-60 transition-opacity duration-700"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/40" />
             </div>
 
             {/* Banner Top Overlay Search Header */}
             <div className="relative z-10 w-full text-center">
-              <h2 className="text-base sm:text-xl md:text-2xl font-black text-amber-300 drop-shadow-md tracking-wider uppercase mb-2">
+              <p className="text-base sm:text-xl md:text-2xl font-black text-amber-300 drop-shadow-md tracking-wider uppercase mb-2">
                 BẠN ĐANG CẦN MUA ĐỒ CHƠI, THIẾT BỊ GÌ?
-              </h2>
+              </p>
               <form onSubmit={handleHeroSearch} className="max-w-md mx-auto relative hidden sm:block">
                 <input
                   type="text"
@@ -185,9 +191,9 @@ export default function Hero({ siteInfo = defaultSiteInfo, categories }: HeroPro
               <span className="inline-block px-2.5 py-0.5 sm:px-3 sm:py-1 bg-[#c8102e] text-white text-[10px] sm:text-xs font-bold rounded-full mb-2 sm:mb-3 uppercase tracking-wider shadow">
                 Khuyến Mại Đặc Biệt
               </span>
-              <h3 className="text-xl sm:text-2xl md:text-4xl font-extrabold text-white leading-tight drop-shadow-lg mb-1 sm:mb-2">
+              <p className="text-xl sm:text-2xl md:text-4xl font-extrabold text-white leading-tight drop-shadow-lg mb-1 sm:mb-2">
                 {activeSlide.title}
-              </h3>
+              </p>
               <p className="text-xs sm:text-sm md:text-base text-gray-200 font-medium drop-shadow line-clamp-2">
                 {activeSlide.subtitle}
               </p>
@@ -235,9 +241,9 @@ export default function Hero({ siteInfo = defaultSiteInfo, categories }: HeroPro
               <PackageCheck className="w-4 h-4 sm:w-5 sm:h-5" />
             </div>
             <div>
-              <h4 className="text-[11px] sm:text-xs md:text-sm font-bold text-gray-900 leading-snug">
+              <p className="text-[11px] sm:text-xs md:text-sm font-bold text-gray-900 leading-snug">
                 Phân phối & cung ứng
-              </h4>
+              </p>
               <p className="text-[10px] sm:text-[11px] text-gray-500">Đầy đủ chủng loại</p>
             </div>
           </div>
@@ -247,9 +253,9 @@ export default function Hero({ siteInfo = defaultSiteInfo, categories }: HeroPro
               <Truck className="w-4 h-4 sm:w-5 sm:h-5" />
             </div>
             <div>
-              <h4 className="text-[11px] sm:text-xs md:text-sm font-bold text-gray-900 leading-snug">
+              <p className="text-[11px] sm:text-xs md:text-sm font-bold text-gray-900 leading-snug">
                 Giao hàng toàn quốc
-              </h4>
+              </p>
               <p className="text-[10px] sm:text-[11px] text-gray-500">Theo đơn hàng</p>
             </div>
           </div>
@@ -259,9 +265,9 @@ export default function Hero({ siteInfo = defaultSiteInfo, categories }: HeroPro
               <Wrench className="w-4 h-4 sm:w-5 sm:h-5" />
             </div>
             <div>
-              <h4 className="text-[11px] sm:text-xs md:text-sm font-bold text-gray-900 leading-snug">
+              <p className="text-[11px] sm:text-xs md:text-sm font-bold text-gray-900 leading-snug">
                 Hỗ trợ lắp đặt
-              </h4>
+              </p>
               <p className="text-[10px] sm:text-[11px] text-gray-500">Lắp đặt tận nơi</p>
             </div>
           </div>
@@ -271,9 +277,9 @@ export default function Hero({ siteInfo = defaultSiteInfo, categories }: HeroPro
               <ShieldCheck className="w-4 h-4 sm:w-5 sm:h-5" />
             </div>
             <div>
-              <h4 className="text-[11px] sm:text-xs md:text-sm font-bold text-gray-900 leading-snug">
+              <p className="text-[11px] sm:text-xs md:text-sm font-bold text-gray-900 leading-snug">
                 Chính sách bảo hành
-              </h4>
+              </p>
               <p className="text-[10px] sm:text-[11px] text-gray-500">Bảo hành uy tín</p>
             </div>
           </div>

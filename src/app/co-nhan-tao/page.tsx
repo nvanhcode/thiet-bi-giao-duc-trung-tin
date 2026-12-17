@@ -21,7 +21,7 @@ import {
   Wheat,
 } from "lucide-react";
 
-export const revalidate = 0;
+export const revalidate = 3600; // ISR: dựng lại mỗi giờ, admin sửa sẽ revalidate ngay
 
 const PAGE_TITLE = "Thảm cỏ nhân tạo – Bán lẻ giá buôn";
 const PAGE_DESCRIPTION =
@@ -159,7 +159,7 @@ export default async function ArtificialGrassPage() {
             </div>
 
             <div className="order-1 md:order-2 rounded-2xl overflow-hidden border border-gray-200 shadow-sm aspect-[4/3] bg-gray-100">
-              <img
+              <img loading="lazy" decoding="async"
                 src="/co-nhan-tao/co-nhan-tao-4.jpg"
                 alt="Thảm cỏ nhân tạo"
                 className="w-full h-full object-cover"

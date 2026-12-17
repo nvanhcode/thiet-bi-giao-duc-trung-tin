@@ -95,7 +95,7 @@ export default function FloatingWidgets({ siteInfo = defaultSiteInfo }: Floating
           className="w-10 h-10 md:w-12 md:h-12 rounded-full flex items-center justify-center shadow-lg transition-transform hover:scale-110 group relative overflow-hidden"
           title="Chat Zalo"
         >
-          <img src="/Icon_of_Zalo.svg" alt="Zalo" className="w-full h-full object-cover" />
+          <img loading="lazy" decoding="async" src="/Icon_of_Zalo.svg" alt="Zalo" className="w-full h-full object-cover" />
           <span className="hidden md:block absolute left-14 bg-gray-900 text-white text-xs py-1 px-2 rounded opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">
             Chat Zalo ({zaloPhone})
           </span>
@@ -109,7 +109,7 @@ export default function FloatingWidgets({ siteInfo = defaultSiteInfo }: Floating
           className="w-10 h-10 md:w-12 md:h-12 rounded-full flex items-center justify-center shadow-lg transition-transform hover:scale-110 group relative overflow-hidden"
           title="Messenger"
         >
-          <img src="/messenger.png" alt="Messenger" className="w-full h-full object-cover" />
+          <img loading="lazy" decoding="async" src="/messenger.png" alt="Messenger" className="w-full h-full object-cover" />
           <span className="hidden md:block absolute left-14 bg-gray-900 text-white text-xs py-1 px-2 rounded opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">
             Chat Messenger
           </span>
@@ -156,9 +156,9 @@ export default function FloatingWidgets({ siteInfo = defaultSiteInfo }: Floating
                     <Phone className="w-5 h-5 animate-pulse" />
                   </div>
                   <div>
-                    <h3 className="text-base sm:text-lg font-bold text-gray-900 leading-tight">
+                    <p className="text-base sm:text-lg font-bold text-gray-900 leading-tight">
                       Yêu Cầu Tư Vấn & Gọi Lại
-                    </h3>
+                    </p>
                     <p className="text-xs text-gray-500">
                       Gửi thông tin, Đồ Chơi Phúc An Minh sẽ gọi lại tư vấn ngay lập tức!
                     </p>
@@ -286,9 +286,9 @@ export default function FloatingWidgets({ siteInfo = defaultSiteInfo }: Floating
                   <CheckCircle2 className="w-8 h-8" />
                 </div>
 
-                <h3 className="text-lg font-bold text-gray-900 leading-tight">
+                <p className="text-lg font-bold text-gray-900 leading-tight">
                   Đã ghi nhận yêu cầu thành công!
-                </h3>
+                </p>
 
                 <p className="text-xs text-gray-600 leading-relaxed">
                   Cảm ơn bạn! Đồ Chơi Phúc An Minh đã nhận được yêu cầu tư vấn gọi lại và sẽ liên hệ hỗ trợ bạn trong thời gian sớm nhất.

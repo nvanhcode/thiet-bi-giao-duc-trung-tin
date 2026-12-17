@@ -3,6 +3,7 @@ import { Inter } from "next/font/google";
 import { getSiteInfo } from "@/lib/getSiteInfo";
 import { QuoteProvider } from "@/context/QuoteContext";
 import { SITE_URL, jsonLdString, organizationJsonLd, websiteJsonLd } from "@/lib/seo";
+import GoogleAnalytics from "@/components/GoogleAnalytics";
 import "./globals.css";
 
 const inter = Inter({
@@ -20,7 +21,6 @@ export async function generateMetadata(): Promise<Metadata> {
     description: `Chuyên phân phối và cung cấp đồ chơi ngoài trời, nội thất mầm non, đồ chơi nhập khẩu, đồ chơi gỗ cho trường học và khu vui chơi. Hotline: ${siteInfo.hotline}`,
     icons: {
       icon: siteInfo.faviconUrl || "/favicon.png",
-      shortcut: siteInfo.faviconUrl || "/favicon.png",
       apple: "/apple-touch-icon.png",
     },
     openGraph: {
@@ -45,9 +45,6 @@ export default async function RootLayout({
   return (
     <html lang="vi" className={`${inter.variable} h-full antialiased`}>
       <head>
-        <link rel="icon" href={siteInfo.faviconUrl || "/favicon.png"} />
-        <link rel="shortcut icon" href={siteInfo.faviconUrl || "/favicon.png"} />
-        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <style
           dangerouslySetInnerHTML={{
             __html: `:root { --primary: ${primaryColor}; --primary-hover: ${primaryColor}; }`,
@@ -62,6 +59,7 @@ export default async function RootLayout({
           }}
         />
         <QuoteProvider>{children}</QuoteProvider>
+        <GoogleAnalytics />
       </body>
     </html>
   );

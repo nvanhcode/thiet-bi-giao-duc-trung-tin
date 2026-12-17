@@ -8,7 +8,7 @@ import Footer from "@/components/Footer";
 import FloatingWidgets from "@/components/FloatingWidgets";
 import { Home as HomeIcon, ChevronRight, Hammer, ArrowRight, PhoneCall } from "lucide-react";
 
-export const revalidate = 0;
+export const revalidate = 3600; // ISR: dựng lại mỗi giờ, admin sửa sẽ revalidate ngay
 
 export async function generateMetadata(): Promise<Metadata> {
   const siteInfo = await getSiteInfo();

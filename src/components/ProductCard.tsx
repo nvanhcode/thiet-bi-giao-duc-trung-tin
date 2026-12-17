@@ -35,26 +35,29 @@ export default function ProductCard({ product }: ProductCardProps) {
         </span>
       )}
 
-      {/* Product Image Link */}
-      <Link href={productUrl} className="relative aspect-square overflow-hidden bg-gray-50 p-2 sm:p-4 block">
-        <WatermarkedImage
-          src={imageSrc}
-          alt={titleText}
-          className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
-          onError={handleImageError}
-        />
+      {/* Ảnh + tên dùng chung một link để không lặp anchor text */}
+      <Link href={productUrl} className="flex-1 flex flex-col">
+        <div className="relative aspect-square overflow-hidden bg-gray-50 p-2 sm:p-4">
+          <WatermarkedImage
+            src={imageSrc}
+            alt={titleText}
+            loading="lazy"
+            decoding="async"
+            width={400}
+            height={400}
+            className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
+            onError={handleImageError}
+          />
+        </div>
+        <div className="px-2.5 pt-2.5 sm:px-3.5 sm:pt-3.5 border-t border-gray-100">
+          <p className="text-xs md:text-sm font-semibold text-gray-800 line-clamp-2 group-hover:text-[#c8102e] transition-colors leading-snug min-h-[32px] sm:min-h-[36px]">
+            {titleText}
+          </p>
+        </div>
       </Link>
 
       {/* Product Info */}
-      <div className="p-2.5 sm:p-3.5 flex-1 flex flex-col justify-between border-t border-gray-100">
-        <div>
-          <Link href={productUrl} className="block">
-            <h3 className="text-xs md:text-sm font-semibold text-gray-800 line-clamp-2 group-hover:text-[#c8102e] transition-colors leading-snug min-h-[32px] sm:min-h-[36px]">
-              {titleText}
-            </h3>
-          </Link>
-        </div>
-
+      <div className="px-2.5 pb-2.5 sm:px-3.5 sm:pb-3.5 flex flex-col justify-between">
         <div className="mt-2 sm:mt-3">
           {/* Price area */}
           <div className="flex flex-wrap items-baseline gap-1 sm:gap-2 mb-2 sm:mb-3">

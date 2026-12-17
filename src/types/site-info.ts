@@ -111,8 +111,8 @@ export const defaultBannerSlides: BannerSlide[] = [
 
 export const defaultAboutSection: AboutSectionConfig = {
   badgeText: "Công Ty Thương Mại & Thiết Bị Giáo Dục - Phúc An Minh",
-  title: "Công ty Thương mại Công nghệ",
-  titleHighlight: "Phúc An Minh – Giải pháp toàn diện cho Trường Mầm Non & Khu Vui Chơi",
+  title: "Phúc An Minh –",
+  titleHighlight: "Đồ chơi & thiết bị giáo dục mầm non chính hãng",
   description1: "Công ty TNHH Thương Mại Công Nghệ Phúc An Minh là đơn vị chuyên phân phối, nhập khẩu và cung cấp toàn bộ hệ thống thiết bị mầm non, đồ chơi vận động ngoài trời, nội thất phòng học và thiết bị nhà bếp mầm non đạt chuẩn quy định của Bộ Giáo dục & Đào tạo.",
   description2: "Với danh mục hơn 530+ sản phẩm catalog chính hãng, Phúc An Minh cam kết mang đến sản phẩm an toàn tuyệt đối cho trẻ nhỏ, mẫu mã đa dạng phong phú, độ bền vượt trội và giá thành cạnh tranh cho quý trường, đại lý và chủ đầu tư.",
   highlights: [

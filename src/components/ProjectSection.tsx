@@ -43,7 +43,7 @@ export default function ProjectSection() {
             href="/cong-trinh"
             className="text-xs md:text-sm font-semibold text-gray-500 hover:text-[#c8102e] flex items-center gap-1 transition-colors"
           >
-            <span>Xem thêm</span>
+            <span>Xem thêm công trình</span>
             <ChevronRight className="w-4 h-4" />
           </Link>
         </div>
@@ -66,7 +66,7 @@ export default function ProjectSection() {
                 className="bg-gray-50 rounded-xl overflow-hidden border border-gray-200 hover:shadow-xl transition-all duration-300 group flex flex-col justify-between"
               >
                 <div className="relative aspect-[16/10] overflow-hidden">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={item.image}
                     alt={item.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"

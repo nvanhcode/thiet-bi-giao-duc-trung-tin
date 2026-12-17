@@ -383,7 +383,7 @@ export default function BaoGiaClient({ siteInfo }: BaoGiaClientProps) {
                     <div key={item.id} className="py-4 flex items-center gap-3 sm:gap-4 group">
                       {/* Product Image */}
                       <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-xl border border-gray-200 overflow-hidden bg-gray-50 p-1.5 shrink-0">
-                        <img
+                        <img loading="lazy" decoding="async"
                           src={item.image || DEFAULT_IMAGE}
                           alt={productDisplayName(item)}
                           className="w-full h-full object-contain"
@@ -747,7 +747,7 @@ export default function BaoGiaClient({ siteInfo }: BaoGiaClientProps) {
                               <div key={idx} className="p-3 bg-white flex items-center justify-between text-xs">
                                 <div className="flex items-center gap-3">
                                   <div className="w-10 h-10 rounded bg-gray-50 border p-1 shrink-0">
-                                    <img
+                                    <img loading="lazy" decoding="async"
                                       src={it.image || DEFAULT_IMAGE}
                                       alt={productDisplayName(it)}
                                       className="w-full h-full object-contain"

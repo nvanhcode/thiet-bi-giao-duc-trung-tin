@@ -20,8 +20,14 @@ import {
   BookOpen,
 } from "lucide-react";
 import { absoluteUrl, breadcrumbJsonLd, jsonLdString, siteBrand, SITE_URL, toMetaDescription } from "@/lib/seo";
+import ShareButtons from "@/components/ShareButtons";
 
-export const revalidate = 0;
+export const revalidate = 3600; // ISR: dựng lại mỗi giờ, admin sửa sẽ revalidate ngay
+
+// Mảng rỗng: không dựng sẵn lúc build, mỗi slug được dựng ở request đầu rồi cache theo ISR.
+export async function generateStaticParams() {
+  return [];
+}
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -192,6 +198,7 @@ export default async function ArticleDetailPage({ params }: PageProps) {
                 <ArrowLeft className="w-4 h-4" />
                 <span>Quay lại danh sách bài viết</span>
               </Link>
+              <ShareButtons path={articleUrl} title={article.title} />
             </div>
           </article>
 
@@ -214,7 +221,7 @@ export default async function ArticleDetailPage({ params }: PageProps) {
                   >
                     <div className="space-y-3">
                       <div className="h-36 rounded-lg overflow-hidden bg-gray-100">
-                        <img
+                        <img loading="lazy" decoding="async"
                           src={item.image}
                           alt={item.title}
                           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"

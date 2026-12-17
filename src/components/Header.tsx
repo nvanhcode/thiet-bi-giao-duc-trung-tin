@@ -2,6 +2,8 @@
 
 import React, { useState, useEffect, useRef } from "react";
 import Link from "next/link";
+import Image from "next/image";
+import { isLocalImage } from "@/lib/imageFallback";
 import { usePathname, useRouter } from "next/navigation";
 import { SiteInfo, defaultSiteInfo } from "@/types/site-info";
 import { Category } from "@/types/category";
@@ -134,10 +136,13 @@ export default function Header({ siteInfo = defaultSiteInfo, categories = [] }: 
         <Link href="/" className="flex items-center gap-2 group shrink-0">
           {siteInfo.logoUrl ? (
             <div className="w-11 h-11 md:w-14 md:h-14 flex items-center justify-center transform group-hover:scale-105 transition-transform shrink-0">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
+              <Image
                 src={siteInfo.logoUrl}
                 alt={siteInfo.siteName || "PHÚC AN MINH"}
+                width={112}
+                height={112}
+                priority
+                unoptimized={!isLocalImage(siteInfo.logoUrl)}
                 className="w-full h-full object-contain"
               />
             </div>
@@ -216,10 +221,10 @@ export default function Header({ siteInfo = defaultSiteInfo, categories = [] }: 
                           className="flex items-center gap-3 p-1.5 hover:bg-red-50/60 rounded-md transition-colors group"
                         >
                           <div className="w-9 h-9 rounded bg-gray-50 overflow-hidden shrink-0 border border-gray-100 p-0.5">
-                            <img src={p.thumbnail || (p.images && p.images[0]) || ""} alt={productDisplayName(p)} className="w-full h-full object-contain" />
+                            <img loading="lazy" decoding="async" src={p.thumbnail || (p.images && p.images[0]) || ""} alt={productDisplayName(p)} className="w-full h-full object-contain" />
                           </div>
                           <div className="flex-1 truncate">
-                            <h4 className="text-xs font-semibold text-gray-800 group-hover:text-[#c8102e] truncate">{productDisplayName(p)}</h4>
+                            <p className="text-xs font-semibold text-gray-800 group-hover:text-[#c8102e] truncate">{productDisplayName(p)}</p>
                             <span className="text-[10px] font-bold text-[#c8102e]">
                               {typeof p.price === "number" && p.price > 0 ? `${p.price.toLocaleString("vi-VN")}đ` : "Liên hệ"}
                             </span>
@@ -244,10 +249,10 @@ export default function Header({ siteInfo = defaultSiteInfo, categories = [] }: 
                           className="flex items-center gap-3 p-1.5 hover:bg-blue-50/60 rounded-md transition-colors group"
                         >
                           <div className="w-9 h-9 rounded bg-gray-50 overflow-hidden shrink-0 border border-gray-100">
-                            <img src={a.image} alt={a.title} className="w-full h-full object-cover" />
+                            <img loading="lazy" decoding="async" src={a.image} alt={a.title} className="w-full h-full object-cover" />
                           </div>
                           <div className="flex-1 truncate">
-                            <h4 className="text-xs font-semibold text-gray-800 group-hover:text-blue-600 truncate">{a.title}</h4>
+                            <p className="text-xs font-semibold text-gray-800 group-hover:text-blue-600 truncate">{a.title}</p>
                             <span className="text-[10px] text-gray-400 truncate block">{a.categoryName}</span>
                           </div>
                         </Link>
@@ -270,10 +275,10 @@ export default function Header({ siteInfo = defaultSiteInfo, categories = [] }: 
                           className="flex items-center gap-3 p-1.5 hover:bg-amber-50/60 rounded-md transition-colors group"
                         >
                           <div className="w-9 h-9 rounded bg-gray-50 overflow-hidden shrink-0 border border-gray-100">
-                            <img src={pj.image} alt={pj.title} className="w-full h-full object-cover" />
+                            <img loading="lazy" decoding="async" src={pj.image} alt={pj.title} className="w-full h-full object-cover" />
                           </div>
                           <div className="flex-1 truncate">
-                            <h4 className="text-xs font-semibold text-gray-800 group-hover:text-amber-600 truncate">{pj.title}</h4>
+                            <p className="text-xs font-semibold text-gray-800 group-hover:text-amber-600 truncate">{pj.title}</p>
                             <span className="text-[10px] text-gray-400 truncate block">{pj.tag || pj.address}</span>
                           </div>
                         </Link>
@@ -461,7 +466,7 @@ export default function Header({ siteInfo = defaultSiteInfo, categories = [] }: 
 
                   {/* Feature Image Banner */}
                   <div className="w-48 shrink-0 rounded-lg overflow-hidden border border-gray-200 bg-gray-100 shadow-sm relative group">
-                    <img
+                    <img loading="lazy" decoding="async"
                       src={
                         activeParent?.image ||
                         "https://images.unsplash.com/photo-1596464716127-f2a82984de30?q=80&w=600&auto=format&fit=crop"
@@ -556,9 +561,9 @@ export default function Header({ siteInfo = defaultSiteInfo, categories = [] }: 
             <div className="flex-1 overflow-y-auto p-4 space-y-5">
               {/* Main Navigation Links */}
               <div>
-                <h4 className="text-[11px] font-black text-gray-400 uppercase tracking-wider mb-2">
+                <p className="text-[11px] font-black text-gray-400 uppercase tracking-wider mb-2">
                   TRANG CHÍNH
-                </h4>
+                </p>
                 <nav className="flex flex-col gap-1 text-xs font-bold">
                   {navItems.map((item) => {
                     const active = isActiveRoute(item.href);
@@ -586,10 +591,10 @@ export default function Header({ siteInfo = defaultSiteInfo, categories = [] }: 
               {/* Accordion Categories Tree */}
               {rootCategories.length > 0 && (
                 <div>
-                  <h4 className="text-[11px] font-black text-gray-400 uppercase tracking-wider mb-2 flex items-center gap-1">
+                  <p className="text-[11px] font-black text-gray-400 uppercase tracking-wider mb-2 flex items-center gap-1">
                     <Folder className="w-3.5 h-3.5 text-[#c8102e]" />
                     <span>DANH MỤC SẢN PHẨM</span>
-                  </h4>
+                  </p>
                   <div className="space-y-1 divide-y divide-gray-100 text-xs">
                     {rootCategories.map((parent) => {
                       const childList = categories.filter((c) => c.parentId === parent.id);

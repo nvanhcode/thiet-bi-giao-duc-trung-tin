@@ -26,7 +26,7 @@ export default async function NewsSection() {
             href="/tin-tuc"
             className="text-xs md:text-sm font-semibold text-gray-500 hover:text-[#c8102e] flex items-center gap-1 transition-colors"
           >
-            <span>Xem thêm tất cả</span>
+            <span>Xem tất cả tin tức</span>
             <ChevronRight className="w-4 h-4" />
           </Link>
         </div>
@@ -40,7 +40,7 @@ export default async function NewsSection() {
               className="bg-white p-4 rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-all flex items-start gap-4 group cursor-pointer"
             >
               <div className="w-28 h-24 sm:w-36 sm:h-28 rounded-lg overflow-hidden shrink-0 bg-gray-100 relative">
-                <img
+                <img loading="lazy" decoding="async"
                   src={item.image}
                   alt={item.title}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"

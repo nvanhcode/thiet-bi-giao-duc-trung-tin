@@ -291,15 +291,17 @@ function ProductGroup({ title, href, products }: ProductGroupProps) {
       {/* Section Header */}
       <div className="flex items-center justify-between mb-4 border-b border-gray-200 pb-2">
         <div className="flex items-center gap-2">
-          <span className="bg-[#c8102e] text-white font-black text-xs md:text-sm px-4 py-1.5 rounded-r-full tracking-wider uppercase shadow">
+          <h2 className="bg-[#c8102e] text-white font-black text-xs md:text-sm px-4 py-1.5 rounded-r-full tracking-wider uppercase shadow">
             {title}
-          </span>
+          </h2>
         </div>
         <Link
           href={href}
           className="text-xs md:text-sm font-semibold text-gray-500 hover:text-[#c8102e] flex items-center gap-1 transition-colors"
         >
-          <span>Xem thêm</span>
+          <span>
+            Xem thêm<span className="sr-only"> {title.toLowerCase()}</span>
+          </span>
           <ChevronRight className="w-4 h-4" />
         </Link>
       </div>

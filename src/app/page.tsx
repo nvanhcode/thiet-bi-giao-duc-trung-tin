@@ -9,11 +9,12 @@ import ProductSection from "@/components/ProductSection";
 import ProjectSection from "@/components/ProjectSection";
 import NewsSection from "@/components/NewsSection";
 import QuoteFormBanner from "@/components/QuoteFormBanner";
+import HomeSeoContent from "@/components/HomeSeoContent";
 import Footer from "@/components/Footer";
 import FloatingWidgets from "@/components/FloatingWidgets";
 import type { Metadata } from "next";
 
-export const revalidate = 0; // Ensure fresh data on request
+export const revalidate = 3600; // ISR: dựng lại mỗi giờ, admin sửa sẽ revalidate ngay
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
@@ -35,6 +36,7 @@ export default async function Home() {
         <ProductSection categories={categories} products={products} />
         <ProjectSection />
         <NewsSection />
+        <HomeSeoContent categories={categories} />
         <QuoteFormBanner siteInfo={siteInfo} />
       </main>
       <Footer siteInfo={siteInfo} />

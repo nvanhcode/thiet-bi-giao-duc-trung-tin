@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import fs from "fs";
 import path from "path";
 import { Project } from "@/types/project";
+import { revalidateSite } from "@/lib/revalidateSite";
 
 const filePath = path.join(process.cwd(), "src/data/projects.json");
 
@@ -21,6 +22,7 @@ function getProjectsData(): Project[] {
 function saveProjectsData(data: Project[]): boolean {
   try {
     fs.writeFileSync(filePath, JSON.stringify(data, null, 2), "utf-8");
+    revalidateSite();
     return true;
   } catch (error) {
     console.error("Error writing projects.json:", error);

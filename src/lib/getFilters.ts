@@ -1,6 +1,7 @@
 import fs from "fs/promises";
 import path from "path";
 import { FilterOptionsData, defaultFilterOptions } from "@/types/filter";
+import { revalidateSite } from "@/lib/revalidateSite";
 
 export type { FilterOptionsData };
 export { defaultFilterOptions };
@@ -20,6 +21,7 @@ export async function getFilters(): Promise<FilterOptionsData> {
 export async function saveFilters(filters: FilterOptionsData): Promise<boolean> {
   try {
     await fs.writeFile(filePath, JSON.stringify(filters, null, 2), "utf-8");
+    revalidateSite();
     return true;
   } catch (error) {
     console.error("Lỗi ghi file filters.json:", error);

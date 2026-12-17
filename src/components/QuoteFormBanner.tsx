@@ -77,7 +77,7 @@ export default function QuoteFormBanner({ siteInfo = defaultSiteInfo }: QuoteFor
                   <FileText className="w-5 h-5 text-yellow-300" />
                 </div>
                 <div>
-                  <h4 className="text-sm font-bold">Danh sách báo giá</h4>
+                  <p className="text-sm font-bold">Danh sách báo giá</p>
                   <p className="text-xs text-red-200">Xem lại các sản phẩm bạn đã lưu</p>
                 </div>
               </div>
@@ -238,9 +238,9 @@ export default function QuoteFormBanner({ siteInfo = defaultSiteInfo }: QuoteFor
                 <CheckCircle2 className="w-10 h-10" />
               </div>
 
-              <h3 className="text-xl font-extrabold text-gray-900 leading-tight">
+              <p className="text-xl font-extrabold text-gray-900 leading-tight">
                 Đã ghi nhận thông tin thành công!
-              </h3>
+              </p>
 
               <p className="text-xs md:text-sm text-gray-600 leading-relaxed">
                 Cảm ơn anh/chị <span className="font-bold text-gray-900">{submittedName}</span>! Đồ Chơi Phúc An Minh đã ghi nhận yêu cầu báo giá của anh/chị và sẽ liên hệ hỗ trợ trong thời gian sớm nhất.

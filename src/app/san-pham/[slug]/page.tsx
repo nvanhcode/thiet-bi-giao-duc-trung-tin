@@ -14,8 +14,14 @@ import ProductCard from "@/components/ProductCard";
 import { ChevronRight, Home as HomeIcon } from "lucide-react";
 import { absoluteUrl, breadcrumbJsonLd, jsonLdString, siteBrand, toMetaDescription } from "@/lib/seo";
 import { productDisplayName } from "@/lib/productName";
+import ShareButtons from "@/components/ShareButtons";
 
-export const revalidate = 0;
+export const revalidate = 3600; // ISR: dựng lại mỗi giờ, admin sửa sẽ revalidate ngay
+
+// Mảng rỗng: không dựng sẵn lúc build, mỗi slug được dựng ở request đầu rồi cache theo ISR.
+export async function generateStaticParams() {
+  return [];
+}
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -143,6 +149,11 @@ export default async function ProductDetailPage({ params }: PageProps) {
         <div className="max-w-7xl mx-auto px-4 space-y-8">
           {/* Product Detail Card Component */}
           <ProductDetailClient product={product} siteInfo={siteInfo} />
+          <ShareButtons
+            path={productUrl}
+            title={productDisplayName(product)}
+            className="bg-white border border-gray-200 rounded-lg px-4 py-3"
+          />
 
           {/* Related Products */}
           {relatedProducts.length > 0 && (

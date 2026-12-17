@@ -10,7 +10,7 @@ import QuoteFormBanner from "@/components/QuoteFormBanner";
 import ContactClient from "./ContactClient";
 import { Home as HomeIcon, ChevronRight, PhoneCall, MapPin, Building2 } from "lucide-react";
 
-export const revalidate = 0;
+export const revalidate = 3600; // ISR: dựng lại mỗi giờ, admin sửa sẽ revalidate ngay
 
 export async function generateMetadata(): Promise<Metadata> {
   const siteInfo = await getSiteInfo();

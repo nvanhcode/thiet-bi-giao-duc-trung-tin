@@ -79,9 +79,9 @@ export default function AboutSection({
                   >
                     <CheckCircle2 className="w-4 h-4 text-[#c8102e] shrink-0 mt-0.5" />
                     <div>
-                      <h4 className="text-xs font-bold text-gray-900">
+                      <p className="text-xs font-bold text-gray-900">
                         {item.title}
-                      </h4>
+                      </p>
                       <p className="text-[11px] text-gray-500">
                         {item.subtitle}
                       </p>
@@ -125,9 +125,9 @@ export default function AboutSection({
                   <Building2 className="w-6 h-6 text-amber-300" />
                 </div>
                 <div>
-                  <h3 className="font-bold text-lg leading-tight">
+                  <p className="font-bold text-lg leading-tight">
                     {config.cardTitle}
-                  </h3>
+                  </p>
                   <p className="text-xs text-red-100">{config.cardSubtitle}</p>
                 </div>
               </div>
@@ -169,7 +169,7 @@ export default function AboutSection({
                     href={`/danh-muc/${cat.slug}`}
                     className="bg-gray-50 border border-gray-200 p-2 rounded-xl text-center group hover:border-[#c8102e] transition-colors block"
                   >
-                    <img
+                    <img loading="lazy" decoding="async"
                       src={cat.image || "/products/catalog/tt-01.jpg"}
                       alt={cat.name}
                       className="w-full h-20 object-contain rounded-md mb-1 group-hover:scale-105 transition-transform"

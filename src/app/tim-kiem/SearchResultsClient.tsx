@@ -393,7 +393,7 @@ export default function SearchResultsClient({
                         className="bg-white p-4 rounded-xl border border-gray-200 hover:shadow-md transition-all flex gap-4 group"
                       >
                         <div className="w-28 h-24 sm:w-36 sm:h-28 rounded-lg overflow-hidden bg-gray-100 shrink-0">
-                          <img
+                          <img loading="lazy" decoding="async"
                             src={art.image || DEFAULT_IMAGE}
                             alt={art.title}
                             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
@@ -456,7 +456,7 @@ export default function SearchResultsClient({
                         className="bg-white rounded-xl overflow-hidden border border-gray-200 hover:shadow-lg transition-all group flex flex-col justify-between"
                       >
                         <div className="relative aspect-[16/10] overflow-hidden bg-gray-100">
-                          <img
+                          <img loading="lazy" decoding="async"
                             src={pj.image || DEFAULT_IMAGE}
                             alt={pj.title}
                             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
@@ -527,7 +527,7 @@ export default function SearchResultsClient({
                       className="bg-white p-4 rounded-xl border border-gray-200 hover:shadow-md transition-all flex gap-4 group"
                     >
                       <div className="w-32 h-28 sm:w-40 sm:h-32 rounded-lg overflow-hidden bg-gray-100 shrink-0">
-                        <img
+                        <img loading="lazy" decoding="async"
                           src={art.image || DEFAULT_IMAGE}
                           alt={art.title}
                           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
@@ -579,7 +579,7 @@ export default function SearchResultsClient({
                       className="bg-white rounded-xl overflow-hidden border border-gray-200 hover:shadow-lg transition-all group flex flex-col justify-between"
                     >
                       <div className="relative aspect-[16/10] overflow-hidden bg-gray-100">
-                        <img
+                        <img loading="lazy" decoding="async"
                           src={pj.image || DEFAULT_IMAGE}
                           alt={pj.title}
                           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"

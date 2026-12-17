@@ -10,3 +10,7 @@ export const handleImageError = (
   target.onerror = null;
   target.src = fallbackSrc;
 };
+
+/** Ảnh nằm trong /public (đường dẫn tương đối) mới qua được bộ tối ưu next/image. */
+export const isLocalImage = (src?: string | null): boolean =>
+  !!src && src.startsWith("/") && !src.startsWith("//");

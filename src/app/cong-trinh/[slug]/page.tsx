@@ -12,7 +12,12 @@ import ProjectDetailClient from "./ProjectDetailClient";
 import { ChevronRight, Home as HomeIcon } from "lucide-react";
 import { breadcrumbJsonLd, jsonLdString, siteBrand, toMetaDescription } from "@/lib/seo";
 
-export const revalidate = 0;
+export const revalidate = 3600; // ISR: dựng lại mỗi giờ, admin sửa sẽ revalidate ngay
+
+// Mảng rỗng: không dựng sẵn lúc build, mỗi slug được dựng ở request đầu rồi cache theo ISR.
+export async function generateStaticParams() {
+  return [];
+}
 
 interface PageProps {
   params: Promise<{ slug: string }>;

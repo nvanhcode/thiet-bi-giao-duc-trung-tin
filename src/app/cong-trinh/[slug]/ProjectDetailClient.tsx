@@ -64,7 +64,7 @@ export default function ProjectDetailClient({ project, relatedProjects }: Projec
           </button>
 
           <div className="max-w-5xl max-h-[85vh] relative flex flex-col items-center justify-center">
-            <img
+            <img loading="lazy" decoding="async"
               src={galleryList[selectedImageIndex]}
               alt={`Hình ảnh minh hoạ ${selectedImageIndex + 1}`}
               className="max-w-full max-h-[80vh] object-contain rounded-xl shadow-2xl"
@@ -151,7 +151,7 @@ export default function ProjectDetailClient({ project, relatedProjects }: Projec
         <div className="lg:col-span-8 space-y-8">
           {/* Main Thumbnail Image */}
           <div className="bg-white rounded-3xl overflow-hidden border border-gray-200 shadow-sm relative aspect-[16/10]">
-            <img src={project.image} alt={project.title} className="w-full h-full object-cover" />
+            <img loading="lazy" decoding="async" src={project.image} alt={project.title} className="w-full h-full object-cover" />
           </div>
 
           {/* Excerpt Summary Box */}
@@ -178,7 +178,7 @@ export default function ProjectDetailClient({ project, relatedProjects }: Projec
                   onClick={() => setSelectedImageIndex(idx)}
                   className="group relative aspect-video rounded-2xl overflow-hidden border border-gray-200 bg-gray-100 cursor-pointer shadow-sm hover:shadow-xl transition-all"
                 >
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={imgUrl}
                     alt={`Minh hoạ công trình ${idx + 1}`}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
@@ -269,7 +269,7 @@ export default function ProjectDetailClient({ project, relatedProjects }: Projec
                     className="flex gap-3 group items-center"
                   >
                     <div className="w-20 h-14 rounded-xl overflow-hidden bg-gray-100 shrink-0 border border-gray-200">
-                      <img
+                      <img loading="lazy" decoding="async"
                         src={rel.image}
                         alt={rel.title}
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform"

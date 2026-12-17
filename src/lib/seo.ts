@@ -1,10 +1,16 @@
 import type { SiteInfo } from "@/types/site-info";
 
+/** Tên miền chính thức, dùng khi build production mà chưa đặt NEXT_PUBLIC_SITE_URL. */
+export const PRODUCTION_SITE_URL = "https://www.dochoiphucanminh.com";
+
 /**
- * Tên miền chính thức của website, dùng cho canonical, sitemap, Open Graph và JSON-LD.
- * Đặt NEXT_PUBLIC_SITE_URL (vd: https://phucanminh.vn) trong môi trường production.
+ * Tên miền của website, dùng cho canonical, sitemap, Open Graph và JSON-LD.
+ * Ưu tiên NEXT_PUBLIC_SITE_URL; production không bao giờ rơi về localhost.
  */
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/+$/, "");
+export const SITE_URL = (
+  process.env.NEXT_PUBLIC_SITE_URL ||
+  (process.env.NODE_ENV === "production" ? PRODUCTION_SITE_URL : "http://localhost:3000")
+).replace(/\/+$/, "");
 
 export function absoluteUrl(path = "/"): string {
   if (/^https?:\/\//i.test(path)) return path;

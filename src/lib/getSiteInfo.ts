@@ -1,6 +1,7 @@
 import fs from "fs/promises";
 import path from "path";
 import { SiteInfo, defaultSiteInfo } from "@/types/site-info";
+import { revalidateSite } from "@/lib/revalidateSite";
 
 export type { SiteInfo };
 export { defaultSiteInfo };
@@ -20,6 +21,7 @@ export async function getSiteInfo(): Promise<SiteInfo> {
 export async function saveSiteInfo(data: SiteInfo): Promise<boolean> {
   try {
     await fs.writeFile(filePath, JSON.stringify(data, null, 2), "utf-8");
+    revalidateSite();
     return true;
   } catch (error) {
     console.error("Lỗi ghi file site-info.json:", error);
